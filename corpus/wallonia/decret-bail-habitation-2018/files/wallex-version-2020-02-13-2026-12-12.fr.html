@@ -1,0 +1,3230 @@
+<!DOCTYPE HTML>
+<!--[if IE 8]> <html lang="fr" class="ie8" > <![endif]-->
+<!--[if IE 9]> <html lang="fr" class="ie9" > <![endif]-->
+<!--[if !IE]><!-->
+<html lang="fr" ><!--<![endif]-->
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+    <meta property="og:site_name" content="Wallex">
+    <link rel="shortcut icon" href="/modules/spw-dtic-cg-templates/icons/favicon.ico"
+          type="image/x-icons">
+    <link rel="preconnect" href="http://webanalytics.spw.wallonie.be">
+    <link rel="preconnect" href="https://webanalytics.spw.wallonie.be">
+    <meta property="og:url" content="https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2020/02/13"/>
+    <meta property="og:type" content="article"/>
+        <meta name="image" property="og:image" content="https://wallex.wallonie.be/modules/spw-dtic-cg-templates/img/logo-og.jpg"/>
+        <meta name="author" content="SPW"/>
+
+    <meta property="og:updated_time" content=""/>
+    <title>5 - WALLEX</title>
+                <meta name="title" property="og:title"
+                      content="5"/>
+            
+<!-- Fontawesome -->
+    
+
+
+
+<!--template:addResources type="css" resources="v4-shims.min.css"/-->
+
+    
+
+
+
+
+
+
+<!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.2/html5shiv.js" defer="true"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js" defer="true"></script>
+    <![endif]-->
+
+<script type="application/json" id="jahia-data-ctx">{"contextPath":"","lang":"fr","uilang":"fr","siteUuid":"a795e74f-8492-4b0a-b7a8-8b01e8ccb6a3","wcag":true,"ckeCfg":""}</script>
+<script type="application/json" id="jahia-data-ck">{"path":"/modules/ckeditor/javascript/","lng":"fr_FR"}</script>
+<link id="staticAssetCSS0" rel="stylesheet" href="/generated-resources/a8dc1c89d9b2841dd2bf3d16e5d53e3.min.css" media="screen" type="text/css"/>
+<link id="staticAssetCSS1" rel="stylesheet" href="/generated-resources/53e544aef6395e48bbac1ab2efb582.min.css" media="print" type="text/css"/>
+<script id="staticAssetJavascript0" src="/generated-resources/ca365ff75586e8730a912c26ae7c7.min.js"  ></script>
+<script type="text/javascript">
+
+			let showMoreLabel = "Voir plus";
+			let showLessLabel = "Voir moins";
+
+			function collapseOrExpandStructureWindow() {
+				let htmlStruct = document.getElementById("myStruct");
+				let buttonHtml = document.getElementById("more-struct");
+				if (htmlStruct.className.includes('list-struct-collapsed')) {
+					htmlStruct.className = htmlStruct.className.replace('list-struct-collapsed', '');
+					buttonHtml.innerHTML = showLessLabel;
+				} else {
+					htmlStruct.className = htmlStruct.className.replace('', 'list-struct-collapsed');
+					buttonHtml.innerHTML = showMoreLabel;
+				}
+			}
+
+			// Hide the button "Voir plus" if all the structure is already visible
+			$(function (){
+				let myStruct = document.getElementById("myStruct");
+				let buttonHtml = document.getElementById("more-struct");
+				// The scrollHeight is the height of the html element in pixels, even the part hidden due to the overflow
+				// The clientHeight is the height of the content displayed (so if there is a part hidden, it will not be added).
+				// If the scrollHeight of the structure is superior to the clientHeight allowed, the button "Voir plus" is shown.
+				// Otherwise, the button is hidden and scrollHeight is equal to clientHeight.
+				buttonHtml.hidden = myStruct.scrollHeight === myStruct.clientHeight;
+			});
+		</script>
+	
+<script type="text/javascript">
+		$(function(){	
+			$('#versionCount').html('10');
+			$('#versionCount').show();
+		})						
+		</script>	
+	
+<script type="text/javascript">
+        $(function () {
+            var categoriesTreeJson = '[{"title":"Logement","children":[{"title":"Aide au logement (personnes physiques)","children":[{"title":"Garanties et assurances","children":[]},{"title":"Incitants fiscaux","children":[]},{"title":"Prêts","children":[]},{"title":"Primes et allocations","children":[]}]},{"title":"Bail de résidence principale","children":[]},{"title":"logements abandonnés ou inoccupés","children":[]},{"title":"Logements sociaux - Aide aux personnes morales","children":[]},{"title":"Permis de location","children":[]},{"title":"Programme communal d’actions en matière de logement","children":[]},{"title":"Salubrité et sécurité des logements","children":[]}]}]';
+            var categoriesTree;
+
+            if (categoriesTreeJson && categoriesTreeJson !== '') {
+                categoriesTree = JSON.parse(categoriesTreeJson);
+            }
+
+            if (categoriesTree) {
+                treeViewTools.generateTreeView(categoriesTree, $('#treeView'));
+            }
+        })
+    </script>
+
+<link rel="stylesheet"
+          media="all"
+          href="//cdn.jsdelivr.net/npm/@spw-ds/spw-stencil-library@1.21.2/dist/spw-stencil-library/spw-stencil-library.css">
+
+<script type="module"
+            src="//cdn.jsdelivr.net/npm/@spw-ds/spw-stencil-library@1.21.2/dist/spw-stencil-library/spw-stencil-library.esm.js">
+    </script>
+
+<script src="https://cdn.jsdelivr.net/npm/orejime@3.0.2/dist/orejime-standard-fr.js"></script>
+
+<script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const ul = document.querySelector("#footer > div.bottom--footer > div > div > div.col-lg-7 > ul");
+
+                if (ul) {
+                    const li = document.createElement("li");
+
+                    const a = document.createElement("a");
+                    a.href = "#";
+                    a.textContent = "🍪";
+                    a.addEventListener("click", function (e) {
+                        e.preventDefault();
+                        if (typeof orejime !== "undefined") {
+                            orejime.prompt();
+                        } else {
+                            console.warn("Orejime n'est pas chargÃ©.");
+                        }
+                    });
+
+                    li.appendChild(a);
+                    ul.insertBefore(li, ul.firstChild);
+                } else {
+                    console.warn("Le sÃ©lecteur du sous-footer n'a pas Ã©tÃ© trouvÃ©. (uniquement CG)");
+                }
+            });
+        </script>
+    
+<script>
+            window.dataLayer = window.dataLayer || [];
+            function pushOrejimeToDataLayer(contents, source) {
+                const flat = {};
+                const maps = [
+                    contents?.consents,
+                    contents?.purposes,
+                    contents?.apps,
+                    contents
+                ].filter(Boolean)[0];
+
+                if (maps && typeof maps === 'object') {
+                    Object.entries(maps).forEach(([key, val]) => {
+                        const v = (typeof val === 'boolean') ? val
+                            : (val && typeof val === 'object' && (
+                                val.enabled === true || val.accepted === true
+                            ));
+                        flat[`consent_`] = !!v;
+                    });
+                }
+                // ICI on setup un cookie pour le dataLayer mais qui n'apparaÃ®t pas dans le modal de Orejime (demande de Sebastien)
+                //const hiddenKey = 'strictly_necessary_cookie';
+                //const hiddenValue = true;
+                // ICI le nom de l'event dans le DataLayer
+                const eventName = 'cookie_consent_level_submit';
+                // on "aplatit" ton objet contents pour l'injecter directement dans lâobjet du dataLayer
+                const cookieValues = Object.fromEntries(
+                    Object.entries(contents).map(([key, value]) => [key.replace(/-/g, '_'), value])
+                );
+                // On push le cookie dans le dataLayer
+                window.dataLayer.push({
+                    event: eventName,
+                    ...cookieValues,
+                    //[hiddenKey]: hiddenValue,
+                });
+            }
+
+            // Decode HTML entities produced by fn:escapeXml so JS strings display correctly
+            (function () {
+                window._decodeHTML = function (s) {
+                    var el = document.createElement('textarea');
+                    el.innerHTML = s;
+                    return el.value;
+                };
+            })();
+            window.orejimeConfig = {
+                privacyPolicyUrl:   
+                                            '#',
+                                        
+
+                purposes: [
+                    {
+                        id: 'strictly_necessary_cookie',
+                        title: "Cookies strictement nécessaires",
+                        description: "L’utilisation de ces cookies est indispensable pour vous permettre de naviguer sur ce site et d’accéder à certaines fonctionnalités de base. Ils assurent notamment une connexion correcte et sécurisée. Ces cookies sont placés dès que vous accédez au site.",
+                        isMandatory: true,
+                        isExempt: false,
+                        default: true,
+                        runsOnce: true
+                    },
+
+                    {
+                        id: 'functionality_cookie',
+                        title: "Cookies de fonctionnalité",
+                        description: "Ces cookies permettent d’améliorer et de personnaliser les fonctionnalités du site mais ils ne sont pas absolument nécessaires. Ces cookies ne sont utilisés que si vous consentez à leur placement.",
+                        isMandatory: false,
+                        isExempt: false,
+                        default: false,
+                        runsOnce: true
+                    },
+
+                    {
+                        id: 'performance_cookie',
+                        title: "Cookies de performance",
+                        description: "Ces cookies nous permettent de mesurer et d’améliorer les performances de notre site Web. Toutes les informations collectées par ces cookies sont agrégées et anonymisées. Ces cookies ne sont utilisés que si vous consentez à leur placement.",
+                        isMandatory: false,
+                        isExempt: false,
+                        default: false,
+                        runsOnce: true
+                    },
+
+                    //     {
+                    //         id: 'advertising_cookie',
+                    //         title: 'advertising_cookie',
+                    //         description: advertising_cookie',
+                    //         isMandatory: false,
+                    //         isExempt: false,
+                    //         default: false,
+                    //         runsOnce: true
+                    //     },
+                ],
+                forceModal: false,
+                forceBanner: false,
+
+                translations: {
+                    banner: {
+                        accept: "Accepter tous les cookies",
+                        decline: "N’accepter que les cookies essentiels",
+                        configure: "Configurer les cookies",
+                        description: window._decodeHTML(`Nous utilisons des cookies et technologies similaires pour assurer le bon fonctionnement de notre site, mesurer son audience, personnaliser votre expérience et diffuser des contenus pertinents.\nCertains cookies sont strictement nécessaires au fonctionnement du site et ne peuvent pas être désactivés.\nD’autres, optionnels, ne seront déposés qu’après votre consentement.\nVous pouvez à tout moment accepter tous les cookies, refuser ceux qui ne sont pas essentiels ou personnaliser vos choix.
+                     `),
+                        privacyPolicyLabel: "politique de confidentialité"
+                    },
+                    modal: {
+                        title: "Les informations que nous collectons",
+                        description: window._decodeHTML(`Ici, vous pouvez voir et personnaliser les informations que nous collectons sur vous.
+                        `),
+                        save: "Enregistrer les modifications",
+                        acceptAll: "Tout accepter",
+                        declineAll: "Tout refuser",
+                    },
+                    purpose: {
+                        enabled: "Activé",
+                        disabled: "Désactivé",
+                        mandatory: "toujours requis",
+                    }
+                },
+
+                orejimeElement: '#orejime',
+                cookie: {
+                    name: 'orejime_spw',
+                    duration: 365,
+                    domain: location.hostname,
+                    sameSite: 'strict',
+                    stringify: (contents) => {
+                        try { pushOrejimeToDataLayer(contents, 'write'); } catch(e){}
+                        return JSON.stringify(contents);
+                    },
+                    parse: (cookie) => {
+                        try { return JSON.parse(cookie); } catch(e){ return null; }
+                    }
+                }
+            };
+
+        </script>
+    
+<script>
+            if (window.Orejime && window.orejimeConfig) {
+                Orejime.init(window.orejimeConfig);
+            }
+            (function initialPush(){
+                try {
+                    const name = window.orejimeConfig.cookie?.name || 'orejime';
+                    const raw = document.cookie.split('; ')
+                        .find(r => r.startsWith(name + '='))?.split('=')[1];
+                    if (raw) {
+                        const parsed = window.orejimeConfig.cookie.parse(decodeURIComponent(raw));
+                        if (parsed) pushOrejimeToDataLayer(parsed, 'init');
+                    }
+                } catch(e){}
+            })();
+
+        </script>
+    
+<script type="application/json" id="jahia-data-aggregatedjs">{"scripts":["/modules/jquery/javascript/jquery-3.7.1.min.js","/modules/assets/javascript/jquery.jahia.min.js","/modules/assets/javascript/jquery-ui.min.js","/modules/wallex-core/javascript/wallex.js","/modules/wallex-core/javascript/responsive.js","/modules/piwik/javascript/matomoTagManagerProd.js"]}</script>
+
+</head>
+
+<body class="typewlxnt_actVersion
+path-5 alternate--home
+template_
+">
+
+
+
+
+
+
+
+
+
+
+<header id="header">
+    <div class="container nosqueeze  header ">
+        <div id="top--menu">
+            
+
+
+
+
+<nav id="top-menu" class="top-menu">
+    
+
+
+
+
+<ul class="border--bottom">
+        </ul></nav><div>
+                <a href="#" class="btn btn-grey search"><i class="fas fa-search"><span
+                        class="sr-only sr-only-focusable">Recherche</span></i></a>
+                
+<div class="lang-container">
+            <a href="#" class="btn btn-grey lang">
+                    fr<i class="fa fa-chevron-down"></i>
+            </a>
+            <div class="language-switcher-language-url">
+                <ul>
+                    <li class="btn "><a
+                                href="/de/contents/acts/5/5046/5.html">de</a></li>
+                    <li class="btn is-active"><a
+                                href="">fr</a></li>
+                    <li class="btn "><a
+                                href="/nl/contents/acts/5/5046/5.html">nl</a></li>
+                    </ul>
+            </div>
+        </div><a href="https://www.wallonie.be" target="_blank" rel="nofollow noopener"
+                       class="btn btn-grey btn-icon btn-accent-color btn-wallonie">Wallonie.be</a>
+                <div class="" id="loginMenuContainer">
+     </div></div>
+        </div>
+        <div id="brand">
+            <a class="navbar-brand" href="/home.html">
+                            <img class="visual"
+                                         src="/modules/spw-dtic-cg-core/img/coq_68x73.png"
+                                         srcset="/modules/spw-dtic-cg-core/img/coq_47x50.png 767w,
+                                                 /modules/spw-dtic-cg-core/img/coq_68x73.png 768w"
+                                         alt="Wallonie">
+                                <div class="siteBrand">
+                                    <div class="siteBrandText">WALLEX</div>
+                                    <div class="siteBrandSubText">Le site du droit en Wallonie</div>
+                                </div>
+
+                            </a>
+                    <div class="search-wrapper">
+                        <form method="post" name="searchForm" action="/home/recherche.html" id="searchForm" class="search-form search-form--small" >
+    <input type="hidden" name="jcrMethodToCall" value="get" />
+    <input type="hidden" name="src_originSiteKey" value="wallex"/>
+    <input onblur="if(this.value=='')this.value='Que cherchez-vous ?';" onfocus="if(this.value=='Que cherchez-vous ?')this.value='';" name="src_terms[0].term" id="searchTerm" type="text" class="text-input" aria-label="Critère de recherche"  value="Que cherchez-vous ?"/>
+<input type="hidden" name="src_terms[0].applyFilter" value="true"/>
+<input type="hidden" name="src_terms[0].match" value="all_words"/>
+<input type="hidden" name="src_terms[0].fields.siteContent" value="true"/>
+<input type="hidden" name="src_sites.values" value="wallex"/><input type="hidden" name="src_sitesForReferences.values" value="systemsite"/>
+<input type="hidden" name="src_languages.values" value="fr"/><button aria-label="Lancer la recherche"><i class="fas fa-search"></i></button>
+    </form><br class="clear"/></div>
+                <button class="navbar-toggler" type="button" aria-label="Ouverture du menu">
+                <span></span>
+            </button>
+            </div>
+    </div>
+    
+
+
+
+
+<nav id="main--menu" class="main--menu">
+    
+
+
+
+
+<ul class="container border-bottom container border--bottom">
+        <li class="nav-item ">
+                                <a class="nav-link"  href="/home/que-contient-wallex.html">Que contient Wallex ?</a>
+                            </li><li class="nav-item ">
+                                <a class="nav-link"  href="/home/comment-rechercher.html">Thèmes et critères de recherche</a>
+                            </li><li class="nav-item ">
+                                <a class="nav-link"  href="/home/cada-2.html">CADA</a>
+                            </li><li class="nav-item ">
+                                <a class="nav-link"  href="/home/craie.html">CRAIE</a>
+                            </li><li class="nav-item ">
+                                <a class="nav-link"  href="/home/contact.html">Contact</a>
+                            </li>
+
+
+
+
+
+
+
+
+<li class="mobile--nav-bg">
+    <div class="nosqueeze mobile--nav">
+        <div class="container">
+                <div id="top--menu--mobile">
+                    <div>
+                        <div class="" id="loginMenuContainer">
+     </div></div>
+                </div>
+            </div>
+        <div id="brand-mobile">
+            </div>
+    </div>
+</li></ul></nav></header><!-- Forcer le nom du site avec la bonne valeur (référencement) -->
+<div itemscope itemtype="https://schema.org/WebSite">
+    <meta itemprop="url" content="https://wallex.wallonie.be/home.html"/>
+    <meta itemprop="name" content="Wallex"/>
+</div>
+
+<main class="pagecontent">
+    
+
+<nav class="navigation-crumb">
+<div class="container   ">
+
+<nav class="navigation-crumb">
+</nav></div>
+</nav>
+<div class="container   ">
+</div>
+<div class="container   ">
+
+
+
+
+
+
+
+
+
+<nav class="navigation-crumb">
+	<ol>
+		<li>
+			<a class="link" href="/home.html">
+				Accueil</a>
+		</li>
+		<li>
+			<span>
+				Décret relatif au bail d'habitation</span>
+		</li>
+	</ol>
+</nav>
+
+<div class="container p-0 m-0">
+	<div class="row act-version mx-0 mt-5 mb-3">
+		<div class="col-lg-8 col-md-12 col-sm-12 col-xs-12 px-0 pr-lg-3">
+			<div class="main-content">
+
+				<div class="application-alert">
+            Attention, la version visualisée n'est plus applicable.<a href="/sites/wallex/contents/acts/5/5046/10.html">Voir la version à jour</a>
+                        </div><div id="content">
+					<div id="title" class="header">
+						<span class="text">
+								15 mars 2018 -
+							</span>
+						<span class="text">Décret relatif au bail d'habitation</span>
+					</div>
+
+					<div id="top-widgets">
+						<div id="actions">
+							<a href="/files/pdfs/21/5046_D%c3%a9cret_relatif_au_bail_d'habitation_13-02-2020-31-10-2022.pdf" target="_blank" id="pdf-link">
+				<span class="fas fa-file-pdf" id="pdf"></span>
+				<span class="text">Télécharger</span>
+			</a><div class="bookmark-section">
+				<div class="fa fa-star-o" id="bookmark-not-logged">
+					<div class="bookmark-popup" hidden="true">
+						<a id="my-account-link" href="#my-account">Connectez-vous</a> ou <a href="/home/registration.html">inscrivez-vous</a> pour ajouter à vos favoris.<div class="arrow-down"></div>
+					</div>
+				</div>
+				<span class="text">Ajouter aux favoris</span>
+			</div>
+		<ul class="dropdown-menu" id="bookmark-folders">
+		<button class="bookmark-folder" title="Non classé"
+						data-node-name="" data-folder-title="" >
+			Non classé</button>
+		</ul>
+
+	<!-- Error modal used to display backend error messages in the same style as other modals -->
+	<div class="modal" id="bookmark-error-modal" tabindex="-1" role="dialog">
+		<div class="modal-dialog modal-dialog-centered" role="document">
+			<div class="modal-content modal-content-act">
+				<div class="modal-header">
+					<h3 class="modal-title">Erreur</h3>
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+						<span aria-hidden="true">&times;</span>
+					</button>
+				</div>
+				<div class="modal-body">
+					<div class="bookmark-action-error text-danger"></div>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-secondary btn-sm" data-dismiss="modal">
+						Fermer</button>
+				</div>
+			</div>
+		</div>
+	</div></div>
+					</div>
+
+					<div class="accordion complete-structure" id="accordionStructure">
+						<button class="structure-title" type="button" data-toggle="collapse" data-target="#collapseStructureContent"
+								aria-expanded="true" aria-controls="collapseStructureContent">
+							<span>Structure</span>
+							<span class="toggle-icon"></span>
+						</button>
+
+						<div id="collapseStructureContent" class="collapse show">
+							<div class="data-content">
+								<div class="data">
+	<div class="list-struct-collapsed" id="myStruct">
+		<div class="text-structure">
+ <ul>
+  <ul>
+   <a href="#5ab99149-53bc-4f09-9dc6-6c8f4731d30d" onclick="return true">Chapitre&nbsp;I<sup>er</sup>&nbsp;<span class="next-to-title">Champ d'application et définitions</span></a>
+   <li><a href="#4520bc05-6b5e-49c2-b251-76907b379754" onclick="return true">Art.&nbsp;1<sup>er</sup>&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#1023f778-074a-4bed-991d-ff626b5719f3" onclick="return true">Art.&nbsp;2&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#ea08e9e5-9026-4c63-a667-0b99ca96f331" onclick="return true">Chapitre&nbsp;II&nbsp;<span class="next-to-title">Dispositions générales relatives aux baux d'habitation</span></a>
+   <ul>
+    <a href="#04e72466-df69-4274-b7d8-a287a7d01342" onclick="return true">Section&nbsp;1&nbsp;<span class="next-to-title">Eléments essentiels du contrat de bail</span></a>
+    <li><a href="#11b02bf1-d9f3-4cac-a3c0-176626d67198" onclick="return true">Art.&nbsp;3&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#04a3818c-08f8-464d-a5a6-11c0dbddc76a" onclick="return true">Art.&nbsp;4&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#f3074064-2f2b-4750-be12-41622bb7a0bd" onclick="return true">Section&nbsp;2&nbsp;<span class="next-to-title">Communication publique</span></a>
+    <li><a href="#478e51dc-1081-43e1-a046-ae238455c875" onclick="return true">Art.&nbsp;5&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#c88d5135-8772-4f78-b20a-57e8ed5804c8" onclick="return true">Section&nbsp;3&nbsp;<span class="next-to-title">Droits et obligations du bailleur</span></a>
+    <li><a href="#098b7a35-1c5c-40cb-bd03-6a13b35ce85f" onclick="return true">Art.&nbsp;6&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#f252a1eb-1915-4f61-b072-002e42b56a08" onclick="return true">Art.&nbsp;7&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#862e8ba1-a581-4658-96d4-4a8c10d4c4b5" onclick="return true">Art.&nbsp;8&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#2fdaba18-e394-4c08-b2e1-2e1df05eb699" onclick="return true">Art.&nbsp;9&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#3a056b76-59db-4544-a818-a457824db553" onclick="return true">Art.&nbsp;10&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#16c7a052-27dc-4348-a2d6-d074978b71fb" onclick="return true">Art.&nbsp;11&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#bf9dde3c-3826-4b2c-94c8-49a16a85f637" onclick="return true">Art.&nbsp;12&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#e714170c-4019-47c1-b42e-be21195edd7f" onclick="return true">Art.&nbsp;13&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#4a060d5f-8d6d-4974-97f7-4de8b7316172" onclick="return true">Section&nbsp;4&nbsp;<span class="next-to-title">Droits et obligations du preneur</span></a>
+    <li><a href="#7a3dd8ac-bda3-4c41-831a-9b4480025fd4" onclick="return true">Art.&nbsp;14&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#1cf66f20-8946-4604-ac32-ec101040c666" onclick="return true">Art.&nbsp;15&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#ece3fe2b-be77-474d-a406-7c92703138e2" onclick="return true">Art.&nbsp;16&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#6547ebd3-149a-453a-ada8-c8ffd072c0ba" onclick="return true">Art.&nbsp;17&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#83781951-9d70-4ee8-8980-78aff6a86de6" onclick="return true">Art.&nbsp;18&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#af41086c-4c51-4882-b328-0f97736912e8" onclick="return true">Art.&nbsp;19&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#b9b12bb1-aac4-4eff-9133-842b70202614" onclick="return true">Art.&nbsp;20&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#f5cbff2c-1dc4-4913-a538-b5e3437ea37a" onclick="return true">Art.&nbsp;21&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#59345116-7372-46e9-923f-6dac0dcc5e6f" onclick="return true">Art.&nbsp;22&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#49f94dbc-d6ea-45bb-87f4-88748a9f7d27" onclick="return true">Art.&nbsp;23&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#a1d90cdf-7c70-460d-9384-707e9ddcab1e" onclick="return true">Section&nbsp;5&nbsp;<span class="next-to-title">Frais et charges imposés aux preneurs</span></a>
+    <li><a href="#0213bbb2-5f50-4f4c-9dcc-98aff409a5f0" onclick="return true">Art.&nbsp;24&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#681c4e4b-8b6a-44c3-8cdf-7bc370727d6d" onclick="return true">Art.&nbsp;25&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#a59bfbb9-c1a7-40a0-ad56-5c0c535caa98" onclick="return true">Section&nbsp;6&nbsp;<span class="next-to-title">Indexation</span></a>
+    <li><a href="#2c490818-28b9-492a-a17a-26bc4d999ebd" onclick="return true">Art.&nbsp;26&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#3d198118-e92e-438d-b0bb-e9a146bf1e68" onclick="return true">Section&nbsp;7&nbsp;<span class="next-to-title">État des lieux</span></a>
+    <li><a href="#3a9bae16-5e6f-4154-b877-40cae6c1fd4e" onclick="return true">Art.&nbsp;27&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#aa86e7e1-2588-425f-838d-2fa59d620d16" onclick="return true">Art.&nbsp;28&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#ec58aeb3-0a3b-4b19-9460-029594d4fbcb" onclick="return true">Section&nbsp;8&nbsp;<span class="next-to-title">Modalités d'exécution et de fin de bail</span></a>
+    <li><a href="#01a37ec9-cf1f-4c27-a77c-ecd6f0384a2a" onclick="return true">Art.&nbsp;29&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#1959fe1a-5742-4745-8333-b81785c8dafa" onclick="return true">Art.&nbsp;30&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#fa3d04e3-7afc-42ed-a9b9-935dc9d624a4" onclick="return true">Art.&nbsp;31 &nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#871c95d7-16ed-4eaf-b824-f89faca7c39d" onclick="return true">Art.&nbsp;32&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#6dba7fd7-a382-4c8f-af92-91c80d6de2c3" onclick="return true">Art.&nbsp;33&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#61ed578e-37b9-4dab-be1b-c27c3e9f8173" onclick="return true">Art.&nbsp;34&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#86620203-c7f5-4038-a647-dad41b0f4cef" onclick="return true">Art.&nbsp;35&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#0cfc8b24-fa75-4386-8524-e184f81bd03a" onclick="return true">Art.&nbsp;36&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#17abb047-c710-4e70-8ad8-b04b97f3b931" onclick="return true">Art.&nbsp;37&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#d8835460-253e-422c-8dab-dea77b788cb0" onclick="return true">Art.&nbsp;38&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#0a0ca5f8-8017-48bf-9124-0edc7cd67007" onclick="return true">Art.&nbsp;39&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#eeb36804-a6c4-43dc-8aad-27ae3e0d497d" onclick="return true">Section&nbsp;9&nbsp;<span class="next-to-title">Transmission de l'habitation louée</span></a>
+    <li><a href="#1029f173-5678-4ca1-9b76-e31e37964f6e" onclick="return true">Art.&nbsp;40&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#392e015a-aa5f-4b83-b655-1debf36947ec" onclick="return true">Art.&nbsp;41&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#177d048f-5f61-4520-a0e2-5693f1c9e3e9" onclick="return true">Art.&nbsp;42&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#dddba598-2255-45e5-9343-dfc63f3cbd3b" onclick="return true">Art.&nbsp;43&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#1b3b86e0-74be-4dbf-a27e-79201d97c029" onclick="return true">Art.&nbsp;44&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#108766e2-9793-4219-a89d-49567147815b" onclick="return true">Art.&nbsp;45&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#7a474ba1-ae86-494d-b26b-67daf21bb8bb" onclick="return true">Section&nbsp;10&nbsp;<span class="next-to-title">Décès du preneur</span></a>
+    <li><a href="#1ea68d71-c935-4568-b7af-9efccf5c6b94" onclick="return true">Art.&nbsp;46&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#fc7b697d-cbbb-415d-a290-eb9e1302c5f7" onclick="return true">Section&nbsp;11&nbsp;<span class="next-to-title">Sous-location</span></a>
+    <li><a href="#9d4b6b03-09ad-49ab-bdbe-7c8722eeb318" onclick="return true">Art.&nbsp;47&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#a26b3702-612c-4c58-acb7-431b2d2ca046" onclick="return true">Art.&nbsp;48&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#85929a0c-c9b5-4b22-825a-2c108ebc52c5" onclick="return true">Section&nbsp;12&nbsp;<span class="next-to-title">Cession de bail</span></a>
+    <li><a href="#63af0dbf-2461-4d35-bba7-255ae91d6466" onclick="return true">Art.&nbsp;49&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#893d4259-7932-455b-a733-a7434e2ffc8b" onclick="return true">Section&nbsp;13&nbsp;<span class="next-to-title">Du bail à rénovation</span></a>
+    <li><a href="#949e7d56-f9b1-416d-ae35-ddd7a7b88564" onclick="return true">Art.&nbsp;50&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#505588f7-b9e8-4e17-aa90-3637b0cead76" onclick="return true">Section&nbsp;14&nbsp;<span class="next-to-title">Baux des biens des mineurs</span></a>
+    <li><a href="#685a74c9-cadf-412a-92bc-0bb54fd195ec" onclick="return true">Art.&nbsp;51&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#44f8407f-cc25-4859-910b-2fede0f881d0" onclick="return true">Section&nbsp;15&nbsp;<span class="next-to-title">« Résolution des conflits » <i>(D. du 02/05/2019, art. 15)</i></span></a>
+    <li><a href="#d85c585d-5cf3-40ab-a911-ac62bc565e0a" onclick="return true">Art.&nbsp;51/1&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+  </ul>
+  <ul>
+   <a href="#c46cbe9b-ed0d-47ab-a7f8-334995c2b14d" onclick="return true">Chapitre&nbsp;III&nbsp;<span class="next-to-title">Dispositions particulières relatives aux baux relatifs à la résidence principale du preneur</span></a>
+   <ul>
+    <a href="#9d3074b3-9ad9-4147-bdd9-05113a4752b3" onclick="return true">Section&nbsp;1&nbsp;<span class="next-to-title">Champ d'application</span></a>
+    <li><a href="#bb8063b5-1693-4663-9720-992f00381f61" onclick="return true">Art.&nbsp;52&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#cabe62f0-06ca-4190-afeb-cd96b9e61e4d" onclick="return true">Section&nbsp;2&nbsp;<span class="next-to-title">Obligation d'enregistrement du contrat de bail</span></a>
+    <li><a href="#15b2cc1c-0d53-4d7d-b90b-e9a8dd3833c0" onclick="return true">Art.&nbsp;53&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#144c5b58-a27e-469c-a1d9-36ed354bdeff" onclick="return true">Art.&nbsp;54&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#bb794149-0189-4353-a0df-1ff08ab7d18e" onclick="return true">Section&nbsp;3&nbsp;<span class="next-to-title">Durée du bail</span></a>
+    <li><a href="#2e77983c-b186-4d4d-8640-a740decb9cc4" onclick="return true">Art.&nbsp;55&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#bb5abb3f-475d-4623-83f1-e84458d30596" onclick="return true">Section&nbsp;4&nbsp;<span class="next-to-title">Prorogation pour circonstances exceptionnelles</span></a>
+    <li><a href="#051800fb-9f2b-4963-9970-feff17c78590" onclick="return true">Art.&nbsp;56&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#7041056a-393b-41c8-a9f8-afa9de526862" onclick="return true">Section&nbsp;5&nbsp;<span class="next-to-title">Indexation</span></a>
+    <li><a href="#da7fad31-1d41-4e35-85a2-a486aa3dc51d" onclick="return true">Art.&nbsp;57&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#7651b76f-56e5-4f71-8f1b-884ebd338f1a" onclick="return true">Section&nbsp;6&nbsp;<span class="next-to-title">Révision du loyer et des charges</span></a>
+    <li><a href="#bffdbb2e-c24e-4b54-8286-d76d3b5c1e9c" onclick="return true">Art.&nbsp;58&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#d145fccf-c76d-41a3-bd3b-fce88dde7518" onclick="return true">Section&nbsp;7&nbsp;<span class="next-to-title">Précompte immobilier</span></a>
+    <li><a href="#47c3b09a-64ef-4440-a53a-b163c1d84121" onclick="return true">Art.&nbsp;59&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#0164cd95-1a06-4a9c-9b1d-7bfe53c486dd" onclick="return true">Section&nbsp;8&nbsp;<span class="next-to-title">Sous location</span></a>
+    <li><a href="#ca5b0e0d-3333-45f3-a980-3bed3cb380b4" onclick="return true">Art.&nbsp;60&nbsp;<span class="next-to-title"></span></a></li>
+    <li><a href="#1267a843-4f8a-4448-8288-63ba52ebf06b" onclick="return true">Art.&nbsp;61&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#ad8ebd5e-e91d-43d2-998a-775246fc913c" onclick="return true">Section&nbsp;9&nbsp;<span class="next-to-title">Garantie</span></a>
+    <li><a href="#3cca1c02-990a-4b08-bc67-1ff93b59df3d" onclick="return true">Art.&nbsp;62&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#00f6fd6b-14c9-4a98-b488-55d64ed6c034" onclick="return true">Section&nbsp;10&nbsp;<span class="next-to-title">Transmission de l'habitation louée</span></a>
+    <li><a href="#092661ab-6415-4985-bd3d-602293074212" onclick="return true">Art.&nbsp;63&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+   <ul>
+    <a href="#d9b5bb1a-5e1a-4e61-a41c-8a93f2108897" onclick="return true">Section&nbsp;11&nbsp;<span class="next-to-title">Intervention d'un tiers à la location de l'immeuble</span></a>
+    <li><a href="#42b5b959-dc74-443e-86ab-37040d72bd9f" onclick="return true">Art.&nbsp;64&nbsp;<span class="next-to-title"></span></a></li>
+   </ul>
+  </ul>
+  <ul>
+   <a href="#2b74da5f-bdf4-40f0-82d9-11c8d31cf0a2" onclick="return true">Chapitre&nbsp;IV&nbsp;<span class="next-to-title">Dispositions particulières relatives au bail de colocation</span></a>
+   <li><a href="#dc5d15a4-f9d7-43b7-b398-7c1ecf36a576" onclick="return true">Art.&nbsp;65&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#09713d75-5565-4e6c-8e95-28a2d9f4e063" onclick="return true">Art.&nbsp;66&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#b40f75f4-8914-470a-823b-89c58a1b1986" onclick="return true">Art.&nbsp;67&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#d8e55451-93d6-4b47-8053-d08bcf4ade8f" onclick="return true">Art.&nbsp;68&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#70ebd696-f629-4449-84ab-f6a2221bf5e2" onclick="return true">Art.&nbsp;69&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#cc887025-97b8-46b2-9897-e1d19cac3e71" onclick="return true">Art.&nbsp;70&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#24882c3e-4d61-4b29-9bf5-d36cd6daae99" onclick="return true">Art.&nbsp;71&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#4f6b468b-ef08-4fef-98da-1ef1d90f100d" onclick="return true">Art.&nbsp;72&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#d4b33969-a134-4123-9877-b5847e4a86e4" onclick="return true">Art.&nbsp;73&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#1e756527-cb05-4189-90ce-84ce778feb03" onclick="return true">Art.&nbsp;74&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#c9da5962-ffee-403c-b11b-9012d236742b" onclick="return true">Art.&nbsp;75&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#b3d6aa84-39af-49ba-85f1-4d6bd0893f6d" onclick="return true">Chapitre&nbsp;V&nbsp;<span class="next-to-title">Dispositions particulières relatives au bail étudiant</span></a>
+   <li><a href="#9f096789-6c36-4bc3-8d87-f1e19ea44fe5" onclick="return true">Art.&nbsp;76&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#64b9cd58-640c-40b9-be73-82d020f7bcde" onclick="return true">Art.&nbsp;77&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#7cd7b129-9257-4153-8664-62e4fa8d2136" onclick="return true">Art.&nbsp;78&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#e9305744-4b47-43b5-982a-700dcb789562" onclick="return true">Art.&nbsp;80&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#4e99bd06-2a8c-407b-8a71-a9d81ad12a7f" onclick="return true">Art.&nbsp;81&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#db09f281-fc57-4beb-9a5c-bf014972deef" onclick="return true">Art.&nbsp;82&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#edc3310b-b97d-4908-9f3e-889f013b3460" onclick="return true">Art.&nbsp;83&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#09436d5a-ec2e-414f-829f-c66d122ba3c3" onclick="return true">Art.&nbsp;84&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#9690b621-d8a2-4d68-8fc7-65c2202fd62e" onclick="return true">Chapitre&nbsp;VI&nbsp;<span class="next-to-title">Du bail glissant</span></a>
+   <li><a href="#308ffabb-d718-409a-b34d-20f1c63a0270" onclick="return true">Art.&nbsp;85&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#97695437-25fd-4de8-b141-2f6b2064452d" onclick="return true">Art.&nbsp;86&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#0a947aaa-e9b1-4160-b7ec-3ff8e63a615b" onclick="return true">Art.&nbsp;87&nbsp;<span class="next-to-title"></span></a></li>
+   <li><a href="#6d1169cc-f685-4f61-8f62-62cd561c9eb0" onclick="return true">Art.&nbsp;88&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#41ca2d1c-25e7-4153-845f-f22977344440" onclick="return true">Chapitre&nbsp;VII&nbsp;<span class="next-to-title">Grille indicative des loyers</span></a>
+   <li><a href="#66f85ab8-57eb-4ad7-906e-b77dee1d5521" onclick="return true">Art.&nbsp;89&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#599f21b1-39cc-49d0-b72e-97348c22dae3" onclick="return true">Chapitre&nbsp;VIII&nbsp;<span class="next-to-title">Disposition modificative</span></a>
+   <li><a href="#664c9e3d-dad4-430a-b579-b8ce0e2dd89c" onclick="return true">Art.&nbsp;90&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#9179cd81-3989-4a75-a46b-fc3c70c8f2d6" onclick="return true">Chapitre&nbsp;IX&nbsp;<span class="next-to-title">Disposition transitoire</span></a>
+   <li><a href="#9180f7cd-c67d-4dfb-b5b6-3e16af4d3bd6" onclick="return true">Art.&nbsp;91&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#b37e554c-3980-4414-9f54-ce16acb1f286" onclick="return true">Chapitre&nbsp;X&nbsp;<span class="next-to-title">Disposition abrogatoire</span></a>
+   <li><a href="#c04102c7-6a70-4c39-8641-abf747db9616" onclick="return true">Art.&nbsp;92&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#d8680047-3f7e-4b6c-92f4-d7910f24dd10" onclick="return true">Chapitre&nbsp;XI&nbsp;<span class="next-to-title">Habilitation du Gouvernement en vue d'une codification</span></a>
+   <li><a href="#d24eba6a-938a-4acb-a0f8-c9586fa98651" onclick="return true">Art.&nbsp;93&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+  <ul>
+   <a href="#4249a173-3dc9-4751-a95d-9b0afab3533c" onclick="return true">Chapitre&nbsp;XII&nbsp;<span class="next-to-title">Disposition finale</span></a>
+   <li><a href="#9922ff9e-3b01-47f5-afbf-bf7a98cb8a96" onclick="return true">Art.&nbsp;94&nbsp;<span class="next-to-title"></span></a></li>
+  </ul>
+ </ul>
+</div></div>
+	<button id="more-struct" class="btn btn-primary" onclick="collapseOrExpandStructureWindow()">
+		Voir plus</button>
+</div>
+
+</div>
+						</div>
+					</div>
+					<div>
+						<div id="preamble" class="preamble">
+ <p>Le Parlement wallon a adopté et Nous, Gouvernement wallon, sanctionnons ce qui suit:</p>
+</div><div class="dispositif">
+ <div class="legal-context">
+  <div id="5ab99149-53bc-4f09-9dc6-6c8f4731d30d" class="chapter">
+   <span>Chapitre I<sup>er</sup><br>
+    Champ d'application et définitions</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="4520bc05-6b5e-49c2-b251-76907b379754">
+   <p class="article-title">Art. 1<sup>er</sup>.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="82f4ac92-4c95-415c-a9a6-f3082b0cee05" class="article-paragraph">Le présent décret règle une matière visée à l'article&nbsp;6,&nbsp;1<sup>er</sup>, IV, 2°, de la loi spéciale de réformes institutionnelles du 8&nbsp;août 1980. Il s'applique aux baux d'habitation définis à l'article&nbsp;2, 1°.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1023f778-074a-4bed-991d-ff626b5719f3">
+   <p class="article-title">Art. 2.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="b85d9739-873f-42f0-9f7e-a65e59bc378a" class="article-paragraph">Au sens du présent décret, on entend par:</p>
+    </div>
+    <div>
+     <p id="59ac7780-001d-451f-8888-ba4ee98ce9d7" class="article-paragraph">1° le bail d'habitation ci-dessous nommé “bail”: le bail relatif à un bien meuble ou immeuble ou partie de celui-ci destiné à servir d'habitation, à l'exclusion des hébergements touristiques au sens du Code wallon du Tourisme;<br>
+       &nbsp;</p>
+    </div>
+    <div>
+     <p id="8d8a69e2-62b5-434f-8f41-1e185087e14d" class="article-paragraph">2°&nbsp;bail de colocation: la location d'un même bien par plusieurs colocataires ayant signé un pacte de colocation au plus tard à la signature du contrat de bail et dont la date de signature est reprise dans le contrat de bail. Il est formalisé par la conclusion d'un contrat unique entre les colocataires et le bailleur. L'habitation prise en location comprend au minimum une pièce d'habitation ou un local sanitaire commun à tous les colocataires;</p>
+    </div>
+    <div>
+     <p id="4e6effeb-ffdc-4bf0-a56d-6d2f57e775ed" class="article-paragraph">3°&nbsp;le colocataire: le preneur partie au bail de colocation. Deux personnes formant un couple marié ou de cohabitants légaux ne peuvent être colocataires entre eux. Le couple marié ou de cohabitants légaux peut néanmoins former un des preneurs dans un bail de colocation;</p>
+    </div>
+    <div>
+     <p id="1c3fcd3c-fb9c-4bbb-9bfe-459fa6f8dd36" class="article-paragraph">4°&nbsp;le pacte de colocation: la convention conclue entre les colocataires qui fixe leurs droits et devoirs réciproques;</p>
+    </div>
+    <div>
+     <p id="99b36a7b-301f-4c70-8d50-011a77ac4902" class="article-paragraph">5°&nbsp;le bail étudiant: le bail d'habitation relatif à la location d'un bien, par ou pour le compte d'un étudiant, dans le cadre de l'accomplissement de ses études et aux conditions du chapitre&nbsp;5;</p>
+    </div>
+    <div>
+     <p id="567a1555-31f3-48a2-b5a5-4ef6dd974e3d" class="article-paragraph">6°&nbsp;l'étudiant: la personne qui est régulièrement inscrite et poursuit ses études dans un établissement d'enseignement secondaire ou supérieur, pour autant qu'il apporte la preuve de son inscription régulière dans les formes et délais fixés par l'article&nbsp;79,&nbsp;2;</p>
+    </div>
+    <div>
+     <p id="c5fc9792-b030-48fb-91c4-09176a024830" class="article-paragraph">7°&nbsp;les études dans un établissement d'enseignement secondaire: les études dispensées au sein d'établissements d'enseignement secondaire, organisées ou subventionnées sous la forme d'un enseignement ordinaire ou spécialisé au sens du décret du 24&nbsp;juillet 1997 définissant les missions prioritaires de l'enseignement fondamental et de l'enseignement secondaire et organisant les structures propres à les atteindre;</p>
+    </div>
+    <div>
+     <p id="763e7b9b-fec7-4d5b-b886-b2cc58dc8ec6" class="article-paragraph">8°&nbsp;les études dans un établissement d'enseignement supérieur: les études de premier, deuxième ou troisième cycle dispensées au sein des établissements d'enseignement supérieur visés dans les articles&nbsp;10 à 13 du décret du 7&nbsp;novembre 2013 définissant le paysage de l'enseignement supérieur et l'organisation académique des études.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="ea08e9e5-9026-4c63-a667-0b99ca96f331" class="chapter">
+   <span>Chapitre II<br>
+    Dispositions générales relatives aux baux d'habitation</span>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="04e72466-df69-4274-b7d8-a287a7d01342" class="section">
+   <span>Section 1<br>
+    Eléments essentiels du contrat de bail</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="11b02bf1-d9f3-4cac-a3c0-176626d67198">
+   <p class="article-title">Art. 3.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="be5fedc5-7d40-41f1-ae64-d70c7666fca0" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Tout bail est établi par un écrit.</p>
+    </div>
+    <div>
+     <p id="65b38d1d-09f3-414b-8eba-4f913eb86ded" class="article-paragraph">Cet écrit contient à tout le moins:</p>
+    </div>
+    <div>
+     <p id="c4e49e7d-98e2-4d09-8038-a511032ac088" class="article-paragraph">1°&nbsp;l'identité de toutes les parties contractantes, à savoir:</p>
+    </div>
+    <div>
+     <p id="bcf2dd58-6b97-4661-9950-3f8f09c371a2" class="article-paragraph"><i>a)</i> &nbsp;pour les personnes physiques, leurs nom et deux premiers prénoms, leurs domicile, date et lieu de naissance;</p>
+    </div>
+    <div>
+     <p id="1f3554a5-73f3-419c-9fa7-b75b46d9fb8e" class="article-paragraph"><i>b)</i> &nbsp;pour les personnes morales, leur dénomination sociale et leur numéro d'entreprise visé à l'article&nbsp;III, 17°, du Code de droit économique; à défaut de s'être vu attribuer le numéro d'identification précité, celui-ci est remplacé par le siège social;</p>
+    </div>
+    <div>
+     <p id="e7a4d252-2b9d-4bde-a2ef-3b00f657ee3a" class="article-paragraph">2°&nbsp;la date de prise en cours;</p>
+    </div>
+    <div>
+     <p id="6895bfe9-bbdc-4fed-b19a-5c975540803b" class="article-paragraph">3°&nbsp;la durée du bail;</p>
+    </div>
+    <div>
+     <p id="67a2fb5d-bb42-4f05-a9ab-ba4a089e8a99" class="article-paragraph">4°&nbsp;le type de bail;</p>
+    </div>
+    <div>
+     <p id="1ee3a96b-a2b4-4eb7-81b9-7dffc7fb37b0" class="article-paragraph">5°&nbsp;la désignation de toutes les pièces et parties d'immeuble couvrant l'objet locatif;</p>
+    </div>
+    <div>
+     <p id="251b6a11-1da8-400e-9499-48dd97aa308c" class="article-paragraph">6°&nbsp;le montant du loyer hors charge;</p>
+    </div>
+    <div>
+     <p id="1d2ff125-c93d-4a1a-8821-f57f204dc3ec" class="article-paragraph">7°&nbsp;le montant et la nature des charges communes éventuelles;</p>
+    </div>
+    <div>
+     <p id="f0ceb433-ab6f-4f51-9ee1-3cef3c91fc1e" class="article-paragraph">8°&nbsp;le montant et la nature des charges privatives si celles-ci ont un caractère forfaitaire;</p>
+    </div>
+    <div>
+     <p id="57fe46b0-fba6-4235-b064-2d615d810092" class="article-paragraph">9°&nbsp;l'indication du caractère forfaitaire ou provisionnel des charges privatives et communes éventuelles;</p>
+    </div>
+    <div>
+     <p id="9d04455f-e08d-4e7c-89da-0cf008f3594b" class="article-paragraph">10°&nbsp;dans le cas d'immeubles à habitations multiples, si le montant des charges n'est pas forfaitaire, le mode de calcul des charges et la répartition effectuée;</p>
+    </div>
+    <div>
+     <p id="aa366155-f7ce-4dde-9ff7-0902e0cc9e9b" class="article-paragraph">11°&nbsp;la mention de l'existence de compteurs individuels ou collectifs.</p>
+    </div>
+    <div>
+     <p id="d4f82816-460c-41ab-b59b-660def4cc8eb" class="article-paragraph">12°&nbsp;la date du dernier certificat PEB lorsque celui-ci est requis par le décret du 28&nbsp;novembre 2013 relatif à la performance énergétique des bâtiments ainsi que l'indice de performance attribué au bien loué.</p>
+    </div>
+    <div>
+     <p id="0168298e-0349-49ab-939c-8b4892ded226" class="article-paragraph">Concernant le 1°, <i>b)</i> , lorsqu'une partie à un tel acte ne s'est pas encore vu attribuer de numéro d'entreprise, elle le certifie dans l'acte ou dans une déclaration complétive signée au pied de l'acte.</p>
+    </div>
+    <div>
+     <p id="a07b179b-6764-41ec-a9d1-f2940e85be41" class="article-paragraph">La partie qui manque à son obligation d'identification par le numéro visé à l'alinéa&nbsp;2, supporte toutes les conséquences de l'absence d'enregistrement du bail.</p>
+    </div>
+    <div>
+     <p id="2efaad04-9480-4fdd-8590-8dd4d7bf114e" class="article-paragraph">&nbsp;2.&nbsp;Le Gouvernement rédige une annexe pour chaque type de baux, contenant une explication synthétique et pédagogique des dispositions légales relatives aux éléments suivants:</p>
+    </div>
+    <div>
+     <p id="f0f1eb75-dc2b-4fa3-98ae-16e52790a6ec" class="article-paragraph">–&nbsp;les dispositions en matière de normes de salubrité, sécurité et habitabilité; une explication sur la nature d'une règle impérative;</p>
+    </div>
+    <div>
+     <p id="6c34831d-26b9-4d9d-a828-4d26b4e8c6c5" class="article-paragraph">–&nbsp;les dispositions relatives au bail écrit, à son enregistrement et à la gratuité de l'enregistrement;</p>
+    </div>
+    <div>
+     <p id="d92a1ba0-592f-4c7c-84fa-8884d0dfbcec" class="article-paragraph">–&nbsp;la durée du bail;</p>
+    </div>
+    <div>
+     <p id="d8073c44-bf3b-4d1c-92d9-35770fc05218" class="article-paragraph">–&nbsp;les possibilités de révision du loyer, l'indexation, les charges;</p>
+    </div>
+    <div>
+     <p id="ee1ced37-43a8-44f5-90de-1b71d146dca2" class="article-paragraph">–&nbsp;les règles établies en matière de réparations locatives; les possibilités de mettre fin au bail et les dispositions y afférant;</p>
+    </div>
+    <div>
+     <p id="289f9f85-bcc6-47cb-ae97-17bc400835aa" class="article-paragraph">–&nbsp;les dispositions liées au changement de propriétaire; les possibilités pour les parties de pouvoir être assistées en cas de litige. Cette annexe est obligatoirement jointe au contrat de bail.</p>
+    </div>
+    <div>
+     <p id="42dd89ca-2447-4b37-8648-3597268180dd" class="article-paragraph">&nbsp;3.&nbsp;La partie contractante la plus diligente peut, faute d'exécution dans les huit jours d'une mise en demeure signifiée par envoi recommandé ou par exploit d'huissier, contraindre l'autre partie, par voie procédurale s'il y échet,</p>
+    </div>
+    <div>
+     <p id="34e86720-1732-4c91-971d-cf9c64c19e6b" class="article-paragraph">à dresser, compléter ou signer une convention écrite selon le paragraphe&nbsp;1<sup>er</sup> et requérir si besoin que le jugement vaille bail écrit.</p>
+    </div>
+    <div>
+     <p id="4ad0ef30-4d15-4fd1-be97-82f5add6f2b0" class="article-paragraph">La compétence du juge est limitée par l'existence préalable d'un contrat oral entre les parties.</p>
+    </div>
+    <div>
+     <p id="ead3be56-e42e-453d-a4e9-b9cc410761c7" class="article-paragraph">&nbsp;4.&nbsp;Le Gouvernement arrête un modèle-type de contrat de bail à valeur indicative.</p>
+    </div>
+    <div>
+     <p id="4cb0fac9-6ae3-4160-b231-e0b5cf103c4c" class="article-paragraph">&nbsp;5.&nbsp;Les paragraphes&nbsp;1<sup>er</sup> et 3 sont impératifs.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="04a3818c-08f8-464d-a5a6-11c0dbddc76a">
+   <p class="article-title">Art. 4.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="2ba0a464-ad33-4522-9c4f-a8427f800930" class="article-paragraph">Si le bail fait sans écrit n'a encore reçu aucune exécution, et que l'une des parties le nie, la preuve ne peut être reçue par témoins, quelque modique qu'en soit le prix, et quoiqu'on allègue qu'il y a eu des arrhes données.</p>
+    </div>
+    <div>
+     <p id="26c096db-e89c-4b4c-8c41-9a722a691ff5" class="article-paragraph">Le serment peut seulement être déféré à celui qui nie le bail.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="f3074064-2f2b-4750-be12-41622bb7a0bd" class="section">
+   <span>Section 2<br>
+    Communication publique</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="478e51dc-1081-43e1-a046-ae238455c875">
+   <p class="article-title">Art. 5.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="f2881cdd-86ce-4fa0-b3cd-bc5a8ad90934" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Sans préjudice des articles&nbsp;34,&nbsp;4, et 36 du décret du 28&nbsp;novembre 2013 relatif à la performance énergétique des bâtiments et des sanctions qui sont attachées à la violation de ces dispositions, toute communication publique ou officielle de mise en location contient à tout le moins:</p>
+    </div>
+    <div>
+     <p id="f70923f0-b821-4fef-bce0-66cdcf1b2b00" class="article-paragraph">1°&nbsp;le montant du loyer hors charges;</p>
+    </div>
+    <div>
+     <p id="0ed13038-39ed-4fdf-9a11-d15dbbeef7d2" class="article-paragraph">2°&nbsp;le caractère forfaitaire ou provisionnel des charges privatives et communes éventuelles;</p>
+    </div>
+    <div>
+     <p id="78a3afb1-aa94-4f1b-971c-55a4333ed54b" class="article-paragraph">3°&nbsp;le montant et la nature des charges communes éventuelles;</p>
+    </div>
+    <div>
+     <p id="d3670960-fa28-4eb7-9fa7-6b92e3dabb6d" class="article-paragraph">4°&nbsp;le montant et la nature des charges privatives si celles-ci ont un caractère forfaitaire.</p>
+    </div>
+    <div>
+     <p id="4cabdf83-7207-49ec-b0c9-03a141f2728c" class="article-paragraph">&nbsp;2.&nbsp;Tout non-respect par le bailleur ou son mandataire des obligations visées au paragraphe&nbsp;1<sup>er</sup> peut entraîner le paiement d'une amende administrative fixée entre 50&nbsp;euros et 200&nbsp;euros.</p>
+    </div>
+    <div>
+     <p id="f62cc070-4ed8-4f50-a1d6-99b664a4c8f4" class="article-paragraph">Les communes, en tant qu'autorité décentralisée, peuvent constater, poursuivre et sanctionner les manquements aux obligations du présent article. La commune compétente est celle où le bien est situé. Ces manquements sont constatés, poursuivis et sanctionnés selon les formes, délais et procédures visés aux articles&nbsp;6, 7, 20, 21,&nbsp;&nbsp;1<sup>er</sup> et 3, 25, 26,&nbsp;&nbsp;1<sup>er</sup> et 3, 27 alinéas&nbsp;1<sup>er</sup> et 4, 30, 31, 33 alinéa&nbsp;1<sup>er</sup>, 43 et 44 de la loi du 24&nbsp;juin 2013 relative aux sanctions administratives communales.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="c88d5135-8772-4f78-b20a-57e8ed5804c8" class="section">
+   <span>Section 3<br>
+    Droits et obligations du bailleur</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="098b7a35-1c5c-40cb-bd03-6a13b35ce85f">
+   <p class="article-title">Art. 6.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="eefd6f09-ffe5-4a45-9e96-aaf8cda6a2fb" class="article-paragraph">Le bailleur choisit le preneur librement et sans discrimination, au sens du décret du 6&nbsp;novembre 2008 relatif à la lutte contre certaines formes de discrimination.</p>
+    </div>
+    <div>
+     <p id="1c03fae4-cdcb-4c21-8b61-a7148bf89707" class="article-paragraph">Le bailleur peut solliciter auprès du candidat preneur les données générales suivantes en vue de procéder à la sélection et à la conclusion du contrat de bail, et le cas échéant, les justificatifs y afférents:</p>
+    </div>
+    <div>
+     <p id="34169d29-6f2b-4b6d-893b-b3c71f4c5648" class="article-paragraph">1°&nbsp;nom et prénom du ou des candidats preneurs;</p>
+    </div>
+    <div>
+     <p id="209f1ec0-576d-40af-983e-073ed08336f9" class="article-paragraph">2°&nbsp;un moyen de communication avec le candidat;</p>
+    </div>
+    <div>
+     <p id="e30482b1-c2f0-42bb-a1d4-e699592c07f0" class="article-paragraph">3°&nbsp;l'adresse du candidat;</p>
+    </div>
+    <div>
+     <p id="86cdb5b5-af68-497a-a8f9-cb7308f89037" class="article-paragraph">4°&nbsp;la date de naissance ou, le cas échéant, une preuve de la capacité à contracter;</p>
+    </div>
+    <div>
+     <p id="d33f9f89-0592-4340-abd3-d0dcbf2b98f7" class="article-paragraph">5°&nbsp;la composition de ménage;</p>
+    </div>
+    <div>
+     <p id="2a4cc709-3067-4334-b06f-d1f5f04e2584" class="article-paragraph">6°&nbsp;l'état civil du preneur s'il est marié ou cohabitant légal;</p>
+    </div>
+    <div>
+     <p id="4221aea0-2758-4c01-be73-8bc83d86d7c8" class="article-paragraph">7°&nbsp;le montant des ressources financières dont dispose le candidat-preneur;</p>
+    </div>
+    <div>
+     <p id="294bc6a3-57ef-4714-a693-410ae720e44d" class="article-paragraph">8°&nbsp;la preuve du paiement des trois derniers loyers.</p>
+    </div>
+    <div>
+     <p id="74d2fbb1-2440-4d5a-b047-d22085a3ea14" class="article-paragraph">Aucune autre donnée ne peut être exigée de la part du bailleur à moins qu'elle poursuive une finalité légitime et que la demande soit justifiée par des motifs sérieux, proportionnés avec la finalité poursuivie.</p>
+    </div>
+    <div>
+     <p id="b9c37471-50d4-4a27-b447-46c1d461e4a0" class="article-paragraph">L'alinéa&nbsp;3 s'applique sans préjudice pour les opérateurs immobiliers de requérir les informations nécessaires à l'exercice de leurs missions définies dans le Code wallon du Logement et de l'Habitat durable.</p>
+    </div>
+    <div>
+     <p id="fb0eaca0-f5c0-40eb-a718-ec2db3774172" class="article-paragraph">Cet article est d'ordre public.</p>
+    </div>
+    <div>
+     <p id="78ed5452-8e57-489e-9624-bbf9e91fd33a" class="article-paragraph"><i>(NDLR: par son arrêt n<b>°23/2020</b>, la Cour Constitutionnelle a considéré que les informations listées à l'art. 6 n'étaient pas excessives)</i></p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="f252a1eb-1915-4f61-b072-002e42b56a08">
+   <p class="article-title">Art. 7.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="2814e5c9-476b-4488-8f04-961c93dd29a7" class="article-paragraph">Le bailleur:</p>
+    </div>
+    <div>
+     <p id="ca6d524b-bcd3-4e4f-896b-b6e29022be1d" class="article-paragraph">1°&nbsp;délivre au preneur la chose louée en bon état de réparations de toute espèce;</p>
+    </div>
+    <div>
+     <p id="3a781b5e-7c1e-43f9-9170-b2e9a990b609" class="article-paragraph">2°&nbsp;entretient cette chose en état de servir à l'usage pour laquelle elle a été louée et y fait toutes les réparations qui peuvent devenir nécessaires, autres que locatives;</p>
+    </div>
+    <div>
+     <p id="2a8b6587-6f72-4208-abc3-b0bc3f1f04df" class="article-paragraph">3°&nbsp;en fait jouir paisiblement le preneur;</p>
+    </div>
+    <div>
+     <p id="1a2787d0-1f53-4b62-aad7-5b0632b13432" class="article-paragraph">4°&nbsp;ne change pas la forme de la chose louée.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="862e8ba1-a581-4658-96d4-4a8c10d4c4b5">
+   <p class="article-title">Art. 8.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="368ca19f-9921-489b-af04-699d1dec69bd" class="article-paragraph">Les réparations réputées locatives occasionnées uniquement par la vétusté ou force majeure sont à charge du bailleur.</p>
+    </div>
+    <div>
+     <p id="6db29ddf-fb88-4111-8e90-76b56bbd0660" class="article-paragraph">Le Gouvernement arrête une liste non limitative des réparations locatives.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="2fdaba18-e394-4c08-b2e1-2e1df05eb699">
+   <p class="article-title">Art. 9.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="532d4609-ab5f-47ba-8ece-05edddf912d0" class="article-paragraph">&nbsp;1<sup>er</sup>.(Sauf dans l'hypothèse d'un bail à rénovation, l'habitation louée répond aux exigences de sécurité, de salubrité et d'habitabilité visées aux articles&nbsp;3 à 4bis du Code wallon de l'habitation durable.- Décret du 02/05/2019)</p>
+    </div>
+    <div>
+     <p id="82e99e16-bfa6-42e5-bca7-4d7fbeb99fdd" class="article-paragraph">&nbsp;2.&nbsp;Si l'habitation louée ne répond pas aux exigences élémentaires visées au paragraphe&nbsp;1<sup>er</sup>, et si le bailleur, préalablement mis en demeure, n'exécute pas les travaux nécessaires pour mettre le bien loué en conformité, le preneur, lorsque la non-conformité ne lui est pas imputable, peut soit exiger l'exécution de ces travaux, soit demander la résolution du contrat avec dommages et intérêts.</p>
+    </div>
+    <div>
+     <p id="bd1dfdd4-2094-40f7-8e20-d47d722b5888" class="article-paragraph">En attendant l'exécution des travaux, le juge peut accorder une diminution du loyer.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="3a056b76-59db-4544-a818-a457824db553">
+   <p class="article-title">Art. 10.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="028b0d46-b5ff-44bd-95cb-78c47624c2c7" class="article-paragraph">Il est dû garantie au preneur pour tous les vices ou défauts de la chose louée qui en empêchent l'usage, quand même le bailleur ne les aurait pas connus lors de la conclusion du bail.</p>
+    </div>
+    <div>
+     <p id="912bf52e-f961-4400-8792-651ea5c8c09b" class="article-paragraph">S'il résulte de ces vices ou défauts quelque perte pour le preneur, le bailleur est tenu de l'indemniser.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="16c7a052-27dc-4348-a2d6-d074978b71fb">
+   <p class="article-title">Art. 11.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="13a65f04-e417-4793-9eaf-c2a45408712f" class="article-paragraph">Si le preneur emploie la chose louée à un autre usage que celui auquel elle a été destinée, ou dont il puisse résulter un dommage pour le bailleur, celui-ci peut, suivant les circonstances, demander la résolution du bail.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="bf9dde3c-3826-4b2c-94c8-49a16a85f637">
+   <p class="article-title">Art. 12.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="9571379a-0290-43ad-b158-ad94533e1a86" class="article-paragraph">Si, pendant la durée du bail, la chose louée est détruite en totalité par cas fortuit, le bail est résilié de plein droit; si elle n'est détruite qu'en partie, le preneur peut, suivant les circonstances, demander ou une diminution du prix, ou la résiliation du bail. Dans l'un et l'autre cas, il n'y a lieu à aucun dédommagement.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="e714170c-4019-47c1-b42e-be21195edd7f">
+   <p class="article-title">Art. 13.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="dadd3452-84ce-4a51-bdc5-0720ac18bfdb" class="article-paragraph">Le bailleur n'est pas tenu de garantir le preneur du trouble que des tiers apportent par voies de fait à sa jouissance, sans prétendre d'ailleurs aucun droit sur la chose louée; sauf au preneur à les poursuivre en son nom personnel.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="4a060d5f-8d6d-4974-97f7-4de8b7316172" class="section">
+   <span>Section 4<br>
+    Droits et obligations du preneur</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="7a3dd8ac-bda3-4c41-831a-9b4480025fd4">
+   <p class="article-title">Art. 14.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="64b04590-ed70-4876-8ec5-37af440bb04b" class="article-paragraph">Le preneur:</p>
+    </div>
+    <div>
+     <p id="2d505c8e-f50e-440e-82c0-d76af6d8a1bb" class="article-paragraph">1°&nbsp;use de la chose louée en bon père de famille, et suivant la destination qui lui a été donnée par le bail, ou suivant celle présumée d'après les circonstances, à défaut de convention;</p>
+    </div>
+    <div>
+     <p id="f737c19b-fcd8-4bb3-8684-421d1a2b2e77" class="article-paragraph">2°&nbsp;paye le prix du bail aux termes et délais convenus.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1cf66f20-8946-4604-ac32-ec101040c666">
+   <p class="article-title">Art. 15.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="1f4f2f13-0b12-4303-a05f-8f3ffc8117cd" class="article-paragraph">Le preneur est tenu des réparations locatives ou de menu entretien. On entend par réparations locatives ou de menu entretien les réparations de minimes importances et dues à l'utilisation normale des lieux par le preneur.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="ece3fe2b-be77-474d-a406-7c92703138e2">
+   <p class="article-title">Art. 16.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="bc5862c8-f032-454c-a179-f47290a2c044" class="article-paragraph">Le preneur répond des dégradations ou des pertes qui arrivent pendant sa jouissance, à moins qu'il ne prouve qu'elles ont eu lieu sans sa faute.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="6547ebd3-149a-453a-ada8-c8ffd072c0ba">
+   <p class="article-title">Art. 17.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="8f34843c-8cb3-4de1-9ff4-f410411c0085" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Le preneur répond de l'incendie, à moins qu'il ne prouve que celui-ci s'est déclaré sans sa faute.</p>
+    </div>
+    <div>
+     <p id="71abe89a-8a9d-4466-a299-55404a5df181" class="article-paragraph">&nbsp;2.&nbsp;La responsabilité du preneur visée au paragraphe&nbsp;1<sup>er</sup> est couverte par une assurance.</p>
+    </div>
+    <div>
+     <p id="fc27174f-f335-40ac-900a-b0dd154ec964" class="article-paragraph">Sauf si les parties en conviennent autrement, le preneur contracte cette assurance préalablement à l'entrée dans les lieux. Il apporte la preuve du paiement des primes annuellement. Si le preneur reste en défaut d'apporter la preuve du paiement des primes dans le mois suivant l'entrée dans les lieux ou, ultérieurement, dans le mois suivant la date anniversaire de l'entrée dans les lieux, le bailleur peut solliciter auprès de son organisme assureur assurant l'habitation d'ajouter, au profit du preneur, une clause d'abandon de recours à son contrat d'assurance «&nbsp;habitation&nbsp;». Dans ce cas, il peut en répercuter le coût au preneur. La franchise peut être laissée à charge du preneur si sa responsabilité est engagée.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="83781951-9d70-4ee8-8980-78aff6a86de6">
+   <p class="article-title">Art. 18.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="7495d48c-35b8-4180-be0f-bdcb2004f6df" class="article-paragraph">Le preneur est tenu des dégradations et des pertes qui arrivent par le fait des personnes de son habitation ou de ses sous-locataires.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="af41086c-4c51-4882-b328-0f97736912e8">
+   <p class="article-title">Art. 19.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="38e654cc-afb4-4340-855b-a5ac2ddbb8ba" class="article-paragraph">En cas de résolution par la faute du preneur, celui-ci est tenu de payer le prix du bail pendant le temps nécessaire à la relocation, sans préjudice des dommages et intérêts qui ont pu résulter de l'abus.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="b9b12bb1-aac4-4eff-9133-842b70202614">
+   <p class="article-title">Art. 20.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="ac9c336c-9581-49ef-a770-7f4a2f7fda0a" class="article-paragraph">Le défaut du preneur de garnir le bien d'habitation de meubles en suffisance, constitue une cause de résolution fautive du bail, à moins qu'il ne donne des sûretés capables de répondre du loyer.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="f5cbff2c-1dc4-4913-a538-b5e3437ea37a">
+   <p class="article-title">Art. 21.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="3fb9cc2e-3dbb-4278-b8a8-ad6f61034606" class="article-paragraph">Si, durant le bail, la chose louée a besoin de réparations urgentes et qui ne puissent être différées jusqu'à sa fin ou si des travaux économiseurs d'énergie dont la liste est établie par le Gouvernement sont réalisés aux conditions fixées par celui-ci, le preneur doit les souffrir, quelque incommodité qu'elles lui causent, et quoiqu'il soit privé, pendant qu'elles se font, d'une partie de la chose louée.</p>
+    </div>
+    <div>
+     <p id="b09d4d0e-8581-4628-935c-69c3539099f9" class="article-paragraph">Si ces réparations ou ces travaux économiseurs d'énergie durent plus de quarante jours, le prix du bail sera diminué à proportion du temps et de la partie de la chose louée dont il aura été privé.</p>
+    </div>
+    <div>
+     <p id="843c6948-21a9-432c-a445-f0bcd9203596" class="article-paragraph">Si les réparations ou les travaux économiseurs d'énergie sont de telle nature qu'ils rendent inhabitable ce qui est nécessaire au logement du preneur et de sa famille, celui-ci pourra faire résilier le bail.</p>
+    </div>
+    <div>
+     <p id="9201fa01-de02-40cd-868e-812e23de0c5b" class="article-paragraph"><i>(NDLR: par son arrêt n<b>°23/2020</b>, la Cour Constitutionnelle a validé cette disposition)</i></p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="59345116-7372-46e9-923f-6dac0dcc5e6f">
+   <p class="article-title">Art. 22.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="90f51c8f-aaf7-48e0-9179-4a7379c7f591" class="article-paragraph">Si le preneur a été troublé dans sa jouissance par suite d'une action concernant la propriété du fonds, il a droit à une diminution proportionnée sur le prix du bail, pourvu que le trouble et l'empêchement aient été dénoncés au bailleur.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="49f94dbc-d6ea-45bb-87f4-88748a9f7d27">
+   <p class="article-title">Art. 23.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="eb3bcd3f-5e86-4da4-982e-bc25384b40a9" class="article-paragraph">Si ceux qui ont commis les voies de fait prétendent avoir quelque droit sur la chose louée ou si le preneur est lui-même cité en justice pour se voir condamner au délaissement de la totalité ou de partie de cette chose, ou à souffrir l'exercice de quelque servitude, il doit appeler le bailleur en garantie, et doit être mis hors d'instance, s'il l'exige, en nommant le bailleur pour lequel il possède.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="a1d90cdf-7c70-460d-9384-707e9ddcab1e" class="section">
+   <span>Section 5<br>
+    Frais et charges imposés aux preneurs</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="0213bbb2-5f50-4f4c-9dcc-98aff409a5f0">
+   <p class="article-title">Art. 24.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="4ce78234-c37a-4b28-9c7a-9b997c8f90df" class="article-paragraph">§ 1<sup>er</sup>.&nbsp;Sauf dans le cas où il a été expressément convenu que les frais et charges imposés au preneur sont fixés forfaitairement, ils correspondent à des dépenses réelles.</p>
+    </div>
+    <div>
+     <p id="920b15ea-c43f-4c26-9eb8-b936fa3108ec" class="article-paragraph">Ces frais et charges sont mentionnés dans un compte distinct.</p>
+    </div>
+    <div>
+     <p id="7cd9066a-c658-404d-98e3-28bebb10fa61" class="article-paragraph">L'ensemble des documents établissant ces dépenses, reprenant les rubriques et les calculs détaillés (formules, quotités...), sont produits.</p>
+    </div>
+    <div>
+     <p id="134d09d5-8737-470f-a6e1-b6ec327ce7fa" class="article-paragraph">Dans le cas d'immeubles à appartements multiples, dont la gestion est assurée par une même personne, l'obligation est remplie dès lors que le bailleur fait parvenir au preneur un relevé des frais et charges, et que la possibilité est offerte à celui-ci ou à son mandataire spécial, de consulter les documents au domicile de la personne physique ou au siège de la personne morale qui assure la gestion.</p>
+    </div>
+    <div>
+     <p id="60634b81-74f1-4b2b-ba96-ce47f0b1a21c" class="article-paragraph">§ 2.&nbsp;Les dispositions contractuelles contraires au paragraphe&nbsp;1<sup>er</sup> sont nulles.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="681c4e4b-8b6a-44c3-8cdf-7bc370727d6d">
+   <p class="article-title">Art. 25.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="ab62ae9f-e38e-4701-860a-6d9ed6bd0b57" class="article-paragraph">§ 1<sup>er</sup>.&nbsp;Les sommes que le preneur aurait payées au-delà de celles dues en application du présent décret ou du contrat de bail, lui sont remboursées à sa demande.</p>
+    </div>
+    <div>
+     <p id="d73f5193-ffd9-4d72-89e5-1a2d1510cde3" class="article-paragraph">Celle-ci est adressée au bailleur par envoi recommandé.</p>
+    </div>
+    <div>
+     <p id="63bbcab7-4d81-400a-816e-0f4582d86b55" class="article-paragraph">La restitution n'est toutefois exigible que pour les montants échus et payés au cours des cinq ans qui précèdent cette demande.</p>
+    </div>
+    <div>
+     <p id="66f7df30-8350-478d-bfc3-93e99cb3d33c" class="article-paragraph">L'action en recouvrement se prescrit dans le délai d'un an comme prévu à l'article&nbsp;2273 du Code civil.</p>
+    </div>
+    <div>
+     <p id="e85401f2-ad8f-4d51-95e4-588cdff2b8d7" class="article-paragraph">§ 2.&nbsp;Les dispositions contractuelles contraires au paragraphe&nbsp;1<sup>er</sup> sont nulles.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="a59bfbb9-c1a7-40a0-ad56-5c0c535caa98" class="section">
+   <span>Section 6<br>
+    Indexation</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="2c490818-28b9-492a-a17a-26bc4d999ebd">
+   <p class="article-title">Art. 26.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="36a3aacf-e988-4c04-a9e1-32b7b2fb7849" class="article-paragraph">§1<sup>er</sup>.&nbsp;Si une adaptation du loyer au coût de la vie a été convenue, elle ne peut être appliquée qu'une fois par année de location et au plus tôt au jour anniversaire de l'entrée en vigueur du bail. Cette adaptation est faite sur base des fluctuations de l'indice santé tel que défini à l'article&nbsp;2 de l'arrêté royal du 24&nbsp;décembre 1993 portant exécution de la loi du 6&nbsp;janvier 1989 de sauvegarde de la compétitivité du pays.</p>
+    </div>
+    <div>
+     <p id="1d6fc42c-247a-4971-b48a-d2dd8deacee3" class="article-paragraph">Le loyer adapté ne peut dépasser le montant qui résulte de la formule suivante: loyer de base multiplié par le nouvel indice et divisé par l'indice de départ.</p>
+    </div>
+    <div>
+     <p id="db3a7808-9dd4-46b8-a174-8a0c607aa94b" class="article-paragraph">Le loyer de base est le loyer qui résulte de la convention ou d'un jugement, à l'exclusion de tous frais et charges quelconques expressément laissés à charge du preneur par le bail.</p>
+    </div>
+    <div>
+     <p id="7e4b7037-35f0-48eb-9f05-8f115e097094" class="article-paragraph">Le nouvel indice est l'indice santé du mois qui précède celui de l'anniversaire de l'entrée en vigueur du bail.</p>
+    </div>
+    <div>
+     <p id="bccb2f23-3481-4fda-a1f2-9654b5fdabe2" class="article-paragraph">L'indice de base est l'indice santé du mois précédant le mois pendant lequel la convention a été conclue.</p>
+    </div>
+    <div>
+     <p id="abb55ed9-f79b-49ed-a36d-be9dbc05dc50" class="article-paragraph">§2.&nbsp;Les dispositions contractuelles dont l'effet excéderait l'adaptation prévue au présent article sont réductibles à celle-ci.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="3d198118-e92e-438d-b0bb-e9a146bf1e68" class="section">
+   <span>Section 7<br>
+    État des lieux</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="3a9bae16-5e6f-4154-b877-40cae6c1fd4e">
+   <p class="article-title">Art. 27.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="68139c1a-fd62-4c65-a89b-2213d8698234" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Les parties dressent un état des lieux d'entrée détaillé contradictoirement et à frais communs. Cet état des lieux est dressé, soit au cours de la période où les lieux sont inoccupés, soit au cours du premier mois d'occupation. Il est annexé au contrat de bail écrit et sera également soumis à enregistrement.</p>
+    </div>
+    <div>
+     <p id="4ca1260f-7fe9-4954-843e-2c61b01c5a7d" class="article-paragraph">Le Gouvernement arrête un modèle-type d'état des lieux d'entrée à valeur indicative.</p>
+    </div>
+    <div>
+     <p id="32914a75-3ad7-4f51-b3be-ca180a794967" class="article-paragraph">À défaut d'accord entre les parties, le juge de paix, saisi par requête introduite dans les 15&nbsp;jours suivants l'expiration du délai d'un mois désigne un expert pour procéder à l'état des lieux. Le jugement est exécutoire nonobstant opposition et n'est pas susceptible d'appel.</p>
+    </div>
+    <div>
+     <p id="0fe2cad0-6883-4abc-bd57-266de6287f9b" class="article-paragraph">&nbsp;2.&nbsp;Sauf convention contraire, l'état des lieux d'entrée comporte au minimum:</p>
+    </div>
+    <div>
+     <p id="3adb711c-db3a-401d-9537-469778b3944e" class="article-paragraph">1°&nbsp;la date du constat;</p>
+    </div>
+    <div>
+     <p id="06effce1-1d44-45bd-b66c-2708ad430a38" class="article-paragraph">2°&nbsp;l'identité et la qualité du ou des auteurs des constatations;</p>
+    </div>
+    <div>
+     <p id="8ec0497d-2a14-4ba0-a3c6-6d92cbdf30a7" class="article-paragraph">3°&nbsp;les références du bail: coordonnées des parties, adresse du bien, date de début du bail;</p>
+    </div>
+    <div>
+     <p id="7f12eb91-fa52-444d-aa6d-e8aea0836e12" class="article-paragraph">4°&nbsp;une note générale reprenant un aperçu rapide de l'état du bien, des matériaux et des équipements ainsi que l'état général d'entretien et de propreté des pièces;</p>
+    </div>
+    <div>
+     <p id="c9d39ee6-66f3-42cb-9655-3fd859bf7544" class="article-paragraph">5°&nbsp;la description de l'état apparent, des éventuels dégâts et état de propreté de chaque pièce;</p>
+    </div>
+    <div>
+     <p id="aed561c1-27f3-447e-8b8d-eddb27f7cf0d" class="article-paragraph">6°&nbsp;l'état et le fonctionnement apparent des équipements présents;</p>
+    </div>
+    <div>
+     <p id="07112f68-8a81-4101-9c0e-bf31677493d6" class="article-paragraph">7°&nbsp;le relevé des documents d'entretien des équipements et de leur date d'exécution;</p>
+    </div>
+    <div>
+     <p id="1e1a317f-e82d-41bd-a762-7225f84395cf" class="article-paragraph">8°&nbsp;le relevé des index des compteurs et des jauges des citernes;</p>
+    </div>
+    <div>
+     <p id="87510cf8-9d79-42df-b615-cf57d29260a6" class="article-paragraph">9°&nbsp;la consignation des clés, télécommandes, badges, puces et autres dispositifs remis au preneur;</p>
+    </div>
+    <div>
+     <p id="fd8ae5ab-b242-4560-b623-d65ed67c324b" class="article-paragraph">10°&nbsp;l'existence et la localisation des équipements en matière de sécurité visés à l'article&nbsp;4 <i>bis</i> du Code wallon du Logement et de l'Habitat durable;</p>
+    </div>
+    <div>
+     <p id="d0d56436-f367-45d4-b9f2-b3e9b86fe4fc" class="article-paragraph">11°&nbsp;les signatures précédées de la mention «&nbsp;lu et approuvé&nbsp;» des parties présentes ou de leur mandataire;</p>
+    </div>
+    <div>
+     <p id="1c5d4b1b-86f7-40be-9cd7-0ddda9c8ff5c" class="article-paragraph">12°&nbsp;la signature du ou des auteurs chargés des constatations.</p>
+    </div>
+    <div>
+     <p id="cad540fd-b833-4aaa-8cda-c09c8290509a" class="article-paragraph">&nbsp;3.&nbsp;Si des modifications importantes ont été apportées aux lieux loués après que l'état des lieux d'entrée ait été établi, chacune des parties peut exiger qu'un avenant à l'état des lieux soit rédigé contradictoirement et à frais communs.</p>
+    </div>
+    <div>
+     <p id="f2607f97-2bd9-48b3-a794-919c222ce831" class="article-paragraph">À défaut d'accord, la procédure prévue au paragraphe&nbsp;1<sup>er</sup> est d'application, sauf en ce qui concerne les délais.</p>
+    </div>
+    <div>
+     <p id="944e7419-e612-4d7d-b1c3-ee7ac840b652" class="article-paragraph">&nbsp;4.&nbsp;Chaque partie peut requérir l'établissement d'un état des lieux de sortie contradictoire et à frais partagés.</p>
+    </div>
+    <div>
+     <p id="4ee17e60-59a0-4e9d-8724-0ab3fa3512cc" class="article-paragraph">&nbsp;5.&nbsp;Sauf convention contraire, l'état des lieux de sortie comporte au minimum:</p>
+    </div>
+    <div>
+     <p id="30f3ed6c-9f86-41a4-89af-c3952b998961" class="article-paragraph">1°&nbsp;la date des constatations;</p>
+    </div>
+    <div>
+     <p id="554c9b05-7058-434f-8015-7c3308a210bd" class="article-paragraph">2°&nbsp;l'identité et la qualité du ou des auteurs des constatations;</p>
+    </div>
+    <div>
+     <p id="9543e607-eecd-4d24-a7bc-b7fdf1929b29" class="article-paragraph">3°&nbsp;la désignation du bien objet de l'expertise;</p>
+    </div>
+    <div>
+     <p id="4d3a95f6-0000-430d-96b0-83f9847d5465" class="article-paragraph">4°&nbsp;les références à la date du bail, à la date du procès-verbal d'état des lieux locatif, à la durée d'occupation des lieux et à tout avenant;</p>
+    </div>
+    <div>
+     <p id="3b00970b-fb2d-47a6-be82-5c8924a43a27" class="article-paragraph">5°&nbsp;la référence à l'éventuel établissement des constatations matérielles des manquements et dégâts imputables au preneur;</p>
+    </div>
+    <div>
+     <p id="38cb449f-65c2-40c0-9f06-ea01f44e1132" class="article-paragraph">6°&nbsp;le relevé des index des compteurs et des jauges des citernes;</p>
+    </div>
+    <div>
+     <p id="0756be3c-b7fc-4e1e-8839-3feb06cc8a79" class="article-paragraph">7°&nbsp;la consignation des clés, télécommandes, badges, puces et autres dispositifs remis au preneur;</p>
+    </div>
+    <div>
+     <p id="b99b03cb-fddd-4af0-9413-1077ca3f57db" class="article-paragraph">8°&nbsp;les éventuelles observations relatives à des éléments ou documents restant à remettre;</p>
+    </div>
+    <div>
+     <p id="4108ceb9-c510-402b-82db-e456b23d2960" class="article-paragraph">9°&nbsp;le lieu et la date de signature;</p>
+    </div>
+    <div>
+     <p id="e71985c2-6b30-4396-bdec-174aa1a40a8e" class="article-paragraph">10°&nbsp;les signatures précédées de la mention «&nbsp;lu et approuvé&nbsp;» des parties présentes ou de leur mandataire;</p>
+    </div>
+    <div>
+     <p id="23705948-c520-4f2a-a4b7-eda4efac67aa" class="article-paragraph">11°&nbsp;la ou les signatures du ou des auteurs des constatations.</p>
+    </div>
+    <div>
+     <p id="7bc67d58-3514-4160-8d62-dfc743f989dd" class="article-paragraph">Cet état des lieux est établi après la libération des lieux par le preneur et avant la remise des clés au bailleur.</p>
+    </div>
+    <div>
+     <p id="3878d8b8-6202-482a-8835-5c863a241193" class="article-paragraph">À défaut d'accord entre les parties, le juge de paix, saisi par requête introduite avant la date de remise des clés désigne un expert pour procéder à l'état des lieux. Le jugement est exécutoire nonobstant opposition et n'est pas susceptible d'appel.</p>
+    </div>
+    <div>
+     <p id="37a9ab95-940b-40b2-8229-043dde3e539b" class="article-paragraph">&nbsp;6.&nbsp;Les paragraphes&nbsp;1<sup>er</sup> et 3 sont impératifs.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="aa86e7e1-2588-425f-838d-2fa59d620d16">
+   <p class="article-title">Art. 28.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="a3160bee-beb3-4040-a73a-960eb1456349" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;S'il n'a pas été fait état des lieux détaillé, le preneur est présumé avoir reçu la chose louée dans le même état que celui où elle se trouve à la fin du bail, sauf la preuve contraire, qui peut être fournie par toutes voies de droit.</p>
+    </div>
+    <div>
+     <p id="75acc59f-5788-43fe-8cf8-b3b340c68083" class="article-paragraph">&nbsp;2.&nbsp;S'il a été fait un état des lieux détaillé entre le bailleur et le preneur, celui-ci doit rendre la chose telle qu'il l'a reçue, suivant cet état, excepté ce qui a péri ou a été dégradé par vétusté ou force majeure.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="ec58aeb3-0a3b-4b19-9460-029594d4fbcb" class="section">
+   <span>Section 8<br>
+    Modalités d'exécution et de fin de bail</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="01a37ec9-cf1f-4c27-a77c-ecd6f0384a2a">
+   <p class="article-title">Art. 29.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="dc680df0-cc51-476a-8a1f-de2542c3b86f" class="article-paragraph">Sans préjudice de l'article&nbsp;39, le bail conclu pour une durée indéterminée est censé fait au mois.</p>
+    </div>
+    <div>
+     <p id="1d303638-b304-4540-9945-ae96ced5198d" class="article-paragraph">Il ne pourra y être mis fin que moyennant un congé d'un mois.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1959fe1a-5742-4745-8333-b81785c8dafa">
+   <p class="article-title">Art. 30.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="acc20338-8197-40c8-86ce-0672f76a696b" class="article-paragraph">Le congé peut être notifié soit par envoi recommandé, soit par exploit d'huissier de justice, soit par remise entre les mains du (des) destinataire(s) ayant signé le double avec indication de la date de réception.</p>
+    </div>
+    <div>
+     <p id="d891b8f0-4c88-4274-b6eb-4f73bb41436a" class="article-paragraph">Dans tous les cas où un congé peut être donné à tout moment, le délai de préavis prend cours le premier jour du mois qui suit le mois durant lequel le congé est donné.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="fa3d04e3-7afc-42ed-a9b9-935dc9d624a4">
+   <p class="article-title">Art. 31 .</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="fa342c5c-3e8b-4daa-807c-a75cdcb763e5" class="article-paragraph">Le bail cesse de plein droit à l'expiration du terme fixé sans qu'il soit nécessaire de donner congé.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="871c95d7-16ed-4eaf-b824-f89faca7c39d">
+   <p class="article-title">Art. 32.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="98ecedb1-b40b-4015-9109-f7f298973299" class="article-paragraph">Si à l'expiration du bail conclu pour une durée déterminée, le preneur reste dans les lieux sans opposition du bailleur, le bail est reconduit aux mêmes conditions, y compris la durée.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="6dba7fd7-a382-4c8f-af92-91c80d6de2c3">
+   <p class="article-title">Art. 33.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="ff74e8b3-43c3-470a-8636-a6428fae1e2d" class="article-paragraph">Lorsqu'il y a un congé signifié, le preneur, quoiqu'il ait continué sa jouissance, ne peut invoquer la tacite reconduction.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="61ed578e-37b9-4dab-be1b-c27c3e9f8173">
+   <p class="article-title">Art. 34.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="57683311-e78a-4660-a1b6-64e4576dc557" class="article-paragraph">Sauf stipulation contraire, dans le cas de l'article&nbsp;32, les obligations de la caution ne s'étendent pas aux obligations résultant du bail reconduit.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="86620203-c7f5-4038-a647-dad41b0f4cef">
+   <p class="article-title">Art. 35.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="6c436196-1eca-45b4-b467-c4fbb83116d4" class="article-paragraph">Le contrat de louage se résilie par la perte de la chose louée et est résolu par le défaut respectif du bailleur et du preneur, de remplir leurs engagements.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="0cfc8b24-fa75-4386-8524-e184f81bd03a">
+   <p class="article-title">Art. 36.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="e5d14a13-642f-4f51-9c3d-a6295f0d23fc" class="article-paragraph">Le contrat de louage n'est point résilié par la mort du bailleur.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="17abb047-c710-4e70-8ad8-b04b97f3b931">
+   <p class="article-title">Art. 37.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="68d34797-7b9d-4214-a8ee-557d1ee2da22" class="article-paragraph">La clause résolutoire expresse est réputée non écrite.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="d8835460-253e-422c-8dab-dea77b788cb0">
+   <p class="article-title">Art. 38.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="1fa6f9e9-4ca4-4f61-998d-19bac87ce777" class="article-paragraph">Le bail des meubles fournis pour garnir un bien d'habitation, est censé fait pour la durée ordinaire des baux d'un bien d'habitation selon l'usage des lieux.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="0a0ca5f8-8017-48bf-9124-0edc7cd67007">
+   <p class="article-title">Art. 39.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="49473f40-e1b4-4213-b698-70320559af63" class="article-paragraph">Le bail d'une d'habitation meublée est censé fait à l'année, quand il a été fait à tant par an, au mois, s'il a été fait à tant par mois, au jour, s'il a été fait à tant par jour.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="eeb36804-a6c4-43dc-8aad-27ae3e0d497d" class="section">
+   <span>Section 9<br>
+    Transmission de l'habitation louée</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1029f173-5678-4ca1-9b76-e31e37964f6e">
+   <p class="article-title">Art. 40.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="d7e820e1-2b63-4f7a-87b8-e90c612cefa4" class="article-paragraph">Si le bailleur vend la chose louée, l'acquéreur ne peut expulser le preneur qui a un bail authentique ou dont la date est certaine, à moins que soit réservé ce droit au bailleur ou à l'acquéreur par le contrat de bail.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="392e015a-aa5f-4b83-b655-1debf36947ec">
+   <p class="article-title">Art. 41.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="6435c577-fe7f-40ca-89e6-b2d38281726c" class="article-paragraph">S'il a été convenu, lors du bail, qu'en cas de vente l'acquéreur pourrait expulser le preneur, et qu'il n'ait été fait aucune stipulation sur les dommages et intérêts, le bailleur est tenu de l'indemniser d'un montant égal au prix du loyer, pendant le temps qui, suivant le présent décret ou le contrat de bail est accordé entre le congé et la sortie.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="177d048f-5f61-4520-a0e2-5693f1c9e3e9">
+   <p class="article-title">Art. 42.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="4b2c3901-0d09-4d1f-813f-cb780db3ee70" class="article-paragraph">L'acquéreur qui veut user de la faculté, réservée par le bail, d'expulser le preneur en cas de vente, est, en outre, tenu de l'en avertir dans les délais prévus par le présent décret ou le contrat de bail.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="dddba598-2255-45e5-9343-dfc63f3cbd3b">
+   <p class="article-title">Art. 43.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="075086c5-958d-4b44-af49-722833fb66d1" class="article-paragraph">Les preneurs ne peuvent être expulsés tant qu'ils n'ont pas reçus les dommages et intérêts prévus à l'article&nbsp;41, soit du bailleur ou, à défaut, du nouvel acquéreur.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1b3b86e0-74be-4dbf-a27e-79201d97c029">
+   <p class="article-title">Art. 44.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="5387a127-9b82-4c7e-9cd8-a57e86c4785b" class="article-paragraph">Si le bail n'est pas fait par acte authentique, ou n'a point de date certaine, l'acquéreur n'est tenu d'aucun dommages et intérêts.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="108766e2-9793-4219-a89d-49567147815b">
+   <p class="article-title">Art. 45.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="a94b22a4-357a-405b-bbcb-93000348a5cb" class="article-paragraph">L'acquéreur à pacte de rachat ne peut user de la faculté d'expulser le preneur, jusqu'à ce que, par l'expiration du délai fixé pour le réméré, il devienne propriétaire incommutable.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="7a474ba1-ae86-494d-b26b-67daf21bb8bb" class="section">
+   <span>Section 10<br>
+    Décès du preneur</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1ea68d71-c935-4568-b7af-9efccf5c6b94">
+   <p class="article-title">Art. 46.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="a8afdf17-3ffc-4365-9630-337ce77bf28c" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Sans préjudice de l'article&nbsp;55,&nbsp;8, le bail est résilié de plein droit trois mois après le décès du preneur sans préavis ni indemnité.</p>
+    </div>
+    <div>
+     <p id="4d2bafdb-1078-4574-94ce-d5db919c8b1c" class="article-paragraph">&nbsp;2.&nbsp;Toute personne domiciliée dans les lieux loués depuis plus de six mois à la date du décès du preneur dispose d'un délai d'un mois prenant cours le jour du décès du preneur pour notifier au bailleur sa volonté de reprendre le bail.</p>
+    </div>
+    <div>
+     <p id="a79a3f39-3252-4fe0-bdc5-8ec547dd5f36" class="article-paragraph">Le bailleur dispose d'un délai d'un mois prenant cours le lendemain de la notification visée à l'alinéa&nbsp;1<sup>er</sup>, pour notifier à son auteur son opposition à la reprise du bail pour de justes motifs.</p>
+    </div>
+    <div>
+     <p id="dcbdc939-7ea6-4053-9115-8643c475b37c" class="article-paragraph">À défaut d'opposition du bailleur dans le délai visé à l'alinéa&nbsp;2, le bail est repris par la personne visée à l'alinéa&nbsp;1<sup>er</sup> dans les mêmes conditions que celles qui préexistaient au décès du preneur.</p>
+    </div>
+    <div>
+     <p id="cdd8a91b-1719-4978-b666-7cf954f83677" class="article-paragraph">&nbsp;3.&nbsp;Si l'habitation est inoccupée, vide de tout bien au décès du preneur, le bailleur peut le fait faire constater par un huissier, à sa requête ou à la requête du juge de paix qu'il aura préalablement saisi par requête unilatérale. Dans cette hypothèse, par dérogation au&nbsp;1<sup>er</sup>, le bail est résilié de plein droit à la date du constat sans préavis ni indemnité.</p>
+    </div>
+    <div>
+     <p id="039ef379-68a5-4518-a28d-99241d0815de" class="article-paragraph">Si l'habitation est inoccupée et toujours garnie des biens du preneur décédé, le bailleur le fait constater par un huissier, à sa requête ou à la requête du juge de paix qu'il aura préalablement saisi par requête unilatérale. L'huissier réalise un inventaire des biens présents dans l'habitation. À l'issue du délai visé au&nbsp;1<sup>er</sup>, le bailleur en dispose en bon père de famille à charge des ayants droit du preneur décédé.</p>
+    </div>
+    <div>
+     <p id="edc1991f-26fd-4530-afb2-f1eff3e44c8a" class="article-paragraph">&nbsp;4.&nbsp;Le bailleur peut faire libérer la garantie locative à son profit, à concurrence des montants qui lui sont dus, sur requête unilatérale introduite auprès du juge compétent.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="fc7b697d-cbbb-415d-a290-eb9e1302c5f7" class="section">
+   <span>Section 11<br>
+    Sous-location</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="9d4b6b03-09ad-49ab-bdbe-7c8722eeb318">
+   <p class="article-title">Art. 47.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="94b8ce0f-b28e-4dd4-a9af-e704cdc1f5d5" class="article-paragraph">La sous-location est interdite sauf accord écrit et préalable du bailleur.</p>
+    </div>
+    <div>
+     <p id="619e0272-78a7-4292-ad86-b6abe1d366e1" class="article-paragraph">Le preneur qui n'affecte pas le bien loué à sa résidence principale ne peut sous-louer le bien en totalité ou en partie pour servir de résidence principale au sous-locataire.</p>
+    </div>
+    <div>
+     <p id="6d5b67ae-f75d-4aa7-8b6e-4862205a0502" class="article-paragraph">Toutefois, lorsque le preneur est un opérateur immobilier au sens du Code wallon du Logement et de l'Habitat durable, une association sans but lucratif ou une fondation d'utilité publique soumis à la loi du 27&nbsp;juin 1921 sur les associations sans but lucratif, les fondations, les partis politiques européens et les fondations politiques européennes, ou une Société à finalité sociale, il peut sous-louer le bien dans sa totalité à une ou plusieurs personnes physiques à condition que celles-ci soient des personnes démunies ou se trouvant dans une situation sociale difficile et qu'elles affectent exclusivement le bien à leur résidence principale, et pour autant que le bailleur ait donné son accord sur la possibilité de sous louer le bien à cette fin. Le bailleur est informé dès la signature du contrat.</p>
+    </div>
+    <div>
+     <p id="300d2d4b-6c4c-4796-b4de-b660da8ca3ff" class="article-paragraph">La durée de la sous-location ne peut excéder celle du bail principal restant à courir.</p>
+    </div>
+    <div>
+     <p id="ef142abb-195f-4833-acf1-19f53fc2dba6" class="article-paragraph">Le preneur doit préalablement informer le sous-locataire de sa qualité et de l'étendue de ses droits.</p>
+    </div>
+    <div>
+     <p id="a9852a50-f385-438e-a99f-1f1ee62e13ba" class="article-paragraph">Lorsque le bailleur met fin au bail principal, le preneur notifie par envoi recommandé une copie du congé au sous-locataire au plus tard le quinzième jour suivant la réception du congé en lui signifiant que la sous-location prendra fin à la même date que le bail principal.</p>
+    </div>
+    <div>
+     <p id="5241b0d7-d033-464a-b3de-dbe414196031" class="article-paragraph">Sans préjudice de l'alinéa&nbsp;4, lorsque le preneur met fin anticipativement au bail principal, il donne au sous-locataire, dans les huit jours suivant la notification du congé au bailleur, un congé de trois mois au moins notifié par envoi recommandé, accompagné d'une copie du congé qu'il donne au bailleur. Le preneur paie au sous-locataire une indemnité équivalente à trois mois de loyer.</p>
+    </div>
+    <div>
+     <p id="d817a222-2ef4-497d-bd29-83799d9b5d49" class="article-paragraph">Le preneur répond seul vis-à-vis du bailleur et du sous-locataire des conséquences qui résultent de l'inobservation des dispositions du présent article.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="a26b3702-612c-4c58-acb7-431b2d2ca046">
+   <p class="article-title">Art. 48.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="da95d88c-1bf9-4f7d-be12-a4e64c50a25a" class="article-paragraph">Le sous-locataire n'est tenu envers le bailleur que jusqu'à concurrence du prix de sa sous-location dont il peut être débiteur au moment de la saisie, et sans qu'il puisse opposer des payements faits par anticipation.</p>
+    </div>
+    <div>
+     <p id="d5cb70ab-8412-4290-add5-f5495c9c3719" class="article-paragraph">Les payements faits par le sous-locataire, soit en vertu d'une stipulation portée en son bail, soit en conséquence de l'usage des lieux, ne sont pas réputés faits par anticipation.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="85929a0c-c9b5-4b22-825a-2c108ebc52c5" class="section">
+   <span>Section 12<br>
+    Cession de bail</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="63af0dbf-2461-4d35-bba7-255ae91d6466">
+   <p class="article-title">Art. 49.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="7c888500-9197-4b45-bd71-e37463491571" class="article-paragraph">Sans préjudice de l'article&nbsp;46, la cession du bail est interdite sauf accord écrit et préalable du bailleur. Dans ce cas, le cédant est déchargé de toute obligation future sauf convention contraire incluse dans l'accord sur la cession du bail.</p>
+    </div>
+    <div>
+     <p id="5ce3d0ae-f445-46b9-94cb-967385d4c4bf" class="article-paragraph">Le preneur répond seul vis-à-vis du bailleur et du cessionnaire des conséquences qui résultent de l'inobservation des dispositions du présent article.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="893d4259-7932-455b-a733-a7434e2ffc8b" class="section">
+   <span>Section 13<br>
+    Du bail à rénovation</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="949e7d56-f9b1-416d-ae35-ddd7a7b88564">
+   <p class="article-title">Art. 50.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="2e0f2531-1841-49f6-85ae-f8369ac3f6d1" class="article-paragraph">Les parties peuvent convenir par écrit à tout moment que le preneur s'engage à réaliser à ses frais dans le bien loué des travaux déterminés, qui incombent au bailleur.</p>
+    </div>
+    <div>
+     <p id="6614b814-263b-4b90-847f-3191ca799102" class="article-paragraph">Elles doivent fixer le délai dans lequel ces travaux doivent être exécutés.</p>
+    </div>
+    <div>
+     <p id="a8dccea7-41c7-4684-b88e-12db916e02ea" class="article-paragraph">Dans ce cas, il peut être dérogé à l'article&nbsp;9 du présent décret à la condition que les travaux envisagés visent à mettre le bien loué en conformité avec les exigences de cet article, que ces travaux soient décrits avec précision, que le début des travaux soit fixé dans un délai raisonnable et qu'aucun loyer ne soit exigible pendant la durée convenue pour ceux-ci, étant entendu que cette durée ne peut être inférieure à celle qui est raisonnablement nécessaire pour les effectuer.</p>
+    </div>
+    <div>
+     <p id="0ab670e7-cb6c-441f-8dbc-c1917d428203" class="article-paragraph">En contrepartie des travaux, le bailleur s'engage à renoncer pendant une période déterminée, à la faculté de mettre fin au bail ou à la faculté de demander la révision du loyer, ou il s'engage à concéder au preneur une diminution ou une remise de loyer.</p>
+    </div>
+    <div>
+     <p id="914eb87a-11be-4d1f-928d-7768559a081a" class="article-paragraph">À la demande de la partie la plus diligente, il est procédé à une réception contradictoire des travaux au terme de leur réalisation.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="505588f7-b9e8-4e17-aa90-3637b0cead76" class="section">
+   <span>Section 14<br>
+    Baux des biens des mineurs</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="685a74c9-cadf-412a-92bc-0bb54fd195ec">
+   <p class="article-title">Art. 51.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="071cd8e0-983b-4cf9-8bc2-3ebff396be40" class="article-paragraph">L'article&nbsp;595 du Code civil, relatif aux baux consentis par l'usufruitier, est applicable aux baux des biens des mineurs.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="44f8407f-cc25-4859-910b-2fede0f881d0" class="section">
+   <span>Section 15<br>
+    « Résolution des conflits » <i>(D. du 02/05/2019, art. 15)</i></span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="d85c585d-5cf3-40ab-a911-ac62bc565e0a">
+   <p class="article-title">Art. 51/1.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="ecb19745-d451-47a4-809b-31fbb47501ed" class="article-paragraph">
+      <p><i>"§ 1<sup>er - </sup>Sans préjudice de la saisine d'une juridiction, les parties peuvent régler leur différend à l'amiable en recourant à des processus de règlements alternatifs tels que la médiation, l'arbitrage ou la conciliation.<br>
+         § 2 - Les parties peuvent convenir de soumettre leur différend à un arbitre après la naissance du différend.<br>
+         Toute clause d'arbitrage convenue avant la naissance du différend est réputée non écrite" ( Décret du 02/05/2019, art 16)</i></p></p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="c46cbe9b-ed0d-47ab-a7f8-334995c2b14d" class="chapter">
+   <span>Chapitre III<br>
+    Dispositions particulières relatives aux baux relatifs à la résidence principale du preneur</span>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="9d3074b3-9ad9-4147-bdd9-05113a4752b3" class="section">
+   <span>Section 1<br>
+    Champ d'application</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="bb8063b5-1693-4663-9720-992f00381f61">
+   <p class="article-title">Art. 52.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="eadd168a-85ed-442f-afb2-942b93b536db" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Le présent chapitre s'applique aux baux d'habitation que le preneur, avec l'accord exprès ou tacite du bailleur, affecte dès l'entrée en jouissance à sa résidence principale.</p>
+    </div>
+    <div>
+     <p id="d43b8a45-655c-4bb8-9e8f-707285cb4903" class="article-paragraph">Est réputée non écrite la clause interdisant l'affectation des lieux loués à la résidence principale du preneur lorsqu'elle n'est pas appuyée par une justification expresse et sérieuse, relative notamment à la destination naturelle des lieux, et n'est pas accompagnée de l'indication de la résidence principale du preneur au cours du bail.</p>
+    </div>
+    <div>
+     <p id="36091faf-e1e6-4df6-ae80-eb3d33647e40" class="article-paragraph">Le présent chapitre s'applique également si l'affectation à la résidence principale se fait en cours de bail avec l'accord écrit du bailleur. Dans ce cas, le bail prend cours à la date de cet accord.</p>
+    </div>
+    <div>
+     <p id="5684517f-dd83-40ec-b240-7de7744b0fe4" class="article-paragraph">&nbsp;2.&nbsp;Le présent chapitre s'applique à la sous-location portant sur le bien d'habitation affecté à la résidence principale en exécution alinéas&nbsp;1<sup>er</sup> et 3, conclue conformément à l'article&nbsp;58 du présent chapitre, dans les limites prévues à ce même article.</p>
+    </div>
+    <div>
+     <p id="f97cf9ca-482f-40aa-9f6b-cf91699cdc1d" class="article-paragraph">Le présent chapitre s'applique également aux sous-locations conclues par les personnes morales visées à l'article&nbsp;47, alinéa&nbsp;3, dans les limites prévues à l'article&nbsp;60,&nbsp;2. Dans ce cas, le bail principal est lui aussi soumis aux dispositions du présent chapitre.</p>
+    </div>
+    <div>
+     <p id="fb890516-92d6-4063-a8a2-fcc0398fe47e" class="article-paragraph">&nbsp;3.&nbsp;Le présent chapitre n'est pas applicable lorsque le contrat par lequel le bien d'habitation est accordé au preneur est l'accessoire d'un contrat principal relatif à la fonction ou à l'activité du preneur.</p>
+    </div>
+    <div>
+     <p id="893dea64-fc15-49be-8d9a-9ac3b1d9d2c2" class="article-paragraph">&nbsp;4.&nbsp;Le présent chapitre n'est plus applicable dès que prend fin l'affectation du bien loué à la résidence principale.</p>
+    </div>
+    <div>
+     <p id="7d67aae8-c320-47b3-a04d-a4babca5f664" class="article-paragraph">&nbsp;5.&nbsp;Sauf si elles en disposent autrement, les règles du présent chapitre sont impératives.</p>
+    </div>
+    <div>
+     <p id="86261d22-a983-4857-9dc1-417bfd952483" class="article-paragraph">&nbsp;6.&nbsp;Dans le cadre du présent chapitre, les articles&nbsp;7, 8, 9, 10 et 15 sont impératifs.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="cabe62f0-06ca-4190-afeb-cd96b9e61e4d" class="section">
+   <span>Section 2<br>
+    Obligation d'enregistrement du contrat de bail</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="15b2cc1c-0d53-4d7d-b90b-e9a8dd3833c0">
+   <p class="article-title">Art. 53.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="88bf2f8b-20a5-4053-832a-df0388329d7d" class="article-paragraph">L'obligation d'enregistrement du contrat de bail repose sur le bailleur. Les frais liés à un enregistrement tardif éventuel sont entièrement à sa charge.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="144c5b58-a27e-469c-a1d9-36ed354bdeff">
+   <p class="article-title">Art. 54.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="36fc7a65-ef61-4921-8a67-516816e1ed81" class="article-paragraph">Après la période de deux mois visée à l'article&nbsp;32, 5° du Code des droits d'enregistrement, d'hypothèque et de greffe et aussi longtemps que le contrat de bail n'est pas enregistré, le délai du congé et l'indemnité visée contractuellement, ou en vertu du présent décret, à la charge du preneur ne sont pas d'application, pour autant qu'une mise en demeure d'enregistrer le bail, adressée par le preneur au bailleur dans les formes prévues à l'article&nbsp;30, du présent décret, soit demeurée sans effet pendant un mois.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="bb794149-0189-4353-a0df-1ff08ab7d18e" class="section">
+   <span>Section 3<br>
+    Durée du bail</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="2e77983c-b186-4d4d-8640-a740decb9cc4">
+   <p class="article-title">Art. 55.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="2a057b6e-b043-44bf-a425-edd0de1c1638" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Tout bail visé à l'article&nbsp;52 est réputé conclu pour une durée de neuf années.</p>
+    </div>
+    <div>
+     <p id="a2574ab5-9ebb-4e5f-817b-493700edf2cd" class="article-paragraph">Il prend fin à l'expiration d'une période de neuf années moyennant un congé notifié par le bailleur au moins six mois avant l'échéance, et par le preneur au moins trois mois avant l'échéance.</p>
+    </div>
+    <div>
+     <p id="04af0b95-6daf-436b-8b9b-5026abf2eab8" class="article-paragraph">À défaut d'un congé notifié dans le délai prévu à l'alinéa précédent, le bail est prorogé chaque fois pour une durée de trois ans, aux mêmes conditions.</p>
+    </div>
+    <div>
+     <p id="f598a9ab-9cd4-4d3b-a325-e6a20bac88f0" class="article-paragraph">&nbsp;2.&nbsp;Le bailleur peut mettre fin au bail, à tout moment, en donnant congé six mois à l'avance, s'il a l'intention d'occuper le bien personnellement et effectivement ou de le faire occuper de la même manière par ses descendants, ses enfants adoptifs, ses ascendants, son conjoint ou cohabitant légal, les descendants, ascendants et enfants adoptifs de celui-ci, ses collatéraux et les collatéraux de son conjoint ou cohabitant légal jusqu'au troisième degré. Lorsque le congé est donné en vue de permettre l'occupation du bien par des collatéraux du troisième degré, le délai de préavis ne peut expirer avant la fin du premier triennat à partir de l'entrée en vigueur du bail.</p>
+    </div>
+    <div>
+     <p id="d92e8f66-0b08-4f98-9352-3c9605a8e772" class="article-paragraph">Le congé mentionne l'identité de la personne qui occupera le bien et son lien de parenté avec le bailleur. À la demande du preneur, le bailleur doit apporter la preuve du lien de parenté. Le bailleur doit accéder à cette demande dans un délai de deux mois à dater de sa notification, faute de quoi le preneur peut demander la nullité du congé. Cette action doit être intentée à peine de déchéance au plus tard deux mois avant l'expiration du délai de préavis.</p>
+    </div>
+    <div>
+     <p id="84f33df0-f3f2-47d5-aeda-6d8b9a5bab3b" class="article-paragraph">L'occupation des lieux doit commencer dans l'année qui suit l'expiration du préavis donné par le bailleur ou, en cas de prorogation, la restitution des lieux par le preneur. Ils doivent rester occupés de façon effective et continue pendant deux ans au moins.</p>
+    </div>
+    <div>
+     <p id="3e1cd34e-7068-4049-9c6b-0f02ad1da809" class="article-paragraph">Lorsque le bailleur, sans justifier d'une circonstance exceptionnelle, ne réalise pas l'occupation dans les conditions ou les délais prévus, le preneur a droit à une indemnité équivalente à dix-huit mois de loyer.</p>
+    </div>
+    <div>
+     <p id="0007e5bb-2646-483e-84a4-5acf7adfeefe" class="article-paragraph">Les parties peuvent cependant convenir d'exclure ou de limiter cette faculté de résiliation anticipée.</p>
+    </div>
+    <div>
+     <p id="a1709168-bf1b-482a-854f-919eee6d68bc" class="article-paragraph">&nbsp;3.&nbsp;À l'expiration du premier et du deuxième triennat, le bailleur peut mettre fin au bail, en donnant congé six mois à l'avance s'il a l'intention de reconstruire, transformer ou rénover l'immeuble en tout ou en partie, à condition que ces travaux:</p>
+    </div>
+    <div>
+     <p id="a91008a4-cd1a-49b5-afdb-8ad6f27d782d" class="article-paragraph">1°&nbsp;respectent la destination des lieux telle qu'elle résulte des dispositions légales et réglementaires en matière d'urbanisme;</p>
+    </div>
+    <div>
+     <p id="9dcfd3f0-f981-4ffb-8824-ec144e5e0ac4" class="article-paragraph">2°&nbsp;affectent le corps du bien d'habitation occupé par le preneur et</p>
+    </div>
+    <div>
+     <p id="4601cc70-f322-4abd-8de4-9f3df53e1365" class="article-paragraph">3°&nbsp;soient d'un coût dépassant trois années du loyer afférent au bien loué ou, si l'immeuble dans lequel est situé ce bien comprend plusieurs logements loués appartenant au même bailleur et affectés par les travaux, d'un coût global dépassant deux années de loyer de l'ensemble de ces logements.</p>
+    </div>
+    <div>
+     <p id="bc616d39-4ddb-46f0-8a64-7126c6365d0c" class="article-paragraph">En vue d'assurer le bon déroulement des travaux, le bailleur de plusieurs logements dans un même immeuble peut, à tout moment, mettre fin à plusieurs baux moyennant un congé de six mois, pour autant que le bail ne soit pas résilié pendant la première année.</p>
+    </div>
+    <div>
+     <p id="a431f8ca-ac7b-453e-97ba-9e80578a9cb2" class="article-paragraph">À la demande du preneur, le bailleur lui communique dans les deux mois à dater de sa demande, soit le permis d'urbanisme qui lui a été octroyé, soit un devis détaillé, soit une description des travaux accompagnés d'une estimation détaillée du coût, soit un contrat d'entreprise faute de quoi le preneur peut demander la nullité du congé. Cette action doit être intentée à peine de déchéance au plus tard deux mois avant l'expiration du délai de préavis.</p>
+    </div>
+    <div>
+     <p id="d7f8f043-3a38-41a6-a61b-f4e948fd233d" class="article-paragraph">Les travaux doivent être commencés dans les six mois et être terminés dans les vingt-quatre mois qui suivent l'expiration du préavis donné par le bailleur ou, en cas de prorogation, la restitution des lieux par le preneur.</p>
+    </div>
+    <div>
+     <p id="aa3a2de3-5894-46ff-bc86-a82c0cba5780" class="article-paragraph">Lorsque le bailleur, sans justifier d'une circonstance exceptionnelle, ne réalise pas les travaux dans les conditions et le délai prévu, le preneur a droit à une indemnité équivalente à dix-huit mois de loyer.</p>
+    </div>
+    <div>
+     <p id="367b2965-e708-485d-8b12-f533ba507739" class="article-paragraph">À la demande du preneur, le bailleur lui communique gratuitement les documents justifiant de la réalisation des travaux dans les conditions prévues au présent paragraphe.</p>
+    </div>
+    <div>
+     <p id="bcb27d06-33f3-4a22-a091-46fdf7327224" class="article-paragraph">Les parties peuvent cependant convenir d'exclure ou de limiter cette faculté de résiliation anticipée.</p>
+    </div>
+    <div>
+     <p id="015de7f3-e58b-4db8-ba51-866e8b6a9419" class="article-paragraph">&nbsp;4.&nbsp;À l'expiration du premier et du deuxième triennat, le bailleur peut mettre fin au bail, en donnant congé six mois à l'avance, sans motifs, mais moyennant le versement d'une indemnité.</p>
+    </div>
+    <div>
+     <p id="e82c12ff-ac48-4494-aef7-9f4cc44ee18e" class="article-paragraph">Cette indemnité est équivalente à neuf mois ou six mois de loyer selon que le contrat prend fin à l'expiration du premier ou du deuxième triennat.</p>
+    </div>
+    <div>
+     <p id="84cc5f07-920b-4990-81a3-b6a390e4776a" class="article-paragraph">Les parties peuvent cependant convenir d'exclure ou de limiter cette faculté de résiliation anticipée.</p>
+    </div>
+    <div>
+     <p id="0f115025-500b-42ea-a2ed-c7f93d828b7c" class="article-paragraph">&nbsp;5.&nbsp;Il peut être mis fin au bail par le preneur à tout moment, moyennant un congé de trois mois.</p>
+    </div>
+    <div>
+     <p id="47efc5cc-63d5-49ac-a6fb-96fc6bb10e4c" class="article-paragraph">Toutefois, si le preneur met fin au bail au cours du premier triennat, le bailleur a droit à une indemnité. Cette indemnité est égale à trois mois, deux mois ou un mois de loyer selon que le bail prend fin au cours de la première, de la deuxième ou de la troisième année.</p>
+    </div>
+    <div>
+     <p id="98e67549-0d03-4d59-9620-7c9486577485" class="article-paragraph">Lorsque le bailleur met fin au contrat conformément aux paragraphes&nbsp;2 à 4, le preneur peut lui aussi à tout moment mettre fin au bail moyennant un congé d'un mois. Dans ce cas, le preneur n'est pas redevable de l'indemnité prévue à l'alinéa&nbsp;2.</p>
+    </div>
+    <div>
+     <p id="e5bcd6a9-e276-4222-808e-a598012f276e" class="article-paragraph">&nbsp;6.&nbsp;Par dérogation aux paragraphes&nbsp;1<sup>er</sup> à 5, un bail peut être conclu, pour une durée inférieure ou égale à trois ans.</p>
+    </div>
+    <div>
+     <p id="ab620567-9ee2-4636-9103-9abb91bff44a" class="article-paragraph">Il ne peut être prorogé que deux fois, et seulement par écrit et sous les mêmes conditions, sans préjudice de l'indexation du loyer au moment du renouvellement. La durée totale de location ne peut toutefois excéder trois ans. L'écrit peut consister en un avenant, un nouveau bail ou une clause contractuelle du bail initial prorogeant le bail.</p>
+    </div>
+    <div>
+     <p id="32af4ec8-6e36-4ac6-b6e7-fbd6879858fe" class="article-paragraph">Il prend fin moyennant un congé notifié par l'une ou l'autre des parties au moins trois mois avant l'expiration de la durée convenue. Lorsque le bail a été conclu pour une durée inférieure ou égale à trois mois, le congé est réputé notifié par la signature du bail ou sa prorogation.</p>
+    </div>
+    <div>
+     <p id="3b44fcce-88f5-47b7-8e4e-901140b1d525" class="article-paragraph">Il peut être mis fin au bail par le preneur à tout moment, moyennant un congé de trois mois. Dans ce cas, le bailleur a droit à une indemnité équivalente à un mois de loyer.</p>
+    </div>
+    <div>
+     <p id="b99ae66a-666c-45a6-922c-903fe2d3539d" class="article-paragraph">Le bailleur ne peut mettre fin anticipativement au bail qu'après la première année de location, et aux conditions prévues au paragraphe&nbsp;2, moyennant un préavis de trois mois et une indemnité équivalente à un mois de loyer.</p>
+    </div>
+    <div>
+     <p id="cfd0f20e-84dc-4218-ad57-e3fd35e2d265" class="article-paragraph">À défaut d'un congé notifié dans les délais ou si le preneur continue à occuper les lieux sans opposition du bailleur, et même dans l'hypothèse où un nouveau contrat est conclu entre les mêmes parties, le bail est réputé avoir été conclu pour une période de neuf ans à compter de la date à laquelle le bail initial est entré en vigueur. Il est dès lors régi par les paragraphes&nbsp;1<sup>er</sup> à 5 du présent article. Dans ce cas, le loyer et les autres conditions demeurent inchangés par rapport à ceux convenus dans le bail initial, sans préjudice de l'application des articles&nbsp;57 et 58.</p>
+    </div>
+    <div>
+     <p id="09e01119-00cf-4dc3-8682-7684e2fe72c7" class="article-paragraph">&nbsp;7.&nbsp;Par dérogation au paragraphe&nbsp;1<sup>er</sup>, un bail peut également être conclu, par écrit, pour une durée supérieure à neuf ans.</p>
+    </div>
+    <div>
+     <p id="f05532d8-163c-4a34-a4aa-1c5f70e3ed4a" class="article-paragraph">Ce bail est régi par les dispositions des paragraphes&nbsp;2 à 5.</p>
+    </div>
+    <div>
+     <p id="30d21503-adfb-4bd2-ac50-b3ba9eb84f85" class="article-paragraph">Ce bail prend fin à l'expiration du terme convenu moyennant un congé notifié par le bailleur au moins six mois avant l'échéance, et par le preneur au moins trois mois avant l'échéance.</p>
+    </div>
+    <div>
+     <p id="5daa7167-a2f2-4f6b-8c1d-5444da500eae" class="article-paragraph">À défaut d'un congé notifié dans le délai conformément à l'alinéa précédent, le bail est prorogé chaque fois pour une durée de trois ans, aux mêmes conditions.</p>
+    </div>
+    <div>
+     <p id="7155f7a5-a4ca-40c9-a753-379a00f0fb71" class="article-paragraph">L'indemnité due en application du paragraphe&nbsp;4 du présent article par le bailleur qui met fin au bail à l'expiration du troisième triennat ou d'un triennat subséquent, est équivalente à trois mois de loyer.</p>
+    </div>
+    <div>
+     <p id="df6f3a82-409e-4809-b97d-9b93dba9e20a" class="article-paragraph">&nbsp;8.&nbsp;Par dérogation au paragraphe&nbsp;1<sup>er</sup>, un bail écrit peut être conclu pour la vie du preneur. Le bail prend fin de plein droit au décès du preneur. Ce bail n'est pas régi par les dispositions des paragraphes&nbsp;2 à 4 à moins que les parties n'en disposent autrement.</p>
+    </div>
+    <div>
+     <p id="89d89c98-cda3-4564-80d9-789adec5c8d2" class="article-paragraph"><i>(NDLR: par son arrêt n<b>°23/2020</b>, la Cour Constitutionnelle valide l'indemnisation prévue lorsque le bailleur met fin au bail de manière illégale sur base de l'article 55, §§ 2 ou 3).</i></p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="bb5abb3f-475d-4623-83f1-e84458d30596" class="section">
+   <span>Section 4<br>
+    Prorogation pour circonstances exceptionnelles</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="051800fb-9f2b-4963-9970-feff17c78590">
+   <p class="article-title">Art. 56.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="f12ef8ce-327d-432d-9938-355146e167af" class="article-paragraph">Lorsque le bail vient à échéance ou prend fin par l'effet d'un congé, le preneur qui justifie de circonstances exceptionnelles peut demander une prorogation.</p>
+    </div>
+    <div>
+     <p id="dc11e5a0-2ba2-4406-935e-922bb52ed2e0" class="article-paragraph">A peine de nullité, cette prorogation est demandée au bailleur par envoi recommandé, au plus tard un mois avant l'expiration du bail.</p>
+    </div>
+    <div>
+     <p id="6aac2bba-4ca6-4769-a1a3-e89e079aed24" class="article-paragraph">À défaut d'accord entre les parties, le juge peut accorder la prorogation en tenant compte de l'intérêt des deux parties, et, notamment, du grand âge éventuel d'une des parties. Il en fixe la durée, qui doit être déterminée. Il peut également, s'il l'estime équitable, accorder dans ce cas une augmentation de loyer au bailleur qui lui en fait la demande et réduire, ou supprimer, l'indemnité due en application de l'article&nbsp;55,&nbsp;4.</p>
+    </div>
+    <div>
+     <p id="d43073d5-142b-426e-8c71-97fb39c5c78e" class="article-paragraph">Une seule demande de renouvellement de la prorogation peut être introduite, dans les mêmes conditions.</p>
+    </div>
+    <div>
+     <p id="174daa80-a015-4f10-a8d9-d10d25994744" class="article-paragraph">À défaut d'accord entre les parties, le juge peut l'accorder, également dans les mêmes conditions.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="7041056a-393b-41c8-a9f8-afa9de526862" class="section">
+   <span>Section 5<br>
+    Indexation</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="da7fad31-1d41-4e35-85a2-a486aa3dc51d">
+   <p class="article-title">Art. 57.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="128d1543-2143-46cb-b8a8-e2ce0c367c6f" class="article-paragraph">
+      <div>
+       Si elle n'a pas été exclue expressément, l'adaptation du loyer au coût de la vie est due, une fois par année de location, à la date anniversaire de l'entrée en vigueur du bail, dans les conditions prévues à l'article&nbsp;26 du présent décret.
+      </div>
+      <div>
+       Si cette adaptation a pour effet d'augmenter le montant du loyer, elle n'est due que si le bail a été conclu par écrit et, pour un bail portant sur un bien immeuble, que si le bail écrit a été enregistré.
+      </div>
+      <div>
+       Cette adaptation ne s'opère qu'après que la partie intéressée en a fait la demande écrite, et n'a d'effet pour le passé que pour les trois mois précédant celui de la demande.
+       <br>
+        ((...) - Décret 21/06/2019)
+      </div></p>
+    </div>
+    <div>
+     <p id="a665e84e-c5c9-411a-929c-67c349479a81" class="article-paragraph">Si elle n'a pas été exclue expressément, l'adaptation du loyer au coût de la vie est due, une fois par année de location, à la date anniversaire de l'entrée en vigueur du bail, dans les conditions prévues à l'article&nbsp;26 du présent décret.</p>
+    </div>
+    <div>
+     <p id="11a78d7a-d78a-4347-8117-6c45e907687e" class="article-paragraph">Si cette adaptation a pour effet d'augmenter le montant du loyer, elle n'est due que si le bail a été conclu par écrit et, pour un bail portant sur un bien immeuble, que si le bail écrit a été enregistré.</p>
+    </div>
+    <div>
+     <p id="2539be23-d61e-4162-b6ce-23cdac3cfd05" class="article-paragraph">Cette adaptation ne s'opère qu'après que la partie intéressée en a fait la demande écrite, et n'a d'effet pour le passé que pour les trois mois précédant celui de la demande.</p>
+    </div>
+    <div>
+     <p id="3cdf491b-d7fa-4aab-9eb5-627bc2cdcfc5" class="article-paragraph">Pour les baux en cours au 1<sup>er</sup>&nbsp;avril 2016, la formule d'indexation des loyers est, jusqu'à l'échéance du contrat, la suivante: loyer de base multiplié par l'indice à la date anniversaire précédent et divisé par l'indice de départ.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="7651b76f-56e5-4f71-8f1b-884ebd338f1a" class="section">
+   <span>Section 6<br>
+    Révision du loyer et des charges</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="bffdbb2e-c24e-4b54-8286-d76d3b5c1e9c">
+   <p class="article-title">Art. 58.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="321be8c1-82d8-4a6e-be48-4f16408b9d7d" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Sans préjudice de l'article&nbsp;50, les parties peuvent convenir de la révision du loyer entre le neuvième et le sixième mois précédant l'expiration de chaque triennat.</p>
+    </div>
+    <div>
+     <p id="66af9f44-8014-40dc-83d0-75057b42b438" class="article-paragraph">À défaut d'accord des parties, le juge peut accorder la révision du loyer s'il est établi que par le fait de circonstances nouvelles, la valeur locative normale du bien loué est supérieure ou inférieure de vingt pour cent au moins au loyer exigible au moment de l'introduction de la demande.</p>
+    </div>
+    <div>
+     <p id="fea25687-e144-49a5-a9af-6ee61fbc3ba7" class="article-paragraph">Il peut de même accorder une augmentation de loyer au bailleur qui établit que la valeur locative normale du bien loué a augmenté de dix pour cent au moins du loyer exigible au moment de l'introduction de la demande, en raison de travaux effectués à ses frais dans le bien loué à l'exception des travaux nécessaires en vue de mettre le bien loué en conformité avec les conditions de l'article&nbsp;9, alinéa&nbsp;1<sup>er</sup>.</p>
+    </div>
+    <div>
+     <p id="8accbad3-f418-4935-a605-96ed75442395" class="article-paragraph">Si cette révision a pour effet d'augmenter le montant du loyer, elle n'est due que si le bail a été conclu par écrit et, pour un bail portant sur un bien immeuble, que si le bail écrit a été enregistré.</p>
+    </div>
+    <div>
+     <p id="aa507464-96e3-4db4-a318-32402c6e3be4" class="article-paragraph">Le juge statue en équité.</p>
+    </div>
+    <div>
+     <p id="5c8178dd-6ee6-4fd8-9459-ff9752ea6e9d" class="article-paragraph">L'action ne peut être intentée qu'entre le sixième et le troisième mois précédant l'expiration du triennat en cours.</p>
+    </div>
+    <div>
+     <p id="b2823263-4735-4bf4-8cb3-922d9830705b" class="article-paragraph">Le loyer révisé produit ses effets à compter du premier jour du triennat suivant, l'ancien loyer demeurant provisoirement exigible jusqu'à la décision définitive.</p>
+    </div>
+    <div>
+     <p id="ae22f276-090c-41c7-9317-89ed85325cb5" class="article-paragraph">Dans le cas de l'article&nbsp;55,&nbsp;8, les parties peuvent cependant renoncer à la faculté de demander la révision du loyer.</p>
+    </div>
+    <div>
+     <p id="d00e356c-b078-4d20-8afd-8993f451f3c3" class="article-paragraph">&nbsp;2.&nbsp;Si un bien fait l'objet de baux successifs, conclus avec des preneurs différents pour une durée inférieure ou égale à trois ans, auxquels il est mis fin moyennant un congé donné par le bailleur, le loyer de base ne peut, pendant neuf années successives, pas être supérieur au loyer exigible au début de cette période, proportionnellement adapté au coût de la vie, sauf si la valeur locative normale du bien loué a augmenté de vingt pour cent au moins par le fait de circonstances nouvelles ou de dix pour cent au moins en raison de travaux effectués dans le bien loué.</p>
+    </div>
+    <div>
+     <p id="9771bb08-1d78-4fd7-8615-d617206395fe" class="article-paragraph">Nonobstant toute clause ou toute convention contraire, le juge réduit le loyer au loyer exigible en vertu du précédent bail, proportionnellement adapté au coût de la vie, si le bailleur ne prouve pas que le loyer a été fixé conformément aux dispositions de l'alinéa&nbsp;1<sup>er</sup>.</p>
+    </div>
+    <div>
+     <p id="4ec8ae2a-6e89-403c-a8b8-a0442d6eb07b" class="article-paragraph">Le loyer proportionnellement adapté est calculé comme suit: loyer de base au début de la période de neuf années, multiplié par l'indice du mois précédant le mois de la conclusion du nouveau bail et divisé par l'indice du mois précédant le mois de la conclusion du bail au début de la période de neuf années.</p>
+    </div>
+    <div>
+     <p id="bb4d3f2e-676e-4960-a86f-4b6321d672da" class="article-paragraph">&nbsp;3.&nbsp;A tout moment, chacune des parties peut demander au juge de paix la révision des frais et charges forfaitaires ou leur conversion en frais et charges réels.</p>
+    </div>
+    <div>
+     <p id="6a1f6c13-56bd-491f-82bb-c46e44cb3256" class="article-paragraph">Le juge statue notamment sur la base de l'évolution des dépenses réelles.</p>
+    </div>
+    <div>
+     <p id="cbd54b60-909c-4ed7-9229-9aae9fb586d4" class="article-paragraph">Il décide la conversion si elle est possible.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="d145fccf-c76d-41a3-bd3b-fce88dde7518" class="section">
+   <span>Section 7<br>
+    Précompte immobilier</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="47c3b09a-64ef-4440-a53a-b163c1d84121">
+   <p class="article-title">Art. 59.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="8985f6aa-9e2d-44f2-8ad5-407fdd689113" class="article-paragraph">Le précompte immobilier afférent à l'habitation louée ne peut être mis à charge du preneur.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="0164cd95-1a06-4a9c-9b1d-7bfe53c486dd" class="section">
+   <span>Section 8<br>
+    Sous location</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="ca5b0e0d-3333-45f3-a980-3bed3cb380b4">
+   <p class="article-title">Art. 60.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="ebfeaf97-747c-4092-bd16-13deccc5d227" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Le preneur qui a contracté un bail d'habitation qu'il affecte à sa résidence principale ne peut donner la totalité du bien en sous-location.</p>
+    </div>
+    <div>
+     <p id="070b87f5-b6c9-41a2-b30a-53adee26a51d" class="article-paragraph">Il peut sous-louer une partie de ce bien avec l'accord du bailleur et à condition que le reste du bien loué demeure affecté à sa résidence principale. Si le bien sous-loué est destiné à servir de résidence principale au sous-locataire, les droits et obligations du preneur et du sous-locataire sont, dans leurs rapports respectifs, déterminés par le présent chapitre, sous réserve des alinéas&nbsp;4 à 7 de l'article&nbsp;47.</p>
+    </div>
+    <div>
+     <p id="c0172708-7a2c-4790-89b3-ffda9e320ce1" class="article-paragraph">&nbsp;2.&nbsp;La sous-location est permise aux conditions visées à l'article&nbsp;47, alinéa&nbsp;3 du présent décret, pour les personnes morales qui y sont mentionnées. Les alinéas&nbsp;4 à 7 de l'article&nbsp;47 sont applicables à cette sous-location.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1267a843-4f8a-4448-8288-63ba52ebf06b">
+   <p class="article-title">Art. 61.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="f46af46f-d809-46b4-b0e1-d95e9eae3d35" class="article-paragraph">La prorogation du bail d'habitation pour circonstances exceptionnelles visée à l'article&nbsp;56 est interdite dans les situations visées à l'article&nbsp;47, alinéas&nbsp;6 et 7.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="ad8ebd5e-e91d-43d2-998a-775246fc913c" class="section">
+   <span>Section 9<br>
+    Garantie</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="3cca1c02-990a-4b08-bc67-1ff93b59df3d">
+   <p class="article-title">Art. 62.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="a7694986-cbf1-4712-9473-b483783f88a4" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Si, indépendamment des sûretés prévues à l'article&nbsp;20 du présent décret, le preneur donne pour assurer le respect de ses obligations, une des formes de garanties prévues à l'alinéa suivant, celle-ci ne peut excéder un montant équivalent à 2 ou 3&nbsp;mois de loyer, selon la forme de la garantie locative.</p>
+    </div>
+    <div>
+     <p id="5f91b984-c3dc-4bfb-9336-3ff57f7e49d3" class="article-paragraph">Les garanties mentionnées à l'alinéa précédent peuvent prendre au choix du preneur, trois formes: soit un compte individualisé ouvert au nom du preneur auprès d'une institution financière, soit une garantie bancaire qui permet au preneur de constituer progressivement la garantie, soit une garantie bancaire résultant d'un contrat-type entre un CPAS et une institution financière.</p>
+    </div>
+    <div>
+     <p id="1154c8c4-e180-4b77-b773-2b87623f574b" class="article-paragraph">Lorsque le preneur opte pour un compte individualisé, la garantie locative ne peut excéder un montant équivalent à 2&nbsp;mois de loyer. Les intérêts produits sont capitalisés au profit du preneur et le bailleur acquiert un privilège sur l'actif du compte pour toute créance résultant de l'inexécution totale ou partielle des obligations du preneur.</p>
+    </div>
+    <div>
+     <p id="2604dba3-4f32-48ca-81b2-2a246c831841" class="article-paragraph">Lorsque le preneur opte pour une garantie bancaire qu'il s'engage à reconstituer totalement par mensualités constantes pendant la durée du contrat, avec un maximum de trois ans, celle-ci est d'un montant équivalent à trois mois de loyer maximum. L'institution financière devra être celle auprès de laquelle le preneur dispose, le cas échéant, du compte bancaire sur lequel sont versés ses revenus professionnels ou de remplacement. Si le preneur met fin au versement de ses revenus professionnels ou de remplacement dans l'institution en question, celle-ci est en droit de réclamer la reconstitution intégrale et immédiate de la garantie, sans préjudice de la possibilité de transférer celle-ci à une autre institution financière. Nonobstant la loi du 25&nbsp;avril 2014 'relative au statut et au contrôle des établissements de crédit et des sociétés de bourse, une institution financière ne peut pas refuser cette garantie pour des raisons liées à l'état de solvabilité du locataire. Le livre&nbsp;VII, titre&nbsp;IV, chapitre&nbsp;I<sup>er</sup>, du Code de droit économique n'est pas d'application. Le Gouvernement peut modaliser l'obligation de l'institution financière de constituer une garantie bancaire dans le cas où le candidat locataire est tenu, au moment de sa demande, par plus d'une autre obligation de reconstitution pour des garanties bancaires locatives octroyées antérieurement. Après une évaluation faite un an après l'entrée en vigueur de ce système, le Gouvernement pourra organiser une garantie publique pour couvrir les garanties octroyées par les institutions financières à certaines catégories de locataires qu'Il définit, selon les modalités de financement qu'Il définit. Le preneur ne devra aucun intérêt débiteur à l'institution financière, qui lui accordera des intérêts dès le jour de la constitution totale de la garantie. L'institution financière dispose des privilèges de droit commun vis-à-vis du preneur en cas de non-exécution de son obligation de constituer progressivement la garantie.</p>
+    </div>
+    <div>
+     <p id="19a33b32-bba1-426d-9257-9948d8c5b538" class="article-paragraph">Lorsque le preneur opte pour une garantie bancaire, d'un montant équivalent à trois mois de loyer maximum, résultant d'un contrat-type entre un CPAS et une institution financière, c'est le CPAS qui effectue la demande auprès de l'institution financière qui l'accorde au profit du bailleur.</p>
+    </div>
+    <div>
+     <p id="89c232ea-0370-40e4-9d60-8e5664e36794" class="article-paragraph">Le Gouvernement fixe le formulaire par lequel les institutions financières attesteront, vis-à-vis des bailleurs, que la garantie locative est octroyée, peu importe la manière dont cette garantie est constituée.</p>
+    </div>
+    <div>
+     <p id="c9f0f379-40ef-4574-b08f-876c5a15d5fa" class="article-paragraph"><i>(NDLR: par son arrêt n<b>°23/2020</b>, la Cour Constitutionnelle a validé la différence de traitement établie par l'art. 62, §1er, rappelant par ailleurs que cette différence de traitement existait déjà dans la législation fédérale jugée constitutionnelle par l'arrêt 93/2008<b>).</b></i></p>
+    </div>
+    <div>
+     <p id="2009073a-cddf-464d-a5ac-9663535cb4b5" class="article-paragraph">&nbsp;2.&nbsp;Lorsque le bailleur est en possession de la garantie et s'abstient de la placer de la manière prévue au paragraphe&nbsp;1<sup>er</sup>, alinéa&nbsp;3, il est tenu de payer au preneur des intérêts au taux moyen du marché financier sur le montant de la garantie, à partir de la remise de celle-ci.</p>
+    </div>
+    <div>
+     <p id="404834d9-6742-4e9c-ab3a-7da1982fbb3d" class="article-paragraph">Ces intérêts sont capitalisés. Toutefois, à dater du jour où le preneur met en demeure le bailleur de satisfaire à l'obligation qui lui est imposée par le paragraphe&nbsp;1<sup>er</sup>, alinéa&nbsp;3, les intérêts dus sont les intérêts légaux sur le montant de la garantie.</p>
+    </div>
+    <div>
+     <p id="527d24b0-9837-4bfa-982e-7f2f2e3b45ca" class="article-paragraph">&nbsp;3.&nbsp;Il ne peut être disposé du compte bancaire, tant en principal qu'en intérêts, ni de la garantie bancaire ni du compte sur lequel la reconstitution de la garantie s'est effectuée, qu'au profit de l'une ou l'autre des parties, moyennant production soit d'un accord écrit, établi au plus tôt à la fin du contrat de bail, soit d'une copie d'une décision judiciaire. Cette décision est exécutoire par provision, nonobstant opposition ou appel, et sans caution ni cantonnement.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="00f6fd6b-14c9-4a98-b488-55d64ed6c034" class="section">
+   <span>Section 10<br>
+    Transmission de l'habitation louée</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="092661ab-6415-4985-bd3d-602293074212">
+   <p class="article-title">Art. 63.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="32ca5cf5-b050-42a6-bf8b-340fe2374b1b" class="article-paragraph">Si le bail a date certaine antérieure à l'aliénation du bien loué, l'acquéreur à titre gratuit ou à titre onéreux est subrogé aux droits et obligations du bailleur à la date de la passation de l'acte authentique, même si le bail réserve la faculté d'expulsion en cas d'aliénation.</p>
+    </div>
+    <div>
+     <p id="d84e0dce-ccfb-48bf-b553-20a7ddd6207d" class="article-paragraph">Il en va de même lorsque le bail n'a pas date certaine antérieure à l'aliénation, si le preneur occupe le bien loué depuis six mois au moins. Dans ce cas, l'acquéreur peut cependant mettre fin au bail, à tout moment, pour les motifs et dans les conditions visés à l'article&nbsp;55,&nbsp;&nbsp;2 à 4, du présent décret, moyennant un congé de trois mois notifié au preneur, à peine de déchéance, dans les trois mois qui suivent la date de la passation de l'acte authentique constatant la mutation de la propriété.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="d9b5bb1a-5e1a-4e61-a41c-8a93f2108897" class="section">
+   <span>Section 11<br>
+    Intervention d'un tiers à la location de l'immeuble</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="42b5b959-dc74-443e-86ab-37040d72bd9f">
+   <p class="article-title">Art. 64.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="2d53b134-e4fa-44fd-8524-bf63808b1be0" class="article-paragraph">Est réputée non écrite toute clause qui met à charge du preneur les frais d'intervention d'un tiers relatifs à la location d'un bien d'habitation, sauf si le preneur est le commanditaire de l'intervention.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="2b74da5f-bdf4-40f0-82d9-11c8d31cf0a2" class="chapter">
+   <span>Chapitre IV<br>
+    Dispositions particulières relatives au bail de colocation</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="dc5d15a4-f9d7-43b7-b398-7c1ecf36a576">
+   <p class="article-title">Art. 65.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="baab0510-36f8-44a4-9228-7fca2c3be92d" class="article-paragraph">Sans préjudice des dispositions du présent chapitre, les articles&nbsp;56, 58,&nbsp;3, 59 et 63 du présent décret s'appliquent au bail de colocation.</p>
+    </div>
+    <div>
+     <p id="da4fd183-c7d1-4576-8923-c6f374451b18" class="article-paragraph">Sans préjudice des dispositions du présent chapitre, si, avec l'accord exprès de tous les colocataires et du bailleur, un des colocataires affecte le bien à sa résidence principale, les autres dispositions du chapitre&nbsp;3 s'appliquent également.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="09713d75-5565-4e6c-8e95-28a2d9f4e063">
+   <p class="article-title">Art. 66.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="8d73e954-2210-41c2-b85f-f8ea28bc78f9" class="article-paragraph">Les colocataires sont solidairement tenus de l'ensemble des obligations qui découlent du bail.<br><i>(NDLR: par son arrêt n<b>°23/2020</b>, la Cour Constitutionnelle a validé cette disposition)</i></p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="b40f75f4-8914-470a-823b-89c58a1b1986">
+   <p class="article-title">Art. 67.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="cb658041-1bd8-4054-8d91-9d2398571c91" class="article-paragraph">Lorsque l'ensemble des colocataires mettent fin au bail, le congé doit être signé par chacun d'entre eux.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="d8e55451-93d6-4b47-8053-d08bcf4ade8f">
+   <p class="article-title">Art. 68.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="113c2eec-6ed5-4553-9d81-dcf36dd24131" class="article-paragraph">Le colocataire qui souhaite se libérer de ses obligations avant le terme du bail, notifie simultanément au bailleur et à ses colocataires un congé de trois mois.</p>
+    </div>
+    <div>
+     <p id="8a97322c-3dc8-426d-b2cd-a3c812c24ef6" class="article-paragraph">Après la période de trois mois visée à l'alinéa&nbsp;1<sup>er</sup>, le colocataire qui a notifié son congé est libéré de ses obligations sans indemnité à condition que le bailleur et ses colocataires aient donné leur agrément sur son remplaçant, cet agrément ne pouvant être refusé que pour de justes motifs.</p>
+    </div>
+    <div>
+     <p id="87287a33-d050-4c43-a43a-4073c0f1653d" class="article-paragraph">À défaut d'agrément, le colocataire visé à l'alinéa&nbsp;1<sup>er</sup> est libéré de ses obligations à l'issue de cette période de trois mois moyennant le paiement d'une indemnité, équivalente à trois fois la part du colocataire dans le loyer, à ses colocataires.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="70ebd696-f629-4449-84ab-f6a2221bf5e2">
+   <p class="article-title">Art. 69.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="9d6d61d3-9ff5-4d7d-895e-ecdefab88c71" class="article-paragraph">Le remplaçant du colocataire qui s'est libéré de ses obligations avant le terme du bail succède à ses droits et obligations pour la durée du bail restante.</p>
+    </div>
+    <div>
+     <p id="7831fc48-fb9e-4248-a953-2a1ab6ae881a" class="article-paragraph">A l'arrivée de tout nouveau colocataire, les parties concluent un avenant au bail.</p>
+    </div>
+    <div>
+     <p id="728f5bdd-f7f3-4162-ad57-d8c40fa9b520" class="article-paragraph">L'obligation d'enregistrement de l'avenant visé à l'alinéa&nbsp;2 repose sur le nouveau colocataire.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="cc887025-97b8-46b2-9897-e1d19cac3e71">
+   <p class="article-title">Art. 70.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="8c9c74df-ebf8-4693-9a35-f9358c371301" class="article-paragraph">À chaque départ et à chaque arrivée d'un colocataire, les colocataires dressent un avenant à l'état des lieux qui visera les parties privatives du colocataire entrant ou sortant et les parties communes.</p>
+    </div>
+    <div>
+     <p id="265138f8-3319-47af-a260-73666b7d5bd9" class="article-paragraph">En cas de départ anticipé d'un colocataire, l'avenant à l'état des lieux est établi à ses frais ou à frais partagés avec son remplaçant s'il est remplacé dans la colocation.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="24882c3e-4d61-4b29-9bf5-d36cd6daae99">
+   <p class="article-title">Art. 71.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="2c16ecdc-5730-4c25-8a57-7977bb38b69d" class="article-paragraph">Lorsque la moitié au moins des colocataires signataires du bail initial ont chacun donné leur congé, le bailleur peut mettre fin au bail en donnant un congé de six mois dans les formes et ce, dans le mois suivant la notification du dernier congé d'un colocataire.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="4f6b468b-ef08-4fef-98da-1ef1d90f100d">
+   <p class="article-title">Art. 72.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="5f35ed74-6117-405c-961d-d375f7859e94" class="article-paragraph">Les colocataires signent un pacte de colocation.</p>
+    </div>
+    <div>
+     <p id="5e39bd2f-2920-4c06-9a94-5d799f798e17" class="article-paragraph">Le pacte de colocation est établi en autant d'exemplaires qu'il y a de colocataires.</p>
+    </div>
+    <div>
+     <p id="99e0c84b-0d28-4136-9f15-118d5d91a0b7" class="article-paragraph">A l'arrivée de tout nouveau colocataire, un avenant au pacte de colocation est conclu.</p>
+    </div>
+    <div>
+     <p id="c95a38a3-5643-482c-a457-28b0562d37d5" class="article-paragraph">Le pacte fixe à tout le moins:</p>
+    </div>
+    <div>
+     <p id="18c23ebc-df5d-49bc-bc26-4cfde15d541c" class="article-paragraph">1°&nbsp;la répartition du loyer entre colocataires lorsque celle-ci n'est pas prévue par le contrat de bail;</p>
+    </div>
+    <div>
+     <p id="204a2f7e-5426-4d4c-9431-6f597708a811" class="article-paragraph">2°&nbsp;la répartition des charges communes, privatives, forfaitaires ou provisionnelles entre colocataires;</p>
+    </div>
+    <div>
+     <p id="1a0e2185-e889-428f-a51b-8140d8bca920" class="article-paragraph">3°&nbsp;l'inventaire des biens meubles précisant leur propriétaire;</p>
+    </div>
+    <div>
+     <p id="ac051f59-2c67-4fe7-85bc-5195026040ec" class="article-paragraph">4°&nbsp;les modalités de conclusion des contrats d'approvisionnement relatifs aux charges;</p>
+    </div>
+    <div>
+     <p id="1c31f364-c21c-42b5-a621-42fa60786475" class="article-paragraph">5°&nbsp;les modalités de conclusion des contrats d'assurance relatifs au bien loué;</p>
+    </div>
+    <div>
+     <p id="0bbc15f4-30de-4dce-912e-b4109b3cc22b" class="article-paragraph">6°&nbsp;les modalités d'arrivée, de départ et de remplacement d'un colocataire;</p>
+    </div>
+    <div>
+     <p id="4e2b7fff-fcfe-4438-8d1a-1a5cdfb4b49d" class="article-paragraph">7°&nbsp;les conditions de constitution et de libération de la garantie locative;</p>
+    </div>
+    <div>
+     <p id="40542734-14a4-4f01-8c53-445873625773" class="article-paragraph">8°&nbsp;les modalités de résolution des conflits entre les colocataires.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="d4b33969-a134-4123-9877-b5847e4a86e4">
+   <p class="article-title">Art. 73.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="dfc7febf-05c9-4d7f-a78b-bf6eac5e9434" class="article-paragraph">Le précompte immobilier afférent à l'habitation louée ne peut être mis à charge du preneur.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="1e756527-cb05-4189-90ce-84ce778feb03">
+   <p class="article-title">Art. 74.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="86dbf76a-be45-4445-97db-db8e9adae6be" class="article-paragraph">Les dispositions contenues aux articles&nbsp;65 à 73 du présent décret sont impératives.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="c9da5962-ffee-403c-b11b-9012d236742b">
+   <p class="article-title">Art. 75.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="80f2eeca-dbbb-4afa-acbc-cb1411db4d3f" class="article-paragraph">Le Gouvernement arrête un modèle-type indicatif de pacte de colocation.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="b3d6aa84-39af-49ba-85f1-4d6bd0893f6d" class="chapter">
+   <span>Chapitre V<br>
+    Dispositions particulières relatives au bail étudiant</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="9f096789-6c36-4bc3-8d87-f1e19ea44fe5">
+   <p class="article-title">Art. 76.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="901235cb-e4dd-442a-bba6-612bba75bd4e" class="article-paragraph">Sans préjudice des dispositions du présent chapitre, les articles&nbsp;58,&nbsp;3, et 63 du présent décret s'appliquent au bail étudiant.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="64b9cd58-640c-40b9-be73-82d020f7bcde">
+   <p class="article-title">Art. 77.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="c26f1251-2b96-4df4-8ce4-aad90df398e4" class="article-paragraph">Sans préjudice des dispositions du présent chapitre, si l'étudiant, avec l'accord exprès du bailleur, et avec l'accord du preneur lorsque celui-ci n'est pas l'étudiant, affecte le bien à sa résidence principale, les autres dispositions du chapitre&nbsp;3 du présent décret s'appliquent également, à l'exception des articles&nbsp;55 et 60.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="7cd7b129-9257-4153-8664-62e4fa8d2136">
+   <p class="article-title">Art. 78.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="5e7b7a53-ac35-4abb-b113-b11123851eee" class="article-paragraph">Le Gouvernement peut créer et fixer les conditions et les modalités d'octroi d'un label «&nbsp;logement étudiant de qualité&nbsp;».</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="e9305744-4b47-43b5-982a-700dcb789562">
+   <p class="article-title">Art. 80.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="ecfb476f-6151-453d-91f3-67df44f36708" class="article-paragraph">Sauf si les parties ont convenu d'une durée inférieure, le bail étudiant est réputé conclu pour une durée d'un an.</p>
+    </div>
+    <div>
+     <p id="b31e0b59-fede-4792-8fd5-225c7ccef630" class="article-paragraph">Il prend fin à l'expiration du terme convenu ou réputé moyennant un préavis d'un mois notifié par l'une ou l'autre partie. Au terme de la durée d'un an, si l'étudiant continue à occuper les lieux sans opposition du bailleur, le bail est prorogé pour une durée d'un an aux mêmes conditions, sans préjudice de l'indexation.</p>
+    </div>
+    <div>
+     <p id="cba6a183-e637-4796-931e-8caa92044373" class="article-paragraph">Si le bail a été conclu pour une durée inférieure à un an, à défaut d'un congé notifié par l'une ou l'autre des parties et si l'étudiant continue à occuper les lieux sans opposition du bailleur, le bail est réputé avoir été conclu pour une période d'un an à compter de la date à laquelle le bail initial de moins d'un an est entré en vigueur. Dans ce cas, le loyer et les autres conditions demeurent inchangés par rapport à ceux convenus dans le bail initial.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="4e99bd06-2a8c-407b-8a71-a9d81ad12a7f">
+   <p class="article-title">Art. 81.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="21bb5950-38eb-4c3c-944d-f1c24548d133" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Le preneur peut, à tout moment, mettre fin au bail moyennant un préavis de deux mois et le versement d'une indemnité de trois mois de loyer au bailleur.</p>
+    </div>
+    <div>
+     <p id="304c4acc-dd89-4804-93cb-14ac55c4fd3f" class="article-paragraph">Ce préavis ne peut toutefois être donné après le 15&nbsp;mars.</p>
+    </div>
+    <div>
+     <p id="f2439946-a709-47b2-ace9-7a79b4b2f17c" class="article-paragraph">L'indemnité n'est pas due si:</p>
+    </div>
+    <div>
+     <p id="f027fcbc-5c92-47d3-9acf-51dd00c634c2" class="article-paragraph">1°&nbsp;soit dans le mois suivant la notification de son congé, l'étudiant communique au bailleur les documents justifiant soit l'irrecevabilité ou le refus d'inscription dans un établissement d'enseignement secondaire ou supérieur soit un abandon d'études attesté par l'établissement d'enseignement;</p>
+    </div>
+    <div>
+     <p id="6d581b61-640d-40e3-954f-c273bfbd7667" class="article-paragraph">2°&nbsp;soit, après accord écrit du bailleur sur une cession de bail et sur le remplaçant proposé par l'étudiant, l'étudiant, ou le preneur lorsque celui-ci n'est pas l'étudiant, cède son bail au plus tard le dernier jour du préavis. Le cessionnaire ne peut être refusé par le bailleur que pour de justes motifs;</p>
+    </div>
+    <div>
+     <p id="4c1cac7c-363a-4548-b836-429391264b89" class="article-paragraph">3°&nbsp;soit en cas de décès d'un des parents de l'étudiant ou d'un autre responsable qui pourvoit à son entretien, moyennant preuve de ce décès, ainsi que la charge d'entretien qui pesait sur la personne décédée. L'alinéa&nbsp;2 du paragraphe&nbsp;1<sup>er</sup> du présent article n'est pas d'application en l'espèce.</p>
+    </div>
+    <div>
+     <p id="cda124b9-3ba7-4f81-8a93-ea5756be0653" class="article-paragraph">&nbsp;2.&nbsp;Le délai de préavis prend cours le premier jour du mois qui suit le mois durant lequel le congé est donné.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="db09f281-fc57-4beb-9a5c-bf014972deef">
+   <p class="article-title">Art. 82.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="26bba345-75e5-4ad3-b9bb-df4daef7e564" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Avec l'accord explicite ou présumé du bailleur, l'étudiant amené à être éloigné de son lieu d'étude habituel pour une période supérieure à un mois en vue de la poursuite de ses études, ou le preneur lorsque celui-ci n'est pas l'étudiant amené à être éloigné, peut sous-louer son habitation. L'accord du bailleur sur la sous-location est présumé si, dans les deux mois suivant la notification par envoi recommandé faite au bailleur du projet de l'étudiant de sous-louer le bien pendant un éloignement du lieu d'accomplissement des études pendant une durée supérieure à un mois dans le cadre de l'accomplissement des études, le bailleur n'a pas manifesté son refus. L'étudiant apporte la preuve qu'il est amené à être éloigné de son lieu d'étude habituel pour une période supérieure à un mois en vue de la poursuite de ses études.</p>
+    </div>
+    <div>
+     <p id="c5eb8ca2-a91a-49c7-bca2-59059d091cbc" class="article-paragraph">Le bien loué par ou pour le compte d'un étudiant ne peut être sous-loué que par ou pour le compte d'un étudiant.</p>
+    </div>
+    <div>
+     <p id="c2b8346d-ba3a-475a-8a1b-68a89b3e5dd4" class="article-paragraph">Les droits et obligations de l'étudiant, ou le preneur lorsque celui-ci n'est pas l'étudiant, et du sous-locataire sont, dans leurs rapports respectifs, déterminés par le présent chapitre, sous réserve des dispositions du paragraphe&nbsp;2.</p>
+    </div>
+    <div>
+     <p id="2b553768-45d4-4660-9fa8-6f66d8c9ef44" class="article-paragraph">&nbsp;2.&nbsp;La durée de la sous-location ne peut pas excéder celle du bail principal restant à courir.</p>
+    </div>
+    <div>
+     <p id="a950ca5a-210e-4e03-ad08-35a899dcd184" class="article-paragraph">L'étudiant informe préalablement le sous-locataire de sa qualité, de l'étendue de ses droits et de la durée du bail restant à courir.</p>
+    </div>
+    <div>
+     <p id="d170195d-5cfc-43a4-b748-a5e1ee9aae5b" class="article-paragraph">Lorsque l'étudiant, ou le preneur lorsque celui-ci n'est pas l'étudiant, met fin anticipativement au bail principal, il donne simultanément son congé au bailleur et au sous-locataire.</p>
+    </div>
+    <div>
+     <p id="b9b4d0ab-4c79-40b6-9db4-60c28f2e82e7" class="article-paragraph">&nbsp;3.&nbsp;L'étudiant et, le cas échéant, le preneur répondent seuls vis-à-vis du bailleur et du sous-locataire des conséquences qui résultent de l'inobservation des dispositions du présent article.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="edc3310b-b97d-4908-9f3e-889f013b3460">
+   <p class="article-title">Art. 83.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="a4e2fc65-2239-4e76-aadc-62227b62acb3" class="article-paragraph">Le précompte immobilier afférent à l'habitation louée ne peut être mis à charge du preneur.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="09436d5a-ec2e-414f-829f-c66d122ba3c3">
+   <p class="article-title">Art. 84.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="e608d652-d148-4cca-9866-0d928672b567" class="article-paragraph">Sauf si elles en disposent autrement, les dispositions du présent chapitre sont impératives.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="9690b621-d8a2-4d68-8fc7-65c2202fd62e" class="chapter">
+   <span>Chapitre VI<br>
+    Du bail glissant</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="308ffabb-d718-409a-b34d-20f1c63a0270">
+   <p class="article-title">Art. 85.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="398abd22-a94c-42a3-b2b9-654452f5d839" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Le présent chapitre s'applique au bail glissant tel que défini à l'article&nbsp;1, 38° du Code wallon du Logement et de l'Habitat durable.</p>
+    </div>
+    <div>
+     <p id="614a8b13-c7cb-475f-a423-55d591730efd" class="article-paragraph">Le Gouvernement arrête la liste des personnes morales autorisées à pratiquer le mécanisme du bail glissant, ci-après dénommée «&nbsp;personne morale&nbsp;» ainsi qu'un modèle de bail glissant type.</p>
+    </div>
+    <div>
+     <p id="64fc6898-92c6-4216-a6d8-3cc45db4dfa8" class="article-paragraph">&nbsp;2.&nbsp;Tout bail tombant dans le champ d'application du présent chapitre contient, outre les mentions figurant à l'article&nbsp;3:</p>
+    </div>
+    <div>
+     <p id="569bd29f-e224-499c-9d5b-0eb70a322805" class="article-paragraph">1°&nbsp;l'identité du sous-locataire bénéficiaire du suivi social qui occupe le bien loué;</p>
+    </div>
+    <div>
+     <p id="6f8a07bb-9393-49e9-8bee-2d5854c1e144" class="article-paragraph">2°&nbsp;les objectifs généraux poursuivis par la personne morale mentionnée au paragraphe&nbsp;1<sup>er</sup> afin de s'assurer de la capacité pour le sous-locataire de reprendre à sa charge les obligations découlant du bail principal.</p>
+    </div>
+    <div>
+     <p id="34694af2-eccf-4898-b518-67565a57f6eb" class="article-paragraph">&nbsp;3.&nbsp;Le présent chapitre n'est plus applicable dès que le bail conclu entre la personne morale preneuse initiale et le bailleur est cédé au sous-locataire.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="97695437-25fd-4de8-b141-2f6b2064452d">
+   <p class="article-title">Art. 86.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="38054f58-0620-4e6c-b811-824f9c868e19" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Une personne morale peut, avec l'accord exprès du bailleur, conclure un bail de résidence principale portant sur un bien d'habitation pour le sous-louer simultanément avec le même objet à la personne dont elle est responsable du suivi.</p>
+    </div>
+    <div>
+     <p id="d195be1b-af0f-4de3-84fc-e6ccd97553f4" class="article-paragraph">&nbsp;2.&nbsp;La personne morale assume à l'égard du bailleur toutes les obligations d'un preneur principal, et bénéficie des mêmes droits que ce dernier.</p>
+    </div>
+    <div>
+     <p id="a49d99d3-5f1d-4c6c-8350-e35c1166a704" class="article-paragraph">&nbsp;3.&nbsp;Lorsque les objectifs visés par l'accompagnement social assuré par la personne morale sont atteints, le bail de résidence principale conclu entre elle et le bailleur est cédé au sous-locataire, qui devient le preneur principal et direct du bailleur. La cession a lieu selon les conditions et modalités définies aux articles&nbsp;87 et 88.</p>
+    </div>
+    <div>
+     <p id="5641fb75-8e01-478a-aacd-12cfac63c0c8" class="article-paragraph">Par dérogation à l'article&nbsp;49, le bailleur ne peut s'opposer à la cession du bail de résidence principale conclu avec la personne morale. Le bail principal prévoit une clause de cession expresse, en vertu de laquelle, au terme de la première, de la deuxième, ou de la troisième année du bail, les personnes morales disposent du droit de céder leurs droits et obligations issus du contrat de bail au sous-locataire, sans nouvel accord du bailleur, lorsqu'elles constatent que les objectifs généraux poursuivis sont atteints.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="0a947aaa-e9b1-4160-b7ec-3ff8e63a615b">
+   <p class="article-title">Art. 87.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="e393dc4b-f40e-472e-b933-9795b7ca50c5" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Tout bail principal et toute sous-location visés à l'article&nbsp;86,&nbsp;1<sup>er</sup>, sont conclus pour une durée maximale de trois années.</p>
+    </div>
+    <div>
+     <p id="625e30e1-777a-4619-a8ff-d7eb04825c1f" class="article-paragraph">&nbsp;2.&nbsp;Deux mois avant l'expiration de la première et de la deuxième année du bail, la personne morale qui a conclu le bail principal peut le céder au sous-locataire, pour autant qu'elle estime qu'il a atteint les objectifs de l'accompagnement social définis en début de bail, dont un degré d'autonomie suffisant pour assumer les obligations qui découlent du contrat de bail principal.</p>
+    </div>
+    <div>
+     <p id="bd685f45-1ccc-4589-97e0-0274719dc24d" class="article-paragraph">Si la cession de bail n'est pas intervenue au terme des deux premières années du bail principal, la personne morale preneuse du bail principal décide, au plus tard six mois avant l'expiration de la troisième année du bail, si les objectifs visés par l'accompagnement social ont été atteints par le sous-locataire. Au terme de cet examen, si elle constate que le sous-locataire a atteint les objectifs précités, le bail est cédé au bénéfice de ce dernier, qui devient le preneur direct du bailleur.</p>
+    </div>
+    <div>
+     <p id="d8800395-85cb-4554-a49b-e0aa2aae865a" class="article-paragraph">Si elle constate que le sous-locataire n'a pas atteint les objectifs précités, le bail ne pourra être prorogé.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="6d1169cc-f685-4f61-8f62-62cd561c9eb0">
+   <p class="article-title">Art. 88.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="1752a755-146d-4c04-83ca-852d41f08139" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Les personnes morales effectuent un suivi social régulier du sous-locataire tout au long de la durée du bail conclu avec le bailleur.</p>
+    </div>
+    <div>
+     <p id="429612eb-ba56-4ef0-a1bf-064e2f309cc4" class="article-paragraph">Préalablement aux échéances prévues à l'article&nbsp;88,&nbsp;2, la personne morale qui a conclu le bail principal informe le bailleur, dans le respect du secret professionnel et de la vie privée du sous-locataire, quant à la capacité du sous-locataire à reprendre à sa charge les obligations découlant du bail principal.</p>
+    </div>
+    <div>
+     <p id="59df680d-ebef-4e85-af3e-0dfb7ecd2fe2" class="article-paragraph">&nbsp;2.&nbsp;Le bail de sous-location prévoit une clause en vertu de laquelle, au terme de la troisième année du bail, les personnes morales peuvent résilier le bail lorsqu'elles constatent que les objectifs généraux poursuivis ne sont pas atteints.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="41ca2d1c-25e7-4153-845f-f22977344440" class="chapter">
+   <span>Chapitre VII<br>
+    Grille indicative des loyers</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="66f85ab8-57eb-4ad7-906e-b77dee1d5521">
+   <p class="article-title">Art. 89.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="016cea4f-9b37-4dc0-8ab4-4a1f7ee780bb" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Le Gouvernement arrête une grille indicative des loyers à laquelle peuvent recourir les parties.</p>
+    </div>
+    <div>
+     <p id="f5b3fefc-3196-4fd7-9e41-6b78604e881c" class="article-paragraph">&nbsp;2.&nbsp;Les loyers indicatifs sont fixés par catégorie d'habitation et secteur géographique en fonction de la structuration du marché locatif et à partir des niveaux de loyers constatés statistiquement.</p>
+    </div>
+    <div>
+     <p id="7b668bf4-a348-4124-807d-7e3c08be371a" class="article-paragraph">Ces catégories d'habitation sont déterminées en fonction des caractéristiques relatives au type d'habitat, au nombre de pièces principales, à leurs attributs au sens de l'article&nbsp;1<sup>er</sup>, 19° à 22° <i>bis</i> du Code wallon du Logement et de l'Habitat durable et à l'année de construction ou de grosses rénovations.</p>
+    </div>
+    <div>
+     <p id="c9913752-ec87-4d86-a304-4e3affc24bbd" class="article-paragraph">Les secteurs géographiques délimitent des zones homogènes en termes de niveaux de loyer constatés sur le marché locatif.</p>
+    </div>
+    <div>
+     <p id="d100a48f-26eb-43e5-927f-3d351b29d0ac" class="article-paragraph">Les loyers indicatifs tiennent également compte des caractéristiques de confort lorsque celles-ci sont déterminantes statistiquement à partir des niveaux de loyers constatés sur le marché locatif.</p>
+    </div>
+    <div>
+     <p id="a4f0efda-38d8-4548-b633-47dcc09af81e" class="article-paragraph">Le Gouvernement prévoit que les loyers indicatifs peuvent être minorés ou majorés en fonction d'éléments de confort ou d'inconfort particulier.</p>
+    </div>
+    <div>
+     <p id="22787f7a-98df-4b05-a313-64edf97dd2a4" class="article-paragraph">&nbsp;3.&nbsp;La grille indicative des loyers est adaptée annuellement à l'évolution du marché locatif sur la base d'un échantillon représentatif d'habitations mis en location sur l'ensemble de la Wallonie.</p>
+    </div>
+    <div>
+     <p id="1f5c9884-caf2-4bef-b2ae-6d41b360b8e1" class="article-paragraph">Sont exclus de l'échantillon:</p>
+    </div>
+    <div>
+     <p id="a2fef60a-948f-4ab0-9e61-7f052be5c6c9" class="article-paragraph">–&nbsp;les logements d'utilité publique;</p>
+    </div>
+    <div>
+     <p id="ac9be0dd-7c5a-4d26-a5af-bfa7e4688cb6" class="article-paragraph">–&nbsp;les habitations atypiques ou dites insolites par rapport au parc immobilier résidentiel;</p>
+    </div>
+    <div>
+     <p id="1e900dcf-eb45-4ecd-b7bf-50cb1c6f3683" class="article-paragraph">–&nbsp;les habitations disposant d'un bail de colocation en vertu du chapitre&nbsp;4 du présent décret;</p>
+    </div>
+    <div>
+     <p id="9a11235d-ea1d-4fe8-833d-03f64d85ad39" class="article-paragraph">–&nbsp;les habitations disposant d'un bail étudiant en vertu du chapitre&nbsp;5 du présent décret;</p>
+    </div>
+    <div>
+     <p id="af046bfd-e4e5-482c-931c-1f05de60c11a" class="article-paragraph">–&nbsp;les habitations dont la durée effective d'occupation dans les lieux loués par les preneurs est supérieure à neuf ans.</p>
+    </div>
+    <div>
+     <p id="c161e32c-57d2-4c21-9e72-8649771a69e9" class="article-paragraph">Au regard des usages et des bonnes pratiques qui s'appliquent en matière statistique, le Gouvernement valide les prescriptions méthodologiques concernant la définition des objectifs de la collecte de données, la méthode de collecte, de contrôle et de traitement des données.</p>
+    </div>
+    <div>
+     <p id="adf32336-669e-4100-8f7d-aa4693fe6d1d" class="article-paragraph">&nbsp;4.&nbsp;Le Gouvernement met la grille indicative des loyers à disposition du public. Il en arrête les règles de publication telles que les explications pédagogiques sur son utilisation, son champ d'application, les informations sur le calcul d'éventuelles majorations ou minorations du loyer.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="599f21b1-39cc-49d0-b72e-97348c22dae3" class="chapter">
+   <span>Chapitre VIII<br>
+    Disposition modificative</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="664c9e3d-dad4-430a-b579-b8ce0e2dd89c">
+   <p class="article-title">Art. 90.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="d6880b05-1ad4-4c6a-9933-596c5e61dd9d" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;Dans l'article&nbsp;1344 <i>ter</i> ,&nbsp;1<sup>er</sup>, du Code judiciaire, les mots «&nbsp;à la section&nbsp;II&nbsp;» sont remplacés par les mots «&nbsp;au Chapitre&nbsp;3 du décret relatif au bail d'habitation&nbsp;».</p>
+    </div>
+    <div>
+     <p id="1d11f55e-558f-44b2-b00c-131da0bbb47a" class="article-paragraph">&nbsp;2.&nbsp;Dans les articles&nbsp;1<sup>er</sup>, 38°, 85 et 94 du Code wallon du Logement et de l'Habitat durable, les mots «&nbsp;Code civil&nbsp;» sont chaque fois remplacés par les mots «&nbsp;Décret relatif au bail d'habitation&nbsp;».</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="9179cd81-3989-4a75-a46b-fc3c70c8f2d6" class="chapter">
+   <span>Chapitre IX<br>
+    Disposition transitoire</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="9180f7cd-c67d-4dfb-b5b6-3e16af4d3bd6">
+   <p class="article-title">Art. 91.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="69f7a115-b925-42c9-9a9c-b985f9edc20b" class="article-paragraph">A l'exception de<u><span style="color:null">s </span><span style="color:null">articles&nbsp;3</span><span style="color:null">, </span><span style="color:null">17</span><span style="color:null">, §&nbsp;2, </span><span style="color:null">55</span><span style="color:null">, </span></u>§&nbsp;6, et des chapitres&nbsp;IV et V qui ne sont applicables qu'aux baux conclus ou renouvelés à dater de l'entrée en vigueur du présent décret, les dispositions du décret s'appliquent aux contrats conclus avant son entrée en vigueur. 
+      <div>
+       (Pour les baux en cours du 1<sup>er</sup>&nbsp;avril 2016], la formule d'indexation des loyers est jusqu'à leur prochaine date anniversaire qui suit la date du 31&nbsp;mars 2018: loyer de base multiplié par l'indice à la date anniversaire précédent et divisé par l'indice de départ.- Décret du 21/06/2018 et 02/05/2019)
+      </div></p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="b37e554c-3980-4414-9f54-ce16acb1f286" class="chapter">
+   <span>Chapitre X<br>
+    Disposition abrogatoire</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="c04102c7-6a70-4c39-8641-abf747db9616">
+   <p class="article-title">Art. 92.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="ca680a6b-9865-44ca-a437-bca1125038a8" class="article-paragraph">&nbsp;1<sup>er</sup>.&nbsp;La section&nbsp;I du Chapitre&nbsp;II du Titre&nbsp;VIII, du Livre&nbsp;III du Code civil est abrogée pour ce qui relève du bail d'habitation.</p>
+    </div>
+    <div>
+     <p id="b1ca8d8c-a297-42cd-ade2-7eb1f4763f00" class="article-paragraph">&nbsp;2.&nbsp;La section&nbsp;II du Chapitre&nbsp;II du Titre&nbsp;VIII du Code civil introduite par la loi du 20&nbsp;février 1991 est abrogée.</p>
+    </div>
+    <div>
+     <p id="b9dbe9ea-c6c6-4657-b6e5-14e1533bd5f1" class="article-paragraph">&nbsp;3.&nbsp;Dans le libellé du Chapitre&nbsp;VII du Titre&nbsp;II du Code wallon du Logement et de l'Habitat durable, les mots «&nbsp;Du bail glissant et de l'habitat solidaire&nbsp;» sont remplacés par les mots «&nbsp;De l'habitat solidaire&nbsp;».</p>
+    </div>
+    <div>
+     <p id="846a38a8-b39e-4a6a-b355-c1464017933e" class="article-paragraph">L'article&nbsp;85 <i>septies</i> est abrogé.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="d8680047-3f7e-4b6c-92f4-d7910f24dd10" class="chapter">
+   <span>Chapitre XI<br>
+    Habilitation du Gouvernement en vue d'une codification</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="d24eba6a-938a-4acb-a0f8-c9586fa98651">
+   <p class="article-title">Art. 93.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="7d77007e-3d24-4c5b-b4cf-629294a388ed" class="article-paragraph">Le Gouvernement peut codifier les dispositions du Code wallon du Logement et de l'Habitat durable du 29&nbsp;octobre 1998 et les dispositions du présent décret, en tenant compte des modifications expresses ou implicites que ces dispositions auraient subies au moment où la codification sera établie.</p>
+    </div>
+    <div>
+     <p id="52fbf23f-2795-48ba-8b73-117bb7e0fe57" class="article-paragraph">À cette fin, le Gouvernement peut:</p>
+    </div>
+    <div>
+     <p id="1d5bd6b8-421e-4188-800f-443cc0e44d0a" class="article-paragraph">1°&nbsp;modifier l'ordre, la numérotation et, en général, la présentation des dispositions à codifier;</p>
+    </div>
+    <div>
+     <p id="27578759-e112-4435-a314-024ab41bd306" class="article-paragraph">2°&nbsp;modifier les références qui sont contenues dans les dispositions à codifier en vue de les mettre en concordance avec la numérotation nouvelle;</p>
+    </div>
+    <div>
+     <p id="1f4e6c09-2066-48f6-880b-0db5e3ac6ec2" class="article-paragraph">3°&nbsp;modifier la rédaction des dispositions à codifier en vue d'assurer leur concordance et d'en unifier la terminologie sans qu'il puisse être porté atteinte aux principes inscrits dans ces dispositions.</p>
+    </div>
+    <div>
+     <p id="2f6e261d-ebae-46f4-a3a9-19bc769d8e15" class="article-paragraph">La codification portera l'intitulé suivant: «&nbsp;Code wallon du Logement&nbsp;».</p>
+    </div>
+    <div>
+     <p id="c4ec5d40-29eb-4241-8e8b-7e4cdd1fe74a" class="article-paragraph">Elle entrera en vigueur à la date de sa confirmation par décret.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="legal-context">
+  <div id="4249a173-3dc9-4751-a95d-9b0afab3533c" class="chapter">
+   <span>Chapitre XII<br>
+    Disposition finale</span>
+  </div>
+ </div>
+ <div class="body">
+  <div class="article" id="9922ff9e-3b01-47f5-afbf-bf7a98cb8a96">
+   <p class="article-title">Art. 94.</p>
+   <div class="article-paragraphs">
+    <div>
+     <p id="5638f26a-75fe-408a-999d-7e7f162a2620" class="article-paragraph">Le présent décret entre en vigueur en date du 1<sup>er</sup>&nbsp;septembre 2018.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</div><div id="final" class="footer">
+ Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge . 
+ <br>
+ Namur, le 15 mars 2018.
+</div><div class="signatures">
+ <div class="signature">
+  <p>Le Ministre-Président,</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>W. BORSUS</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>La Ministre de l'Action sociale, de la Santé, de l'Égalité des chances, de la Fonction publique et de la Simplification administrative,</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>A. GREOLI</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>Le Ministre de l'Économie, de l'Industrie, de la Recherche, de l'Innovation, du Numérique, de l'Emploi et de la Formation,</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>P.-Y. JEHOLET</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>Le Ministre de l'Environnement, de la Transition écologique, de l'Aménagement du Territoire, des Travaux publics, de la Mobilité, des Transports, du Bien-être animal et des Zonings,</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>C. DI ANTONIO</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>Le Ministre du budget, des Finances, de l'Énergie, du Climat et des Aéroports,</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>J.-L. CRUCKE</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>Le Ministre de l'Agriculture, de la Nature, de la Forêt, de la Ruralité, du Tourisme, du Patrimoine et délégué à la Grande Région,</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>R. COLLIN</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>La Ministre des Pouvoirs locaux, du Logement et des Infrastructures sportives,</p>
+  <p></p>
+ </div>
+ <div class="signature">
+  <p>V. DE BUE</p>
+  <p></p>
+ </div>
+</div><div class="annexes"></div></div>
+				</div>
+			</div>
+		</div>
+
+		<aside class="col-lg-4 col-md-12 col-sm-12 col-xs-12 px-0 pl-lg-3">
+			<div class="metadatas-container">
+
+	<div class="metadata">
+			<a class="wallex-tooltip" target="_blank" href="http://reflex.raadvst-consetat.be/reflex/docs/?db=chrono&mbid=2018201408&lang=fr" data-placement="top" data-toggle="tooltip" title="Conseil d’Etat">Conseil d’Etat</a>
+		</div>
+	<div class="metadata">
+		<div>
+			M.B. du 28/03/2018, p. 30498 </div>
+		<div>
+			(Numac : 2018201408)</div>
+	</div>
+<!-- 	<div class="metadata"> -->
+<!-- 	</div> -->
+</div><div class="data-container">
+				<div class="data">												
+	<div class="accordion" id="accordionVersion">
+		<button class="collapsed" type="button" data-toggle="collapse" data-target="#collapseVersionContent" aria-expanded="false" aria-controls="collapseVersionContent">
+			<span class="counter" id="versionCount"></span>
+			En vigueur du 13/02/2020 au 31/10/2022<span class="toggle-icon"></span>
+		</button>
+
+		<div id="collapseVersionContent" class="collapse" aria-labelledby="accordionVersion" data-parent="#accordionVersion">
+			<div id="date-list" class="data-content" >
+				<ul>
+				<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2024/07/01">
+							<span>
+							Du 01/07/2024 au ...</span>
+						</a>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2024/06/01">
+							<span>
+							Du 01/06/2024 au 30/06/2024</span>
+						</a>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2024/05/01">
+							<span>
+							Du 01/05/2024 au 31/05/2024</span>
+						</a>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2023/06/01">
+							<span>
+							Du 01/06/2023 au 30/04/2024</span>
+						</a>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2022/11/01">
+							<span>
+							Du 01/11/2022 au 31/05/2023</span>
+						</a>
+						</li>
+
+					<li class="current">
+							<span>
+							Du 13/02/2020 au 31/10/2022</span>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2019/09/01">
+							<span>
+							Du 01/09/2019 au 12/02/2020</span>
+						</a>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2019/03/02">
+							<span>
+							Du 02/03/2019 au 31/08/2019</span>
+						</a>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2019/03/01">
+							<span>
+							Du 01/03/2019 au 01/03/2019</span>
+						</a>
+						</li>
+
+					<li class="not-current">
+								<a href="/eli/loi-decret/2018/03/15/2018201408/2018/09/01">
+							<span>
+							Du 01/09/2018 au 28/02/2019</span>
+						</a>
+						</li>
+
+					</ul>
+			</div>
+		</div>
+	</div>
+
+	
+</div><div class="data">
+		<div class="accordion" id="accordionNote">
+			<button class="collapsed" type="button" data-toggle="collapse" data-target="#collapseNoteContent"
+					aria-expanded="false" aria-controls="collapseNoteContent">
+				Informations utiles<span class="toggle-icon"></span>
+			</button>
+
+			<div id="collapseNoteContent" class="collapse ">
+				<div class="data-content">
+					<div class="note-global">
+ <b>Modifié par :</b>
+ <br>
+  - Décret du <a href="https://wallex.wallonie.be/contents/acts/17/17135.html">2 mai 2019</a>
+ <br>
+  - Décret du <a href="https://wallex.wallonie.be/contents/acts/18/18132/1.html">2 mai 2019 </a>(2e doc)
+ <br>
+ <br><b><span style="font-size:11pt"><span style="font-family:&quot;Calibri&quot;,sans-serif"><span style="font-family:&quot;Arial&quot;,sans-serif">Arrêt n°</span></span></span><a href="https://wallex.wallonie.be/contents/djas/0/123.html">23/2020</a><span style="font-size:11pt"><span style="font-family:&quot;Calibri&quot;,sans-serif"><span style="font-family:&quot;Arial&quot;,sans-serif"> du 13 février 2020: la Cour Constitutionnelle valide les articles 6, 21, 62, §1<sup>er</sup>, et 66 du décret.</span></span></span></b>
+ <br>
+ <br>
+  Session 2017-2018.
+ <br>
+  Documents du Parlement wallon, <a href="http://www.parlement-wallonie.be/pwpages?idleg=10&amp;session=45&amp;mois=&amp;annee=&amp;type=alldecbud&amp;num=985&amp;titre=&amp;mat_id=&amp;mat_nom=&amp;p=doc-recherche">985 (2016-2017) Nos 1 à 20.</a>
+ <br>
+  Compte rendu intégral, séance plénière du 14&nbsp;mars 2018.
+ <br>
+  Discussion.
+ <br>
+  Vote.
+</div></div>
+			</div>
+		</div>
+	</div><div class="data">
+    <div class="accordion" id="accordionThemes">
+        <button class="collapsed" type="button" data-toggle="collapse" data-target="#collapseThemesContent"
+                aria-expanded="false" aria-controls="collapseThemesContent">
+            Thème(s)<span class="toggle-icon"></span>
+        </button>
+
+        <div id="collapseThemesContent" class="collapse ">
+            <div id="treeView" class="data-content"></div>
+        </div>
+    </div>
+</div>
+
+<div class="data">
+		<div class="accordion" id="accordionReferences">
+			<button class="collapsed" type="button" data-toggle="collapse" data-target="#collapseReferencesContent" aria-expanded="false" aria-controls="collapseReferencesContent">
+				En lien avec :<span class="toggle-icon"></span>
+			</button>
+
+			<div id="collapseReferencesContent" class="collapse" aria-labelledby="accordionReferences" data-parent="#accordionReferences">
+				<ul class="data-content">
+					<li>
+								<a href="/sites/wallex/contents/acts/106/106448.html" target="_blank" class="referenceLink">
+									Arrêté du Gouvernement wallon instaurant une grille indicative des loyers du logement étudiant en exécution de l'article 89/1 du décret du 15 mars 2018 relatif au bail d'habitation</a>
+							</li>
+						</ul>
+			</div>
+		</div>
+	</div></div>
+		</aside>
+	</div>
+</div><div id="my-account" class="my-account">
+<div class="logged-out btn btn-primary">
+		Mon compte</div>
+	<div class="dropdown-menu" id="dropdown-login">
+		<div class="arrow-up"></div>
+	
+     
+	    <form method="post" id="loginForm" name="loginForm" action="/cms/login" onsubmit="loginButton.disabled = true; return true;" class="loginForm">
+	        <input name="site" value="wallex" type="hidden">  
+            <input name="redirect" value="/cms/render/live/fr/sites/wallex/contents/acts/5/5046/5.html" type="hidden">
+            <input name="failureRedirect" value="/cms/render/live/fr/sites/wallex/contents/acts/5/5046/5.html" type="hidden">	        	
+	
+	        <p>
+	            <label class="left" for="username">Nom d'utilisateur</label>
+	            <input class="full" value="" maxlength="250" name="username" id="username" type="text">
+	        </p>
+	
+	        <p>
+	            <label class="left" for="password">Mot de passe</label>
+	            <input class="full" maxlength="250" name="password" id="password" autocomplete="off" type="password">
+	        </p>
+	        
+   			<p class="login-error" hidden="true">
+				<span>Nom d'utilisateur et/ou mot de passe invalide</span>
+			</p>
+			
+	        <p class="forgottenPassword">
+	            	<a href="/home/ask-recovery-password.html">Mot de passe oublié ?</a>
+	        </p>
+	        <div class="divButton">
+	            <input name="loginButton" class="btn btn-primary" type="submit" value="Connexion"/>
+	        </div>
+	    
+	    </form>
+	    
+		<div class="registration">
+			<a href="/home/registration.html">Inscrivez-vous dès maintenant !</a>
+		</div>
+	</div>
+	<script type="text/javascript">
+		$(document).ready(function(){		
+			var myAccount = $('.logged-out');
+			var login = $('#dropdown-login');
+			login.hide();
+			myAccount.click(function(){
+				if (login.is(":visible")){
+					login.hide();
+				} else {
+					login.show();
+				}
+			});	
+			var loginErrorText = $('.login-error');
+			
+			function checkParameters(){
+				var queryParamPart = "loginError";
+				var queryPos = window.location.href.indexOf(queryParamPart);
+				
+				if (queryPos > 0){									
+					login.show();
+					loginErrorText.fadeIn();
+				}			
+			}	
+			
+			checkParameters();
+		})
+		</script>
+	</div>
+<script type="text/javascript">
+    $(document).ready(function(){
+        $("#loginMenuContainer").append($("#my-account"));
+    })
+</script></div></main>
+
+
+
+
+
+
+
+
+<footer id="footer">
+	<div class="top--footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-6 col-lg-3">
+					<h2>Accès rapides</h2>
+					<ul>
+        <li>
+                <a href="https://www.gallilex.cfwb.be/fr/index.php" >Gallilex</a></li>
+        </ul>
+<div class="clear"></div></div>
+				<div class="col-md-6 col-lg-3">
+					<h2>Liens utiles</h2>
+					<ul>
+        <li>
+                <a href="https://wallex.wallonie.be/contents/djas/1/1046.html" >Liens ELI</a></li>
+        </ul>
+<div class="clear"></div></div>
+				<div class="col-md-6 col-lg-3">
+					<h2>Sites généraux de la Wallonie</h2>
+					<ul>
+						<li><a href="https://www.wallonie.be" target="_blank" rel="nofollow noopener">Wallonie.be</a></li>
+						<li><a href="https://www.wallonie.be/fr/acteurs-et-institutions/wallonie/gouvernement-de-wallonie" target="_blank" rel="nofollow noopener">Gouvernement wallon</a></li>
+						<li><a href="https://spw.wallonie.be/" target="_blank" rel="nofollow noopener">Service public de Wallonie</a></li>
+						<li><a href="https://wallex.wallonie.be/home.html" target="_blank" rel="nofollow noopener">Wallex</a></li>
+						<li><a href="https://geoportail.wallonie.be/home.html" target="_blank" rel="nofollow noopener">Géoportail</a></li>
+						<li><a href="https://www.wallonie.be/jobs" target="_blank" rel="nofollow noopener">Jobs</a></li>
+					</ul>
+				</div>
+				<div class="col-md-6 col-lg-3">
+					<h2>Nous contacter</h2>
+					<a href="https://www.wallonie.be/fr/nous-contacter-par-telephone" target="_blank">
+								<img class="img171x" src="/modules/spw-dtic-cg-core/img/1718_vert.png" alt="Numéro vert">
+								</a>
+							<div class="clear"></div><ul>
+		<li><a href="https://www.wallonie.be/fr/les-espaces-wallonie" target="_blank">Espaces Wallonie</a></li>
+		<li><a href="https://www.wallonie.be/fr/presse" target="_blank">Presse</a></li>
+		<li><a href="https://www.wallonie.be/fr/introduire-une-plainte-spw" target="_blank">Introduire une plainte au SPW</a></li>
+		<li><a href="https://www.wallonie.be/fr/signalement-dune-irregularite" target="_blank">Signaler une irrégularité</a></li>
+	</ul></div>
+			</div>
+		</div>
+	</div>
+	<div class="bottom--footer">
+		<div class="container">
+			
+
+
+
+
+<div class="row">
+				<div class="col-lg-5 logo">
+					<img src="/modules/spw-dtic-cg-core/img/logo-wallonie-small.png"
+								 alt="Wallonie" class="cgFooterImageWallonie"><i>
+						Le site officiel de la Wallonie - Wallex</i>
+				</div>
+				<div class="col-lg-7">
+					<ul>
+						<li>
+								<a href="https://wallex.wallonie.be/contents/djas/1/1043.html" target="_blank">
+											Mentions légales</a>
+									</li>
+						<li>
+								<a href="https://www.wallonie.be/fr/vie-privee" target="_blank">
+											Vie privée</a>
+									</li>
+						<li>
+								<a href="https://www.wallonie.be/fr/mediateur" target="_blank">
+											Médiateur</a>
+									</li>
+						<li>
+								<a href="https://wallex.wallonie.be/contents/djas/1/1039.html" target="_blank">
+											Accessibilité</a>
+									</li>
+						</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<a href="#header" class="scroll"><i class="fas fa-chevron-up"><span class="sr-only sr-only-focusable">Up</span></i></a>
+</footer>
+
+
+
+
+
+
+		<script type="text/javascript">
+			<!-- 
+			var piwikSettings = {
+				trackingId: "75", 
+				trackingIDNoCookies: "null", 
+				trackingServer: "webanalytics.spw.wallonie.be",
+                idTagManager: "5Pk98dUs",
+                idTagManagerInstance: "null",
+                isLegacyTracker: "false",
+                isTagManager: "true",
+				isTrackingSearch: "false", 
+				searchResultCssSelector: "", 
+				searchKeywordCssSelector: "", 
+				searchCountCssSelector: "", 
+				isTrackingJahiaConnectionMode: "false", 
+				isTrackingJahiaLanguage: "false",
+				isTrackingDomain: "false", 
+				isMatomo: "false", 
+				trackingFileName: "piwik"
+			};
+			
+			// Retrieve Jahia connection mode
+			jahiaConnectionMode = "live"; 
+		
+			// Retrieve Jahia user name 
+			hashUserName=""; 
+			
+			renderContext="live"; 
+			language="fr";
+		-->
+		</script>
+
+
+
+
+
+
+
+
+
+<script id="staticAssetJavascriptBODY0" src="/generated-resources/264c1d6cabbcb46d8fa6f7eb93e51a56-defer.min.js"  defer></script>
+<script type="application/json" id="jahia-data-aggregatedjsBODY">{"scripts":["/modules/spw-dtic-cg-templates/javascript/popper.min.js","/modules/bootstrap4-core/javascript/bootstrap.min.js","/modules/spw-dtic-cg-templates/javascript/swiper.min.js","/modules/spw-dtic-cg-templates/javascript/macy.min.js","/modules/spw-dtic-cg-core/javascript/js.cookie.min.js","/modules/spw-dtic-cg-core/javascript/cg_header.js","/modules/spw-dtic-cg-core/javascript/cg_footer.js","/modules/piwik/javascript/piwikConfiguration.js","/modules/piwik/javascript/matomoVideoTracking.js"]}</script>
+
+</body>
+</html>

@@ -3,7 +3,8 @@
 Endpoints confirmed to answer publicly (see docs/legal-sources.md):
   GET /api/WetgevingDocument?skip=&take=           paged list (TotaalAantal, ResultatenLijst)
   GET /api/WetgevingDocument/{id}                  metadata: Datum, BSDatum, StartDatum, EindDatum, Numac
-  GET /api/WetgevingDocument/{id}/Structuur?includeArtikelen=true
+  GET /api/WetgevingDocument/{id}/VolledigDocument      every article version with its text and dates
+  GET /api/WetgevingDocument/{id}/Structuur?includeArtikelen=true   hierarchy only, no article text
   GET /api/WetgevingDocument/{id}/ArtikelversieRelaties
 Example: id 1029963 = Vlaams Woninghuurdecreet (decree of 9 Nov 2018, BS 7 Dec 2018, StartDatum 2019-01-01).
 """

@@ -15,7 +15,10 @@ REPO_CORPUS = corpus.DEFAULT_CORPUS_ROOT  # <repo>/corpus, or $CORPUS_ROOT in Do
 def root(tmp_path):
     """A copy of the real corpus metadata, so tests can write to it."""
     dst = tmp_path / "corpus"
-    shutil.copytree(REPO_CORPUS, dst)
+    shutil.copytree(REPO_CORPUS, dst, ignore=shutil.ignore_patterns("files"))
+    for doc_dir, doc in corpus.iter_documents(dst):  # start every document with no stored files
+        doc.files = []
+        corpus.save_document(doc_dir, doc)
     return dst
 
 
@@ -62,7 +65,9 @@ def test_register_is_idempotent_and_verify_detects_tampering(root, tmp_path):
 
 
 def test_unregistered_file_is_reported(root):
-    (root / "wallonia/decret-bail-habitation-2018/files/stray.html").write_text("x")
+    files = root / "wallonia/decret-bail-habitation-2018/files"
+    files.mkdir()
+    (files / "stray.html").write_text("x")
     assert any("not registered" in p for p in corpus.verify(root))
 
 
@@ -101,7 +106,7 @@ def test_plan_codex_and_wallex():
     codex = plan(entries["vlaamse_codex"])
     assert [d.url.rsplit("/", 1)[-1] for d in codex] == [
         "1029963",
-        "Structuur?includeArtikelen=true",
+        "VolledigDocument",
         "ArtikelversieRelaties",
         "DocumentRelaties",
     ]
@@ -129,6 +134,16 @@ def test_fetch_stores_files_and_skips_unchanged(root):
 
     stats = fetch_entry(entry, root, _client(handler), dry_run=False)
     assert stats["unchanged"] == 4 and stats["downloaded"] == 0
+
+    def changed(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        return httpx.Response(200, json={"synthetic": True, "amended": True, "path": request.url.path})
+
+    stats = fetch_entry(entry, root, _client(changed), dry_run=False)
+    assert stats["downloaded"] == 4  # new content is stored next to the old file, never over it
+    assert len(corpus.load_document(root / entry.path).files) == 8
+    assert corpus.verify(root) == []
 
 
 def test_fetch_respects_robots(root):

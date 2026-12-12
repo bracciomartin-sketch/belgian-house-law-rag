@@ -2,7 +2,8 @@ slug: decret-bail-habitation-2018
 jurisdiction: wallonia
 document_type: decree
 official_title: Décret relatif au bail d'habitation
-authentic_languages: [fr]
+authentic_languages:
+- fr
 source: wallex
 source_document_id: '2018201408'
 eli_uri: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408
@@ -11,12 +12,151 @@ enactment_date: '2018-03-15'
 publication_date: '2018-03-28'
 publication_page: '30498'
 entry_into_force: '2018-09-01'
-topics: [residential_lease]
-licence: >-
-  Wallex legal notice: content may be reused without conditions, including for commercial purposes;
-  citing the source and date is recommended. Only the Moniteur belge text is authentic.
+topics:
+- residential_lease
+licence: 'Wallex legal notice: content may be reused without conditions, including for commercial purposes; citing
+  the source and date is recommended. Only the Moniteur belge text is authentic.'
 facts_checked_on: '2026-12-12'
 facts_evidence:
 - https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/07/01
 - https://wallex.wallonie.be/files/pdfs/0/OTHER_DA_Mentions_l%C3%A9gales_du_site_WALLEX.pdf
-files: []
+files:
+- file: wallex-version-2018-09-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2018-09-01'
+  valid_to: '2019-03-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2018/09/01
+  retrieved_at: '2026-12-12T17:31:08Z'
+  retrieval_method: automated
+  sha256: 8be2be84e0017bb585af544aad27f1c32d9f4ccac130bd0985a461a20e31b7bf
+  size_bytes: 193616
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2019-03-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2019-03-01'
+  valid_to: '2019-03-02'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2019/03/01
+  retrieved_at: '2026-12-12T17:31:11Z'
+  retrieval_method: automated
+  sha256: 870a4cb757009deb8f9b7a36631518c7e4111abf79f5cb3b41ea2f2f059dc8a3
+  size_bytes: 195358
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2019-03-02-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2019-03-02'
+  valid_to: '2019-09-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2019/03/02
+  retrieved_at: '2026-12-12T17:31:14Z'
+  retrieval_method: automated
+  sha256: 930816442df7dd5e29148ec56c310a5ffc5c9824adaa08796087912e7da6a627
+  size_bytes: 194962
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2019-09-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2019-09-01'
+  valid_to: '2020-02-13'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2019/09/01
+  retrieved_at: '2026-12-12T17:31:17Z'
+  retrieval_method: automated
+  sha256: 84c18ecc65d6b50a5aaacff23bcc10e95d827a9cf5c29d8857168a44f9c49e8b
+  size_bytes: 194926
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2020-02-13-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2020-02-13'
+  valid_to: '2022-11-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2020/02/13
+  retrieved_at: '2026-12-12T17:31:20Z'
+  retrieval_method: automated
+  sha256: 99d780a8534b24ab85eb3a36c7ae673121ef13fd95d419418c2182fcdf17850a
+  size_bytes: 197064
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2022-11-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2022-11-01'
+  valid_to: '2023-06-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2022/11/01
+  retrieved_at: '2026-12-12T17:31:23Z'
+  retrieval_method: automated
+  sha256: ca5a701d46fb6a90f0141761ae8e2239d83834e1caa28cd013e6af07e5b4e680
+  size_bytes: 196873
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2023-06-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2023-06-01'
+  valid_to: '2024-05-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2023/06/01
+  retrieved_at: '2026-12-12T17:31:26Z'
+  retrieval_method: automated
+  sha256: 4df139c8a3a68ee80030d70b12e9834a816c7d11fbf355c973e97d34cb713549
+  size_bytes: 200282
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2024-05-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2024-05-01'
+  valid_to: '2024-06-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/05/01
+  retrieved_at: '2026-12-12T17:31:29Z'
+  retrieval_method: automated
+  sha256: 23a4824ab491d6b2a01702c937cae27a4fc073a3a18375310a9b6bbcbb37b80b
+  size_bytes: 204141
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2024-06-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2024-06-01'
+  valid_to: '2024-07-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/06/01
+  retrieved_at: '2026-12-12T17:31:32Z'
+  retrieval_method: automated
+  sha256: 21343defb7ef3a6ea6075711e2eb99c5c50f04ef9313eb3ae17b416437a906c0
+  size_bytes: 205156
+  notes: Validity period as listed by Wallex for this version.
+- file: wallex-version-2024-07-01-2026-12-12.fr.html
+  kind: consolidated_text
+  format: html
+  language: fr
+  language_authority: authentic
+  is_consolidated: true
+  valid_from: '2024-07-01'
+  source_url: https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/07/01
+  retrieved_at: '2026-12-12T17:31:34Z'
+  retrieval_method: automated
+  sha256: 221e0774c199bda674b37dda45b934ec75a43afc5d444318ab31c471d5a1ae08
+  size_bytes: 205049
+  notes: Validity period as listed by Wallex for this version.

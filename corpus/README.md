@@ -19,9 +19,18 @@ Its validity dates are recorded **only if the source states them**. `python -m a
 
 | Act | Source | How it gets here | Files |
 |---|---|---|---|
-| Vlaams Woninghuurdecreet (2018) | Vlaamse Codex | `python -m app.ingestion.fetch` | not downloaded yet |
-| Décret wallon relatif au bail d'habitation (2018), 10 dated versions | Wallex | `python -m app.ingestion.fetch` | not downloaded yet |
-| Code bruxellois du Logement | Justel | by hand (robots rules refuse automation) | not downloaded yet |
+| Vlaams Woninghuurdecreet (2018) | Vlaamse Codex | `python -m app.ingestion.fetch` | downloaded 2026-12-12: full text, all 84 current article versions (held back until the licence is confirmed) |
+| Décret wallon relatif au bail d'habitation (2018) | Wallex | `python -m app.ingestion.fetch` | **10 dated FR versions, 2018-09-01 to today**, downloaded 2026-12-12 |
+| Code bruxellois du Logement | Justel | by hand (robots rules refuse automation) | not downloaded yet; needs a browser download |
+
+## Known gaps
+
+* **Flemish history:** the Codex `VolledigDocument` gives only the *current* version of each article,
+  with its own start date (77 from 2019-01-01, 5 from 2021-01-01, 2 from 2023-06-09). Earlier wordings
+  of the changed articles are not in it, and `ArtikelversieRelaties` came back empty. Historical
+  Flemish versions still need another route (to investigate in Phase 2).
+* **Wallonia in NL/DE:** only the French versions are stored. Wallex has NL and DE translations, but
+  their ELI URL pattern is not confirmed yet.
 
 ## Refreshing the corpus
 

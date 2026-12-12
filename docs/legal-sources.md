@@ -67,7 +67,8 @@ It is a real test case for "future-effective legislation" in the temporal model.
   * `GET /WetgevingDocument?skip={n}&take={n}` returns a paged list (`TotaalAantal` was 39,923 documents)
   * `GET /WetgevingDocument/{id}` returns metadata: `Datum` (enactment), `BSDatum` (publication),
     `StartDatum`/`EindDatum` (validity), `Numac`, `Opschrift`, `IsFederaal`
-  * `GET /WetgevingDocument/{id}/Structuur?includeArtikelen=true` returns the hierarchy and articles
+  * `GET /WetgevingDocument/{id}/VolledigDocument` returns the full text: every article version with its text (`Tekst`) and its own `StartDatum`/`EindDatum` (verified 2026-12-12: 84 article versions for the Woninghuurdecreet)
+  * `GET /WetgevingDocument/{id}/Structuur?includeArtikelen=true` returns the hierarchy only, **without article text**
   * `GET /WetgevingDocument/{id}/ArtikelversieRelaties`, `/DocumentRelaties`, `/HoofdstukVersieRelaties`, `/Errata`, `/ExterneLinks`
 * **Example (verified):** id `1029963` is the Vlaams Woninghuurdecreet, dated 2018-11-09,
   BS 2018-12-07 page 96253, numac 2018015087, `StartDatum` 2019-01-01.
@@ -76,8 +77,7 @@ It is a real test case for "future-effective legislation" in the temporal model.
 * **Legal status (verified, [Codex FAQ](https://codex.vlaanderen.be/FAQ.aspx)):** "an unofficial consolidation"
   of Flemish regulations from 1959 onwards. Only texts published in full in the Belgisch Staatsblad are included.
 * *To confirm:* licence, rate limits, and whether historical article versions are fully exposed.
-  From this sandbox the API host is blocked by the network allowlist, so the connector
-  must be developed on a machine with normal internet access.
+  
 * **Decision:** automated JSON API connector (Phase 2), cross-checked against the Staatsblad PDF.
 
 ### Walloon Region: Wallex (Service public de Wallonie)

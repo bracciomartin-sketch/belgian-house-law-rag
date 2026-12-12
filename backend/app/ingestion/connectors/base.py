@@ -48,7 +48,7 @@ SOURCES: dict[str, SourceInfo] = {
         is_official_publisher=False,
         terms_url=None,
         notes=(
-            "Public JSON API: /WetgevingDocument, /WetgevingDocument/{id}, /{id}/Structuur?includeArtikelen=true, "
+            "Public JSON API: /WetgevingDocument, /WetgevingDocument/{id}, /{id}/VolledigDocument (full text), "
             "/{id}/ArtikelversieRelaties, /{id}/DocumentRelaties. Codex is an unofficial consolidation. "
             "Licence and rate limits not yet confirmed."
         ),

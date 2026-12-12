@@ -62,14 +62,17 @@ def plan(entry: ManifestEntry) -> list[Download]:
         return [
             Download(base, f"codex-{doc_id}-metadata", "json", {**common, "kind": "metadata"}),
             Download(
-                f"{base}/Structuur?includeArtikelen=true",
-                f"codex-{doc_id}-structure",
+                f"{base}/VolledigDocument",
+                f"codex-{doc_id}-full-document",
                 "nl.json",
                 {
                     **common,
                     **nl,
                     "kind": "consolidated_text",
-                    "notes": "Codex consolidation (unofficial). Validity dates are per article inside the JSON.",
+                    "notes": (
+                        "Codex consolidation (unofficial): table of contents plus every article version, "
+                        "each with its text (Tekst) and its own StartDatum/EindDatum."
+                    ),
                 },
             ),
             Download(
@@ -176,10 +179,15 @@ def fetch_entry(entry: ManifestEntry, root: Path, http: PoliteClient, dry_run: b
             if sha256_file(tmp_path) in known:
                 stats["unchanged"] += 1
                 continue
+            name = f"{d.file_stem}-{today}.{d.extension}"
+            n = 2
+            while (doc_dir / "files" / name).exists():  # changed again on the same day: keep both
+                name = f"{d.file_stem}-{today}-{n}.{d.extension}"
+                n += 1
             register_file(
                 doc_dir,
                 tmp_path,
-                target_name=f"{d.file_stem}-{today}.{d.extension}",
+                target_name=name,
                 retrieval_method="automated",
                 source_url=str(r.url),
                 **d.fields,
