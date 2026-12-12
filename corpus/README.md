@@ -19,7 +19,7 @@ Its validity dates are recorded **only if the source states them**. `python -m a
 
 | Act | Source | How it gets here | Files |
 |---|---|---|---|
-| Vlaams Woninghuurdecreet (2018) | Vlaamse Codex | `python -m app.ingestion.fetch` | downloaded 2026-12-12: full text, all 84 current article versions (held back until the licence is confirmed) |
+| Vlaams Woninghuurdecreet (2018) | Vlaamse Codex | `python -m app.ingestion.fetch` | downloaded 2026-12-12: full text, all 84 current article versions |
 | Décret wallon relatif au bail d'habitation (2018) | Wallex | `python -m app.ingestion.fetch` | **10 dated FR versions, 2018-09-01 to today**, downloaded 2026-12-12 |
 | Code bruxellois du Logement | Justel | by hand (robots rules refuse automation) | FR consolidated PDF (amendments published up to 2026-06-26), added 2026-12-12. NL still to add |
 
@@ -71,7 +71,7 @@ repository is public.**
 * **Wallex:** free reuse, including commercial. Citing the source and date is recommended
   ([legal notice](https://wallex.wallonie.be/files/pdfs/0/OTHER_DA_Mentions_l%C3%A9gales_du_site_WALLEX.pdf)).
 * **Vlaamse Codex:** *to confirm.* The Flemish model licence for free reuse (attribution required) is the
-  likely regime, but it was not found stated for the Codex. Confirm before pushing Codex files to the public repo.
+  likely regime, but it was not found stated for the Codex. The project owner chose to publish the Codex files on 2026-12-12 while this is still unconfirmed.
 
 Only texts published in the Moniteur belge are authentic. All three sources are consolidations
 without official status, and the metadata says so.

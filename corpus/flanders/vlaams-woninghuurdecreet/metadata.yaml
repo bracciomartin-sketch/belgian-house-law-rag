@@ -14,9 +14,9 @@ publication_page: '96253'
 entry_into_force: '2019-01-01'
 topics:
 - residential_lease
-licence: TO CONFIRM before publishing the text files. The Vlaamse Codex is an unofficial consolidation by the Flemish
-  government. The Flemish model licence for free reuse (attribution required) is the likely regime, but it was not
-  found stated for the Codex itself.
+licence: NOT CONFIRMED. The Vlaamse Codex is an unofficial consolidation by the Flemish government. The Flemish
+  model licence for free reuse (attribution required) is the likely regime, but it was not found stated for the
+  Codex itself. Published in this repository on 2026-12-12 at the project owner's decision.
 facts_checked_on: '2026-12-12'
 facts_evidence:
 - https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1029963
