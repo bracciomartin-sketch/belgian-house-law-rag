@@ -1,0 +1,3 @@
+# Stored legal files are kept byte-for-byte: no line-ending conversion.
+corpus/**/files/* -text
+corpus/**/files/*.pdf binary

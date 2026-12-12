@@ -1,0 +1,23 @@
+slug: vlaams-woninghuurdecreet
+jurisdiction: flanders
+document_type: decree
+official_title: Decreet houdende bepalingen betreffende de huur van voor bewoning bestemde goederen of delen ervan
+short_title: Vlaams Woninghuurdecreet
+authentic_languages: [nl]
+source: vlaamse_codex
+source_document_id: '1029963'
+numac: '2018015087'
+enactment_date: '2018-11-09'
+publication_date: '2018-12-07'
+publication_page: '96253'
+entry_into_force: '2019-01-01'
+topics: [residential_lease]
+licence: >-
+  TO CONFIRM before publishing the text files. The Vlaamse Codex is an unofficial consolidation by the
+  Flemish government. The Flemish model licence for free reuse (attribution required) is the likely
+  regime, but it was not found stated for the Codex itself.
+facts_checked_on: '2026-12-12'
+facts_evidence:
+- https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1029963
+- https://codex.vlaanderen.be/FAQ.aspx
+files: []

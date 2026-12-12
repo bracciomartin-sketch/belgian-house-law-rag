@@ -40,4 +40,5 @@ jobs:
       - run: ruff check . && ruff format --check .
       - run: python -m app.bootstrap   # retries until Qdrant is up
       - run: alembic check             # models and migrations must agree
+      - run: python -m app.ingestion.corpus verify
       - run: pytest -v

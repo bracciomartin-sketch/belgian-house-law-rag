@@ -1,6 +1,11 @@
 # Legal sources and access methods
 
-Status of each source as checked on **2026-12-12**. "Verified" means a real
+Status of each source as checked on **2026-12-12**.
+
+> **Storage decision (2026-12-12):** legal texts are downloaded **once** and committed to
+> [`corpus/`](../corpus/README.md) with their metadata. Ingestion reads those files only. The
+> "connectors" described below are used only by the one-time downloader (`app/ingestion/fetch.py`)
+> or as instructions for manual download. "Verified" means a real
 request or an official page confirmed it on that date. Anything else is marked
 *to confirm*. No connector is implemented yet (Phase 2).
 

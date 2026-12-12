@@ -1,0 +1,47 @@
+# What the local corpus should contain and where each text comes from.
+# Read by `python -m app.ingestion.fetch` (automated entries) and `... corpus verify`.
+#
+# Dates use half-open periods: a version applies from valid_from (inclusive) to
+# valid_to (exclusive). valid_to is the day AFTER the last day shown on the source.
+corpus_version: 1
+entries:
+  - path: flanders/vlaams-woninghuurdecreet
+    source: vlaamse_codex
+    access: automated
+    source_document_id: "1029963"
+    languages: [nl]
+
+  - path: wallonia/decret-bail-habitation-2018
+    source: wallex
+    access: automated
+    source_document_id: "2018201408"
+    languages: [fr]
+    # Version list as shown on Wallex (page read 2026-10-26, cached copy).
+    # URLs for 2024-05-01 and 2024-06-01 follow the same ELI pattern but were not opened individually.
+    versions:
+      - {valid_from: 2018-09-01, valid_to: 2019-03-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2018/09/01"}
+      - {valid_from: 2019-03-01, valid_to: 2019-03-02, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2019/03/01"}
+      - {valid_from: 2019-03-02, valid_to: 2019-09-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2019/03/02"}
+      - {valid_from: 2019-09-01, valid_to: 2020-02-13, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2019/09/01"}
+      - {valid_from: 2020-02-13, valid_to: 2022-11-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2020/02/13"}
+      - {valid_from: 2022-11-01, valid_to: 2023-06-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2022/11/01"}
+      - {valid_from: 2023-06-01, valid_to: 2024-05-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2023/06/01"}
+      - {valid_from: 2024-05-01, valid_to: 2024-06-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/05/01"}
+      - {valid_from: 2024-06-01, valid_to: 2024-07-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/06/01"}
+      - {valid_from: 2024-07-01, url: "https://wallex.wallonie.be/eli/loi-decret/2018/03/15/2018201408/2024/07/01"}
+
+  - path: brussels/code-bruxellois-du-logement
+    source: justel
+    access: manual
+    source_document_id: "2013A31614"
+    languages: [fr, nl]
+    instructions: >
+      Justel's robots rules refuse automated fetching, so download by hand in a browser.
+      FR consolidated text: https://www.ejustice.just.fgov.be/eli/ordonnance/2003/07/17/2013A31614/justel
+      (save the page as HTML), and the Justel PDF:
+      https://www.ejustice.just.fgov.be/img_l/pdf/2003/07/17/2013A31614_F.pdf .
+      For Dutch, use the NL language link on the same Justel page.
+      Then register each file, for example:
+      python -m app.ingestion.corpus add brussels/code-bruxellois-du-logement ~/Downloads/2013A31614_F.pdf
+      --name justel-consolidated-YYYY-MM-DD.fr.pdf --kind consolidated_text --format pdf --language fr
+      --authority authentic --consolidated --source-url https://www.ejustice.just.fgov.be/img_l/pdf/2003/07/17/2013A31614_F.pdf

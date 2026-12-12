@@ -46,6 +46,9 @@ services:
       POSTGRES_HOST: postgres
       POSTGRES_PORT: 5432
       QDRANT_URL: http://qdrant:6333
+      CORPUS_ROOT: /corpus
+    volumes:
+      - ./corpus:/corpus   # the local legal corpus (texts + metadata), committed in git
     command: ["python", "-m", "app.bootstrap"]
     depends_on:
       postgres: { condition: service_healthy }
@@ -61,6 +64,7 @@ services:
       - "127.0.0.1:${API_PORT:-8000}:8000"
     volumes:
       - ./backend:/app   # live reload in development
+      - ./corpus:/corpus
     depends_on:
       init: { condition: service_completed_successfully }
     healthcheck:

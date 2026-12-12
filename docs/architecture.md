@@ -7,9 +7,9 @@ Status: **Phase 1 (foundation)**. Boxes marked *(planned)* do not exist yet.
 ```
  Official sources            Ingestion (offline, batch)                    Storage
  ─────────────────           ───────────────────────────────────────       ───────────────────────
- Vlaamse Codex API  ─┐       connectors ─> raw store ─> extractors          PostgreSQL (source of truth)
- Wallex ELI HTML    ─┼─────> (planned)     (sha256)     (planned)            · documents, versions
- Justel (manual)    ─┘                         │                             · provisions, versions
+ Vlaamse Codex API  ─┐  one-time   corpus/ (git) ─> extractors          PostgreSQL (source of truth)
+ Wallex ELI HTML    ─┼─ fetch ──> files+metadata    (planned)            · documents, versions
+ Justel (by hand)   ─┘            (sha256)         │                             · provisions, versions
                                                v                             · relations, chunks
                              legal parser ─> version manager ─> chunker ──>  · ingestion runs/logs
                              (planned)       (temporal rules)   (planned)            │
@@ -40,6 +40,7 @@ Status: **Phase 1 (foundation)**. Boxes marked *(planned)* do not exist yet.
 | 6 | **Language authority is explicit** (`authentic`, `official_translation`, `unofficial_translation`, `machine_translation`) | Brussels texts are authentic in FR and NL. Walloon texts are authentic in FR and officially translated into NL and DE. Flemish texts are authentic in NL. English is never authentic. The UI must label this. | None worth noting. |
 | 7 | **Cross-language retrieval via a multilingual embedding**, not query translation | BGE-M3 maps FR, NL and EN into one space, so an English question can retrieve a Dutch article directly. Query translation can be added later as a recall booster and measured. | Must be measured on the evaluation set (Phase 7). multilingual-e5 is the comparison baseline. |
 | 8 | **Manual ingestion is a supported path**, not a fallback hack | Justel (federal and Brussels) refuses automated fetching of ELI pages today, so a curator workflow is required to cover two of the four jurisdictions. | Slower updates for federal and Brussels texts. |
+| 8b | **Legal texts live in the repo** (`corpus/`), downloaded once, with source URL, retrieval date and sha256 per file | Reproducible, offline and free. No API calls during ingestion or evaluation. Historical versions are kept as separate files. | The corpus must be refreshed deliberately (`app.ingestion.fetch`). The repo grows by a few MB per act. Each source's reuse terms must allow publishing in a public repo. |
 | 9 | **Public and private data in separate Qdrant collections** (Phase 6) | A forgotten filter can then never leak a user's lease into public retrieval. | Two collections to maintain. |
 | 10 | **Plain-string enums with CHECK constraints** rather than native PostgreSQL enums | Easier migrations when a value is added. | Validity is checked by constraint rather than by type. |
 | 11 | **Init job separate from the API** (`init` service runs migrations, source registry and collection setup, then exits) | The API never migrates on startup. Several API replicas can start safely. | One more compose service. |

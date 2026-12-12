@@ -16,10 +16,11 @@ it with traceable citations.
 | Qdrant collection `legal_chunks_v1` (dense + BM25 sparse, payload indexes, alias) | ✅ created, tested (empty) |
 | Temporal version selection logic (`app/legal/versioning.py`) | ✅ unit-tested |
 | Research on legal sources and access methods | ✅ [docs/legal-sources.md](docs/legal-sources.md) |
+| Local legal corpus in git: manifest, metadata, `verify`, manual `add`, one-time `fetch` | ✅ tested with synthetic data; **no real texts downloaded yet** ([corpus/](corpus/README.md)) |
 | GitHub Actions CI | ⚠️ written, **not yet run** (no repository yet) |
 | Source connectors, parsing, embeddings, retrieval, LLM, citations, frontend, auth | ⏳ placeholders only |
 
-No legal text has been ingested yet. Test fixtures are synthetic and labelled `[SYNTHETIC]`.
+No legal text has been downloaded or ingested yet. Test fixtures are synthetic and labelled `[SYNTHETIC]`.
 
 ## Quick start
 
@@ -50,7 +51,7 @@ If a dependency is down, or the schema or collection is missing, it returns **50
 ## Tests
 
 ```bash
-make test        # all 30 tests, inside the backend container, against the live stack
+make test        # all 40 tests, inside the backend container, against the live stack
 make test-unit   # unit tests only
 make lint        # ruff
 ```
@@ -80,6 +81,7 @@ backend/
   tests/unit, tests/integration
   Dockerfile, requirements*.txt
 data/raw, data/processed, data/evaluation   (raw/processed are git-ignored)
+corpus/                      the legal texts, stored as files with metadata (see corpus/README.md)
 docs/                        architecture, legal sources, data model, privacy, evaluation
 frontend/                    empty until Phase 5
 docker-compose.yml, Makefile, .env.example
@@ -96,7 +98,7 @@ docker-compose.yml, Makefile, .env.example
 ## Roadmap
 
 1. ~~Foundation~~ (this milestone)
-2. **Legal data ingestion:** Vlaamse Codex API connector, Wallex connector (after the terms check), Justel manual workflow, parser, version manager
+2. **Legal data ingestion:** fill `corpus/` (Codex and Wallex by the fetcher, Justel by hand), then the parser and version manager reading from `corpus/`
 3. RAG engine: BGE-M3 embeddings, BM25 sparse, hybrid search with RRF, reranking, jurisdiction and date filters
 4. LLM: question interpretation, clarification, structured answers, citation validation
 5. Frontend: Next.js, FR/NL/EN
