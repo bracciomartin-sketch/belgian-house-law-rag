@@ -3,7 +3,8 @@ jurisdiction: flanders
 document_type: decree
 official_title: Decreet houdende bepalingen betreffende de huur van voor bewoning bestemde goederen of delen ervan
 short_title: Vlaams Woninghuurdecreet
-authentic_languages: [nl]
+authentic_languages:
+- nl
 source: vlaamse_codex
 source_document_id: '1029963'
 numac: '2018015087'
@@ -11,13 +12,53 @@ enactment_date: '2018-11-09'
 publication_date: '2018-12-07'
 publication_page: '96253'
 entry_into_force: '2019-01-01'
-topics: [residential_lease]
-licence: >-
-  TO CONFIRM before publishing the text files. The Vlaamse Codex is an unofficial consolidation by the
-  Flemish government. The Flemish model licence for free reuse (attribution required) is the likely
-  regime, but it was not found stated for the Codex itself.
+topics:
+- residential_lease
+licence: TO CONFIRM before publishing the text files. The Vlaamse Codex is an unofficial consolidation by the Flemish
+  government. The Flemish model licence for free reuse (attribution required) is the likely regime, but it was not
+  found stated for the Codex itself.
 facts_checked_on: '2026-12-12'
 facts_evidence:
 - https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1029963
 - https://codex.vlaanderen.be/FAQ.aspx
-files: []
+files:
+- file: codex-1029963-metadata-2026-12-12.json
+  kind: metadata
+  format: json
+  is_consolidated: true
+  source_url: https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1029963
+  retrieved_at: '2026-12-12T17:31:50Z'
+  retrieval_method: automated
+  sha256: 00b61ed9a7c8d5366432b4f467f2a353d53eceb5c463e94eb53f24d75186fca4
+  size_bytes: 1570
+- file: codex-1029963-article-versions-2026-12-12.json
+  kind: relations
+  format: json
+  is_consolidated: true
+  source_url: https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1029963/ArtikelversieRelaties
+  retrieved_at: '2026-12-12T17:31:56Z'
+  retrieval_method: automated
+  sha256: 8fee43451c18c88a1ec5d80934e514896dfffe980e677c6f6f38ed9446701706
+  size_bytes: 39
+- file: codex-1029963-document-relations-2026-12-12.json
+  kind: relations
+  format: json
+  is_consolidated: true
+  source_url: https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1029963/DocumentRelaties
+  retrieved_at: '2026-12-12T17:31:59Z'
+  retrieval_method: automated
+  sha256: 82f7fb30752405c52fc490c7990c1f57904499a53aa823feabd2cd5a42aee2e5
+  size_bytes: 4272
+- file: codex-1029963-full-document-2026-12-12.nl.json
+  kind: consolidated_text
+  format: json
+  language: nl
+  language_authority: authentic
+  is_consolidated: true
+  source_url: https://codex.opendata.api.vlaanderen.be/api/WetgevingDocument/1029963/VolledigDocument
+  retrieved_at: '2026-12-12T17:32:48Z'
+  retrieval_method: automated
+  sha256: 95849bb56a74c413ddebfce966ffa755b8ea9dad35d40951e9db0fc8d40617f2
+  size_bytes: 222303
+  notes: 'Codex consolidation (unofficial): table of contents plus every article version, each with its text (Tekst)
+    and its own StartDatum/EindDatum.'
