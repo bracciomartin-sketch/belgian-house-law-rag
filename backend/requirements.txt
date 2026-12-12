@@ -9,3 +9,15 @@ alembic==1.20.1
 qdrant-client==1.20.1
 pyyaml==6.0.4
 httpx==0.29.0  # corpus fetcher only
+# Parsing the corpus
+beautifulsoup4==4.15.0
+lxml==6.2.1
+pymupdf==2.2
+# Local embeddings and keyword search (CPU, no PyTorch)
+onnxruntime==1.32.0
+tokenizers==0.23.3
+huggingface-hub==2.7.0
+numpy==2.5.5
+snowballstemmer==3.2.1
+# MCP server for Claude Code
+mcp==2.3.0

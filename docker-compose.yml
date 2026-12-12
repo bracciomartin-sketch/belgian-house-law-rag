@@ -47,8 +47,10 @@ services:
       POSTGRES_PORT: 5432
       QDRANT_URL: http://qdrant:6333
       CORPUS_ROOT: /corpus
+      EMBEDDING_MODEL_DIR: /models/bge-m3
     volumes:
       - ./corpus:/corpus   # the local legal corpus (texts + metadata), committed in git
+      - models_data:/models
     command: ["python", "-m", "app.bootstrap"]
     depends_on:
       postgres: { condition: service_healthy }
@@ -65,6 +67,7 @@ services:
     volumes:
       - ./backend:/app   # live reload in development
       - ./corpus:/corpus
+      - models_data:/models   # BGE-M3, downloaded once by `make index`
     depends_on:
       init: { condition: service_completed_successfully }
     healthcheck:
@@ -76,3 +79,4 @@ services:
 volumes:
   postgres_data:
   qdrant_data:
+  models_data:

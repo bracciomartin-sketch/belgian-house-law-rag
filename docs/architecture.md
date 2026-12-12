@@ -1,6 +1,19 @@
 # Architecture
 
-Status: **Phase 1 (foundation)**. Boxes marked *(planned)* do not exist yet.
+Status: **local research tool**, working end to end (Dec 2026). Claude Code is the answering layer.
+
+```
+Claude Code ──MCP (stdio)──> app/mcp_server.py
+                               ├─ search_legislation ─> app/rag/retrieval.py ─> Qdrant (dense+bm25, RRF, filters)
+                               │                                               └> PostgreSQL (article text, citation data)
+                               ├─ get_article / validate_citation ─> app/legal/citations.py ─> PostgreSQL
+                               └─ list_acts
+corpus/ (git) ─> app/ingestion/parsers/* ─> app/ingestion/loader.py ─> PostgreSQL ─> app/rag/indexer.py ─> Qdrant
+```
+
+The original pipeline diagram below is kept for the full target design. LLM answer generation is done
+by Claude Code under the rules in `CLAUDE.md`, not by backend code. The provider stays pluggable for a
+possible standalone app later.
 
 ## Overview
 
@@ -43,6 +56,8 @@ Status: **Phase 1 (foundation)**. Boxes marked *(planned)* do not exist yet.
 | 8b | **Legal texts live in the repo** (`corpus/`), downloaded once, with source URL, retrieval date and sha256 per file | Reproducible, offline and free. No API calls during ingestion or evaluation. Historical versions are kept as separate files. | The corpus must be refreshed deliberately (`app.ingestion.fetch`). The repo grows by a few MB per act. Each source's reuse terms must allow publishing in a public repo. |
 | 9 | **Public and private data in separate Qdrant collections** (Phase 6) | A forgotten filter can then never leak a user's lease into public retrieval. | Two collections to maintain. |
 | 10 | **Plain-string enums with CHECK constraints** rather than native PostgreSQL enums | Easier migrations when a value is added. | Validity is checked by constraint rather than by type. |
+| 10b | **Claude Code answers; the backend only retrieves and validates** (local MCP server) | No API key or extra cost, personal local use. The rules for answers live in `CLAUDE.md`. Citations are checked by code, not trusted from the model. | Answers need Claude Code. A public web app would need its own LLM integration (Anthropic API or Ollama). |
+| 10c | **BGE-M3 as the official ONNX export on onnxruntime (CPU)**, BM25 via Snowball stemmers | No PyTorch or GPU, works offline after one download. A query is stemmed in FR, NL and EN at once. | First indexing about 10 min on 4 cores. No reranker yet. |
 | 11 | **Init job separate from the API** (`init` service runs migrations, source registry and collection setup, then exits) | The API never migrates on startup. Several API replicas can start safely. | One more compose service. |
 
 ## Code layout

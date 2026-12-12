@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "belgian-housing-law": {
+      "command": "docker",
+      "args": ["compose", "exec", "-T", "backend", "python", "-m", "app.mcp_server"]
+    }
+  }
+}

@@ -44,6 +44,7 @@ PAYLOAD_INDEXES: dict[str, models.PayloadSchemaType] = {
     "valid_from": models.PayloadSchemaType.DATETIME,
     "valid_to": models.PayloadSchemaType.DATETIME,  # null = open-ended
     "embedding_model": models.PayloadSchemaType.KEYWORD,
+    "content_hash": models.PayloadSchemaType.KEYWORD,
 }
 
 

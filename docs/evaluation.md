@@ -1,6 +1,6 @@
 # Evaluation
 
-Status: **plan only**. The current automated tests cover the software foundation (temporal
+Status: **plan only for answer quality**; retrieval has only been spot-checked. The current automated tests cover the software foundation (temporal
 logic, constraints, health checks), not legal answer quality.
 
 ## Current automated tests (Phase 1)

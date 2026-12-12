@@ -1,4 +1,4 @@
-.PHONY: up down logs ps test test-unit lint migrate health
+.PHONY: up down logs ps test test-unit lint migrate health load index search
 
 up:            ## build and start the whole stack
 	docker compose up -d --build --wait
@@ -26,3 +26,12 @@ migrate:       ## re-run migrations, source registry and Qdrant setup
 
 health:
 	curl -s localhost:8000/health && echo && curl -s localhost:8000/health/ready && echo
+
+load:          ## parse corpus/ into PostgreSQL (dated article versions)
+	docker compose exec -T backend python -m app.ingestion.loader
+
+index: load    ## then chunk + embed into Qdrant (first run downloads BGE-M3, ~2.3 GB)
+	docker compose exec -T backend python -m app.rag.indexer
+
+search:        ## quick test: make search Q="huurwaarborg" J=flanders
+	docker compose exec -T backend python -m app.rag.cli "$(Q)" $(if $(J),--jurisdiction $(J)) $(if $(D),--date $(D))

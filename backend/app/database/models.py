@@ -34,8 +34,8 @@ from sqlalchemy import (
     Text,
     UniqueConstraint,
     func,
-    text,
 )
+from sqlalchemy import text as sql_text
 from sqlalchemy.dialects.postgresql import ARRAY, JSONB, UUID, ExcludeConstraint
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
@@ -62,7 +62,7 @@ class Base(DeclarativeBase):
 
 
 def _uuid_pk() -> Mapped[uuid.UUID]:
-    return mapped_column(UUID(as_uuid=True), primary_key=True, server_default=text("gen_random_uuid()"))
+    return mapped_column(UUID(as_uuid=True), primary_key=True, server_default=sql_text("gen_random_uuid()"))
 
 
 def _created_at() -> Mapped[datetime]:
@@ -135,7 +135,7 @@ class LegalDocument(Base):
     publication_date: Mapped[date | None] = mapped_column(Date)  # Moniteur belge; NOT an effective date
     publication_page: Mapped[str | None] = mapped_column(String(32))
     authentic_languages: Mapped[list[str]] = mapped_column(ARRAY(String(2)), nullable=False)
-    topics: Mapped[list[str]] = mapped_column(ARRAY(Text), nullable=False, server_default=text("'{}'"))
+    topics: Mapped[list[str]] = mapped_column(ARRAY(Text), nullable=False, server_default=sql_text("'{}'"))
     created_at: Mapped[datetime] = _created_at()
 
     versions: Mapped[list[DocumentVersion]] = relationship(back_populates="document")
@@ -229,10 +229,10 @@ class ProvisionVersion(Base):
         ExcludeConstraint(
             ("provision_id", "="),
             ("language", "="),
-            (text("daterange(valid_from, valid_to, '[)')"), "&&"),
+            (sql_text("daterange(valid_from, valid_to, '[)')"), "&&"),
             name="ex_provision_versions_no_overlap",
             using="gist",
-            where=text("valid_from IS NOT NULL"),
+            where=sql_text("valid_from IS NOT NULL"),
         ),
         Index("ix_provision_versions_validity", "valid_from", "valid_to"),
     )
@@ -245,8 +245,14 @@ class ProvisionVersion(Base):
     version_number: Mapped[int] = mapped_column(Integer, nullable=False)
     heading: Mapped[str | None] = mapped_column(Text)
     text: Mapped[str] = mapped_column(Text, nullable=False)
+    # Headings above the article in this version ("TITRE XI ...", "CHAPITRE II ...").
+    headings: Mapped[list[str]] = mapped_column(ARRAY(Text), nullable=False, server_default=sql_text("'{}'"))
+    # Amendment footnotes and editorial notes, as printed by the source.
+    notes: Mapped[list[str]] = mapped_column(ARRAY(Text), nullable=False, server_default=sql_text("'{}'"))
     valid_from: Mapped[date | None] = mapped_column(Date)
     valid_to: Mapped[date | None] = mapped_column(Date)
+    # How valid_from/valid_to were obtained; see docs/data-model.md.
+    date_basis: Mapped[str | None] = mapped_column(String(48))
     lifecycle_status: Mapped[str] = mapped_column(String(16), nullable=False, server_default="active")
     verification_status: Mapped[str] = mapped_column(String(16), nullable=False, server_default="unverified")
     source_url: Mapped[str] = mapped_column(Text, nullable=False)
@@ -329,8 +335,8 @@ class IngestionRun(Base):
     started_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
     finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     status: Mapped[str] = mapped_column(String(16), nullable=False, server_default="running")
-    parameters: Mapped[dict] = mapped_column(JSONB, nullable=False, server_default=text("'{}'::jsonb"))
-    stats: Mapped[dict] = mapped_column(JSONB, nullable=False, server_default=text("'{}'::jsonb"))
+    parameters: Mapped[dict] = mapped_column(JSONB, nullable=False, server_default=sql_text("'{}'::jsonb"))
+    stats: Mapped[dict] = mapped_column(JSONB, nullable=False, server_default=sql_text("'{}'::jsonb"))
     error: Mapped[str | None] = mapped_column(Text)
 
 
@@ -344,5 +350,5 @@ class IngestionEvent(Base):
     run_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("ingestion_runs.id"), nullable=False, index=True)
     level: Mapped[str] = mapped_column(String(8), nullable=False)
     message: Mapped[str] = mapped_column(Text, nullable=False)
-    context: Mapped[dict] = mapped_column(JSONB, nullable=False, server_default=text("'{}'::jsonb"))
+    context: Mapped[dict] = mapped_column(JSONB, nullable=False, server_default=sql_text("'{}'::jsonb"))
     created_at: Mapped[datetime] = _created_at()

@@ -5,6 +5,7 @@ default except where noted.
 """
 
 from functools import lru_cache
+from pathlib import Path
 
 from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -30,9 +31,21 @@ class Settings(BaseSettings):
     qdrant_collection: str = "legal_chunks"
     qdrant_collection_version: int = 1
 
-    # Embeddings (Phase 3). BGE-M3 dense output is 1024-dimensional.
+    # Embeddings: official BAAI/bge-m3 ONNX export, run locally on CPU. Dense output is 1024-d.
     embedding_model: str = "BAAI/bge-m3"
     embedding_dimension: int = 1024
+    embedding_model_dir: Path = Path.home() / ".cache" / "belgian-housing-legal-ai" / "bge-m3"
+    embedding_max_tokens: int = 1024
+
+    # Retrieval (starting values from the brief; tune with the evaluation set)
+    retrieval_dense_candidates: int = 30
+    retrieval_sparse_candidates: int = 30
+    retrieval_fused_candidates: int = 40
+    retrieval_default_results: int = 8
+
+    # Chunking: articles longer than this are also split into paragraph chunks (parent-child)
+    chunk_split_threshold_chars: int = 1500
+    chunk_target_chars: int = 900
 
     # Health checks
     health_check_timeout_seconds: float = 2.0

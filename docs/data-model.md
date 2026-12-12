@@ -63,6 +63,26 @@ Integrity rules enforced **by the database**:
 * Versions with `valid_from IS NULL` (start date not established) are stored but excluded from the constraint
   and from date-aware retrieval.
 
+`date_basis` records how the period was obtained:
+
+| Value | Source | Meaning |
+|---|---|---|
+| `source_version_period` | Wallex | the source page of this consolidation states "En vigueur du … au …" |
+| `source_article_dates` | Vlaamse Codex | the source gives StartDatum/EindDatum for this article version |
+| `derived_from_amendment_footnotes` | Justel | latest "En vigueur" date among the article's amendment footnotes on or before the consolidation's situation date. When there are no footnotes, the act's entry into force |
+| NULL | any | start not established (e.g. a Justel "DROIT FUTUR" wording with "En vigueur : indéterminée") |
+
+`headings` holds the headings above the article in that version, and `notes` holds the amendment footnotes
+and editorial notes as printed by the source.
+
+**Ids are deterministic** (uuid5 of source, act, article, language, period and text hash). Reloading an
+unchanged corpus gives the same ids, so the Qdrant index stays valid. Chunk ids derive from the version id,
+and unchanged chunks are not re-embedded.
+
+**Loading** (`python -m app.ingestion.loader`): the corpus files are the source of truth. A document's
+derived rows are replaced in one transaction. For Wallex, consecutive consolidations with identical
+article text are merged into one version with the combined period.
+
 Current, historical and future status is **computed** against a reference date
 (`app/legal/versioning.py: classify`), never stored, so it cannot go stale.
 
@@ -80,7 +100,8 @@ Current, historical and future status is **computed** against a reference date
 not yet resolved to a row, `effective_date` and `source_url`.
 
 ### `chunks`
-Parent-child retrieval units: `chunk_type` is `article` or `paragraph`, with `parent_chunk_id` and `ordinal`.
+Built by `python -m app.rag.indexer`. The embedded text is prefixed with "act, art. N | heading" and the
+heading path, and Justel amendment markers are removed from it (not from the stored article). Parent-child retrieval units: `chunk_type` is `article` or `paragraph`, with `parent_chunk_id` and `ordinal`.
 It also records `text`, `token_count`, `content_hash`, `embedding_model` and `embedded_at`. `chunks.id` is the Qdrant point id.
 
 ### `ingestion_runs` / `ingestion_events`
@@ -113,6 +134,7 @@ Payload, with every field indexed:
 | `lifecycle_status`, `verification_status` | keyword | exclude repealed or unverified when required |
 | `valid_from`, `valid_to` | datetime | date-aware retrieval: `valid_from <= d AND (valid_to IS NULL OR valid_to > d)` |
 | `embedding_model` | keyword | guard against mixing models |
+| `content_hash` | keyword | skip re-embedding unchanged chunks |
 
 The payload is a **copy**. If it disagrees with PostgreSQL, PostgreSQL wins, and citation validation
 re-reads the row.
