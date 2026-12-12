@@ -21,7 +21,7 @@ Its validity dates are recorded **only if the source states them**. `python -m a
 |---|---|---|---|
 | Vlaams Woninghuurdecreet (2018) | Vlaamse Codex | `python -m app.ingestion.fetch` | downloaded 2026-12-12: full text, all 84 current article versions (held back until the licence is confirmed) |
 | Décret wallon relatif au bail d'habitation (2018) | Wallex | `python -m app.ingestion.fetch` | **10 dated FR versions, 2018-09-01 to today**, downloaded 2026-12-12 |
-| Code bruxellois du Logement | Justel | by hand (robots rules refuse automation) | not downloaded yet; needs a browser download |
+| Code bruxellois du Logement | Justel | by hand (robots rules refuse automation) | FR consolidated PDF (amendments published up to 2026-06-26), added 2026-12-12. NL still to add |
 
 ## Known gaps
 
